@@ -1,7 +1,7 @@
 "use strict";
 
 var STORE_KEY = "ix52-2026-v1";
-var VIEWS = ["oracle", "artists", "practice", "body", "bible", "about"];
+var VIEWS = ["oracle", "artists", "practice", "bible", "about"];
 
 var state = {
     suit: "",
@@ -240,14 +240,18 @@ function fallbackCopy(text) {
 
 function currentView() {
     var hash = (location.hash || "").replace("#", "").split("?")[0];
+    if (hash === "body") return "oracle";
     if (VIEWS.indexOf(hash) !== -1) return hash;
     var path = location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "");
     if (path.endsWith("/bible")) return "bible";
-    if (path.endsWith("/body")) return "body";
+    if (path.endsWith("/body")) return "oracle";
     return "oracle";
 }
 
 function showView(name) {
+    var hash = (location.hash || "").replace("#", "").split("?")[0];
+    var path = location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "");
+    if (hash === "body" || (!hash && path.endsWith("/body"))) state.step = "body";
     VIEWS.forEach(function (view) {
         var section = document.getElementById("view-" + view);
         var on = view === name;
@@ -263,7 +267,6 @@ function showView(name) {
     if (name === "oracle" && state.cardCode) renderOracle();
     if (name === "artists") renderGallery();
     if (name === "practice") renderPractice();
-    if (name === "body") renderBody();
     if (name === "bible" && typeof openBible === "function") openBible();
 }
 
@@ -280,7 +283,7 @@ function setCard(code, options) {
     state.cardCode = code;
     state.suit = card.suit;
     state.rank = card.rank;
-    state.step = "sense";
+    if (!PRACTICE_STEPS_2026.some(function (step) { return step.id === state.step; })) state.step = "sense";
     state.closedReading = false;
     var cycle = activeCycle();
     state.sessionNote = "";
@@ -572,13 +575,17 @@ function shareCaption(card) {
     var handle = handleFrom(card.artist.social_url || "");
     var lines = [];
     lines.push(number ? "IX:52 — Day " + number : "IX:52");
-    lines.push(card.label + " · " + card.oracle.daily_verb.toUpperCase());
+    lines.push(card.label + " · " + card.oracle.word_of_the_day.toUpperCase());
     lines.push("");
     lines.push("Artwork by " + card.artist.artist_name);
     if (handle) lines.push(handle);
     if (reflection) {
         lines.push("");
         lines.push("Today's reflection: " + reflection);
+    }
+    if (card.oracle.incantation) {
+        lines.push("");
+        lines.push('"' + card.oracle.incantation + '"');
     }
     lines.push("");
     lines.push("Bicycle Sari-Sari Code:RED by " + EDITION_2026.instagram_handle);
@@ -641,7 +648,7 @@ function renderOracle() {
 
     var steps = el("div", "steps");
     steps.setAttribute("role", "tablist");
-    steps.setAttribute("aria-label", "Fivefold practice");
+    steps.setAttribute("aria-label", "Daily practice");
     PRACTICE_STEPS_2026.forEach(function (step) {
         var button = el("button", "step", step.label);
         button.type = "button";
@@ -650,10 +657,24 @@ function renderOracle() {
         button.addEventListener("click", function () {
             var y = window.scrollY;
             state.step = step.id;
+            var nextHash = step.id === "body" ? "#body" : "#oracle";
+            if ((location.hash || "#oracle") !== nextHash || location.pathname.replace(/\/$/, "").endsWith("/body")) {
+                history.replaceState(null, "", location.pathname.replace(/\/body\/?$/, "/") + location.search + nextHash);
+            }
             renderOracle();
             window.scrollTo(0, y);
         });
         steps.appendChild(button);
+    });
+    steps.addEventListener("keydown", function (event) {
+        if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+        var buttons = Array.prototype.slice.call(steps.querySelectorAll("[role='tab']"));
+        var index = buttons.indexOf(document.activeElement);
+        if (index < 0) return;
+        event.preventDefault();
+        var next = buttons[(index + (event.key === "ArrowRight" ? 1 : buttons.length - 1)) % buttons.length];
+        next.focus();
+        next.click();
     });
     right.appendChild(steps);
 
@@ -674,9 +695,6 @@ function renderOracle() {
     color.appendChild(el("span", "", card.suitMeta.color_name));
     right.appendChild(color);
     right.appendChild(el("p", "fine", "Edition theme. Not sampled from the artwork."));
-    var bodyLink = el("a", "text-btn", "Today’s Body & Mind Practice");
-    bodyLink.href = "#body";
-    right.appendChild(bodyLink);
 
     var share = el("div", "panel");
     share.appendChild(el("h3", "", "Share the Day"));
@@ -712,6 +730,7 @@ function renderOracle() {
     right.appendChild(record);
     layout.appendChild(right);
     mount.appendChild(layout);
+    requestAnimationFrame(function () { revealStep(steps); });
 }
 
 function stepBody(card, step) {
@@ -742,6 +761,9 @@ function stepBody(card, step) {
         wrap.appendChild(el("p", "", oracle.restoration_cue));
         wrap.appendChild(el("p", "", oracle.capacity_note));
         wrap.appendChild(capacityControl());
+    }
+    if (step === "body") {
+        wrap.appendChild(bodyPanel(card));
     }
     if (step === "renew") {
         wrap.appendChild(el("p", "", oracle.journal_prompt));
@@ -792,6 +814,14 @@ function stepBody(card, step) {
     return wrap;
 }
 
+function revealStep(steps) {
+    var selectedTab = steps.querySelector("[aria-selected='true']");
+    if (!selectedTab) return;
+    var delta = selectedTab.getBoundingClientRect().left - steps.getBoundingClientRect().left;
+    if (delta < 0) steps.scrollLeft += delta;
+    else if (delta + selectedTab.offsetWidth > steps.clientWidth) steps.scrollLeft += delta + selectedTab.offsetWidth - steps.clientWidth;
+}
+
 function copyButton(label, text) {
     var button = el("button", "ghost", label);
     button.type = "button";
@@ -826,30 +856,67 @@ function stopBodyClock() {
     bodyClock.running = false;
 }
 
-function paintBodyClock() {
-    var node = document.getElementById("bodyClock");
-    if (!node) return;
-    var minutes = Math.floor(bodyClock.left / 60);
-    var seconds = bodyClock.left % 60;
-    node.textContent = minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+function clockText(left) {
+    var minutes = Math.floor(left / 60);
+    var seconds = left % 60;
+    return minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
 }
 
-function renderBody() {
-    var mount = document.getElementById("bodyMount");
-    if (!mount) return;
-    mount.replaceChildren();
-    if (!state.cardCode) {
-        mount.appendChild(el("p", "", "Select the card you drew. This page uses that card."));
-        var choose = el("a", "", "Choose a card");
-        choose.href = "#oracle";
-        mount.appendChild(choose);
-        return;
-    }
-    var card = getCard(state.cardCode);
+function paintBodyClock() {
+    var node = document.getElementById("bodyClock");
+    if (node) node.textContent = clockText(bodyClock.left);
+    var guide = document.getElementById("breathGuide");
+    if (guide) guide.classList.toggle("is-on", bodyClock.running);
+}
+
+function blockMinutes(list) {
+    return (list || []).reduce(function (total, item) { return total + (item.minutes || 0); }, 0);
+}
+
+function doseLine(item) {
+    var parts = [];
+    if (item.sets && item.reps) parts.push(item.sets + " × " + item.reps + " reps");
+    else if (item.sets && item.durationSeconds) parts.push(item.sets + " × " + item.durationSeconds + " sec");
+    else if (item.durationMinutes) parts.push(item.durationMinutes + " min");
+    else if (item.minutes) parts.push(item.minutes + " min");
+    if (item.restSeconds) parts.push(item.restSeconds + " sec rest");
+    return parts.join(" · ");
+}
+
+function exerciseNode(item, done, key) {
+    var block = el("div", "exercise");
+    block.appendChild(el("strong", "", item.name));
+    block.appendChild(el("p", "fine", doseLine(item)));
+    var details = document.createElement("details");
+    var summary = document.createElement("summary");
+    summary.textContent = "View instructions";
+    details.appendChild(summary);
+    var list = document.createElement("ol");
+    (item.instructions || []).forEach(function (line) { list.appendChild(el("li", "", line)); });
+    details.appendChild(list);
+    if (item.easierAlternative) details.appendChild(el("p", "", "Easier: " + item.easierAlternative));
+    block.appendChild(details);
+    var label = el("label", "check-line");
+    var box = document.createElement("input");
+    box.type = "checkbox";
+    done.items = done.items || {};
+    box.checked = Boolean(done.items[key]);
+    box.addEventListener("change", function () {
+        done.items[key] = box.checked;
+        saveStore();
+    });
+    label.appendChild(box);
+    label.appendChild(document.createTextNode(" Done"));
+    block.appendChild(label);
+    return block;
+}
+
+function bodyPanel(card) {
+    var wrap = el("div");
     var routine = bodyFor(card.code);
     if (!routine) {
-        mount.appendChild(el("p", "", "This card has no Body & Mind routine."));
-        return;
+        wrap.appendChild(el("p", "", "This card has no Body & Mind routine."));
+        return wrap;
     }
     var variant = routine.capacity_variants[state.capacity] || routine.capacity_variants.ordinary;
     var clockKey = card.code + ":" + state.capacity;
@@ -858,69 +925,60 @@ function renderBody() {
         bodyClock.key = clockKey;
         bodyClock.left = variant.total_minutes * 60;
     }
-    mount.appendChild(el("p", "fine", "Choose movements that suit your body and adjust or stop if needed."));
-    var head = el("div", "body-head");
-    head.appendChild(el("h2", "", card.label));
-    head.appendChild(el("p", "", "Artwork by " + card.artist.artist_name));
-    head.appendChild(el("p", "verb", card.oracle.daily_verb));
-    head.appendChild(el("p", "", "About " + variant.total_minutes + " minutes · " + variant.physical_minutes + " movement, " + variant.mental_minutes + " attention" + (variant.rest_minutes ? ", " + variant.rest_minutes + " transition" : "")));
-    mount.appendChild(head);
-    mount.appendChild(capacityControl());
-    if (state.capacity === "recovery") {
-        mount.appendChild(el("p", "", "This is optional. You can skip it and the day still counts."));
-    }
+    var mode = CAPACITY_MODES_2026.filter(function (item) { return item.id === state.capacity; })[0];
+    wrap.appendChild(el("p", "fine", "Choose movements that suit your body and adjust or stop if needed."));
+    wrap.appendChild(el("p", "", "Selected capacity: " + mode.label + ". Total time: " + variant.total_minutes + " minutes."));
+    wrap.appendChild(capacityControl());
+    if (variant.optional) wrap.appendChild(el("p", "", "Optional. You can stop or skip this, and the day is not missed."));
+    var physicalMinutes = blockMinutes(variant.warmup) + blockMinutes(variant.physical) + blockMinutes(variant.cooldown);
+    var mentalMinutes = blockMinutes(variant.mental);
     var grid = el("div", "body-grid");
-    grid.appendChild(practiceBlock("Physical practice", routine.physical_title, routine.physical_description, variant.physical_steps, variant.physical_minutes, routine.accessibility_alternative, "physical"));
-    grid.appendChild(practiceBlock("Mental practice", routine.mental_title, routine.mental_description, variant.mental_steps, variant.mental_minutes, "", "mental"));
-    mount.appendChild(grid);
-    mount.appendChild(el("p", "", routine.philosophical_connection));
-    mount.appendChild(el("p", "fine", "Equipment: " + routine.equipment));
-    var timer = el("div", "panel body-timer");
-    timer.appendChild(el("h3", "", "Optional timer"));
-    var clock = el("p", "body-clock", "");
-    clock.id = "bodyClock";
-    timer.appendChild(clock);
-    paintBodyClock();
-    var actions = el("div", "actions");
-    actions.appendChild(bodyClockButton("Start", function () {
-        if (bodyClock.running) return;
-        if (bodyClock.left <= 0) bodyClock.left = variant.total_minutes * 60;
-        bodyClock.running = true;
-        bodyClock.timer = window.setInterval(function () {
-            if (bodyClock.left > 0) bodyClock.left -= 1;
-            paintBodyClock();
-            if (bodyClock.left <= 0) {
-                stopBodyClock();
-                var note = document.getElementById("bodyClockNote");
-                if (note) note.textContent = "The time you set is over.";
-            }
-        }, 1000);
-    }));
-    actions.appendChild(bodyClockButton("Pause", function () { stopBodyClock(); }));
-    actions.appendChild(bodyClockButton("Stop", function () {
-        stopBodyClock();
-        bodyClock.left = variant.total_minutes * 60;
-        paintBodyClock();
-        var note = document.getElementById("bodyClockNote");
-        if (note) note.textContent = "";
-    }));
-    timer.appendChild(actions);
-    var note = el("p", "fine", "");
-    note.id = "bodyClockNote";
-    timer.appendChild(note);
-    mount.appendChild(timer);
+    grid.appendChild(movementColumn(routine, variant, physicalMinutes));
+    grid.appendChild(mentalColumn(routine, variant, mentalMinutes));
+    wrap.appendChild(grid);
+    wrap.appendChild(bodyTimer(variant));
+    return wrap;
 }
 
-function practiceBlock(kicker, title, description, steps, minutes, alternative, kind) {
+function movementColumn(routine, variant, minutes) {
     var panel = el("section", "panel");
-    panel.appendChild(el("p", "meta", kicker + " · " + minutes + " min"));
-    panel.appendChild(el("h3", "", title));
-    panel.appendChild(el("p", "", description));
-    var list = document.createElement("ol");
-    steps.forEach(function (step) { list.appendChild(el("li", "", step)); });
-    panel.appendChild(list);
-    if (alternative) panel.appendChild(el("p", "", alternative));
+    panel.appendChild(el("p", "meta", "Physical · " + minutes + " min"));
+    panel.appendChild(el("h3", "", routine.physical_title));
     var done = bodyCompletion(state.cardCode);
+    [["Warm-up", variant.warmup], ["Main", variant.physical], ["Cool-down", variant.cooldown]].forEach(function (group) {
+        if (!group[1] || !group[1].length) return;
+        panel.appendChild(el("p", "meta", group[0]));
+        group[1].forEach(function (item, index) {
+            panel.appendChild(exerciseNode(item, done, group[0] + ":" + index + ":" + item.name));
+        });
+    });
+    panel.appendChild(sectionCheck(done, "physical", "Mark physical done"));
+    return panel;
+}
+
+function mentalColumn(routine, variant, minutes) {
+    var panel = el("section", "panel");
+    panel.appendChild(el("p", "meta", "Mental · " + minutes + " min"));
+    panel.appendChild(el("h3", "", routine.mental_title));
+    var paced = variant.mental.some(function (item) {
+        return /4 seconds/.test((item.instructions || []).join(" ")) && /6 seconds/.test((item.instructions || []).join(" "));
+    });
+    if (paced) {
+        var guide = el("div", "breath-guide");
+        guide.id = "breathGuide";
+        guide.setAttribute("aria-hidden", "true");
+        panel.appendChild(guide);
+        panel.appendChild(el("p", "fine", "The circle expands for about 4 seconds and settles for about 6 while the timer runs."));
+    }
+    var done = bodyCompletion(state.cardCode);
+    variant.mental.forEach(function (item, index) {
+        panel.appendChild(exerciseNode(item, done, "Mental:" + index + ":" + item.name));
+    });
+    panel.appendChild(sectionCheck(done, "mental", "Mark mental done"));
+    return panel;
+}
+
+function sectionCheck(done, kind, text) {
     var label = el("label", "check-line");
     var box = document.createElement("input");
     box.type = "checkbox";
@@ -930,9 +988,50 @@ function practiceBlock(kicker, title, description, steps, minutes, alternative, 
         saveStore();
     });
     label.appendChild(box);
-    label.appendChild(document.createTextNode(kind === "physical" ? " Mark movement done" : " Mark attention done"));
-    panel.appendChild(label);
-    return panel;
+    label.appendChild(document.createTextNode(" " + text));
+    return label;
+}
+
+function bodyTimer(variant) {
+    var timer = el("div", "panel body-timer");
+    timer.appendChild(el("h3", "", "Optional timer"));
+    var clock = el("p", "body-clock", "");
+    clock.id = "bodyClock";
+    clock.textContent = clockText(bodyClock.left);
+    timer.appendChild(clock);
+    var actions = el("div", "actions");
+    actions.appendChild(bodyClockButton("Start", function () { runBodyClock(variant, true); }));
+    actions.appendChild(bodyClockButton("Pause", function () { stopBodyClock(); paintBodyClock(); }));
+    actions.appendChild(bodyClockButton("Resume", function () { runBodyClock(variant, false); }));
+    actions.appendChild(bodyClockButton("Finish", function () {
+        stopBodyClock();
+        bodyClock.left = 0;
+        paintBodyClock();
+        var note = document.getElementById("bodyClockNote");
+        if (note) note.textContent = "Stopped. Nothing else is required.";
+    }));
+    timer.appendChild(actions);
+    var note = el("p", "fine", "");
+    note.id = "bodyClockNote";
+    timer.appendChild(note);
+    return timer;
+}
+
+function runBodyClock(variant, fromStart) {
+    if (bodyClock.running) return;
+    if (fromStart || bodyClock.left <= 0) bodyClock.left = variant.total_minutes * 60;
+    bodyClock.running = true;
+    paintBodyClock();
+    bodyClock.timer = window.setInterval(function () {
+        if (bodyClock.left > 0) bodyClock.left -= 1;
+        paintBodyClock();
+        if (bodyClock.left <= 0) {
+            stopBodyClock();
+            paintBodyClock();
+            var note = document.getElementById("bodyClockNote");
+            if (note) note.textContent = "The time you set is over.";
+        }
+    }, 1000);
 }
 
 function bodyClockButton(label, onClick) {
@@ -956,8 +1055,7 @@ function capacityControl() {
             state.capacity = mode.id;
             store.capacity = mode.id;
             saveStore();
-            if (currentView() === "body") renderBody();
-            else renderOracle();
+            renderOracle();
             window.scrollTo(0, y);
             if (currentView() === "practice") renderPractice();
         });
@@ -1207,7 +1305,7 @@ function renderPractice() {
 
     var privacy = el("div", "panel");
     privacy.appendChild(el("h2", "", "On this device"));
-    privacy.appendChild(el("p", "", "Draws and notes stay in this browser. Export keeps a file. Delete removes the saved cycles from this device."));
+    privacy.appendChild(el("p", "", "Draws and notes stay in this browser. Export saves a JSON file. Import backup restores it here. Delete removes the saved cycles from this device."));
     var row = el("div", "actions");
     var exportButton = el("button", "ghost", "Export");
     exportButton.type = "button";
@@ -1225,6 +1323,7 @@ function renderPractice() {
         renderPractice();
     });
     row.appendChild(exportButton);
+    row.appendChild(importControl(privacy));
     row.appendChild(deleteButton);
     privacy.appendChild(row);
     mount.appendChild(privacy);
@@ -1255,6 +1354,141 @@ function showPracticeDay(date) {
         });
         detail.appendChild(button);
     }
+}
+
+function readPracticeBackup(text) {
+    function check(ok) {
+        if (!ok) throw new Error("Invalid practice");
+    }
+    function record(value) {
+        check(value && typeof value === "object" && !Array.isArray(value));
+        return value;
+    }
+    function date(key) {
+        check(typeof key === "string" && /^\d{4}-\d\d-\d\d$/.test(key) &&
+            new Date(key + "T00:00:00Z").toISOString().slice(0, 10) === key);
+    }
+    function card(code) {
+        check(typeof code === "string" && Object.hasOwn(oracleByCode, code));
+    }
+    function notes(map) {
+        Object.entries(record(map)).forEach(function (pair) {
+            card(pair[0]);
+            check(typeof pair[1] === "string");
+        });
+    }
+    function body(progress) {
+        record(progress);
+        check(typeof progress.physical === "boolean" && typeof progress.mental === "boolean");
+        if (progress.items !== undefined) {
+            Object.entries(record(progress.items)).forEach(function (pair) {
+                check(typeof pair[0] === "string" && typeof pair[1] === "boolean");
+            });
+        }
+    }
+    function capacity(value) {
+        check(value === undefined || CAPACITY_MODES_2026.some(function (mode) { return mode.id === value; }));
+    }
+    var data = record(JSON.parse(text.replace(/^\uFEFF/, ""), function (key, value) {
+        check(["__proto__", "constructor", "prototype"].indexOf(key) === -1);
+        return value;
+    }));
+    if (data.version === undefined || data.version === 1) {
+        check(data.cycles === undefined && Object.keys(record(data.draws)).length);
+        var id = "legacy-2026-11-17";
+        data.cycles = {};
+        data.cycles[id] = {
+            id: id,
+            start: "2026-11-17",
+            created: "2026-11-17",
+            draws: data.draws,
+            notes: data.notes || {}
+        };
+        if (data.notes === undefined) data.notes = {};
+        data.activeCycleId = id;
+        data.version = 2;
+        delete data.draws;
+    }
+    check(data.version === 2 && data.draws === undefined);
+    capacity(data.capacity);
+    if (data.notes === undefined) data.notes = {};
+    notes(data.notes);
+    Object.entries(record(data.body === undefined ? {} : data.body)).forEach(function (pair) {
+        var parts = pair[0].split(":");
+        check(parts.length === 2);
+        date(parts[0]);
+        card(parts[1]);
+        body(pair[1]);
+    });
+    var ids = Object.keys(record(data.cycles));
+    check(ids.length && typeof data.activeCycleId === "string" && ids.indexOf(data.activeCycleId) !== -1);
+    ids.forEach(function (id) {
+        var cycle = record(data.cycles[id]);
+        check(id && cycle.id === id);
+        date(cycle.start);
+        if (cycle.notes === undefined) cycle.notes = {};
+        notes(cycle.notes);
+        Object.entries(record(cycle.draws)).forEach(function (pair) {
+            date(pair[0]);
+            var draw = record(pair[1]);
+            card(draw.card_code);
+            capacity(draw.capacity);
+            if (draw.closed !== undefined) check(typeof draw.closed === "boolean");
+            if (draw.body !== undefined) body(draw.body);
+        });
+    });
+    return data;
+}
+
+function importControl(panel) {
+    var picker = el("input");
+    picker.type = "file";
+    picker.accept = ".json,application/json,text/json";
+    picker.className = "import-file";
+    picker.setAttribute("aria-label", "Choose an IX:52 practice backup");
+    var message = el("p", "fine", "");
+    message.setAttribute("role", "status");
+    panel.appendChild(picker);
+    panel.appendChild(message);
+    var button = el("label", "ghost import-button", "Import backup");
+    button.appendChild(picker);
+    button.addEventListener("click", function () {
+        picker.value = "";
+    });
+    picker.addEventListener("change", function () {
+        var file = picker.files && picker.files[0];
+        if (!file) return;
+        var reader = new FileReader();
+        reader.onload = function () {
+            var data;
+            try {
+                data = readPracticeBackup(String(reader.result || ""));
+            } catch (error) {
+                message.textContent = "Choose an IX:52 Oracle practice JSON with a saved cycle. Nothing changed.";
+                return;
+            }
+            if (!panel.isConnected) return;
+            var cycle = data.cycles[data.activeCycleId];
+            var summary = "Start date " + cycle.start + "\nRecorded draws in active cycle: " +
+                Object.keys(cycle.draws).length + "\nSaved cycles: " + Object.keys(data.cycles).length;
+            if (!window.confirm(summary + "\n\nRestore this backup? This replaces practice data on this device. Cancel to export your current practice first.")) {
+                message.textContent = "Import canceled.";
+                return;
+            }
+            try {
+                localStorage.setItem(STORE_KEY, JSON.stringify(data));
+            } catch (error) {
+                message.textContent = "Could not save. Check available storage and try again. Nothing changed.";
+                return;
+            }
+            window.location.reload();
+        };
+        reader.onerror = function () {
+            message.textContent = "Choose an IX:52 Oracle practice JSON with a saved cycle. Nothing changed.";
+        };
+        reader.readAsText(file);
+    });
+    return button;
 }
 
 function exportData() {
@@ -1334,6 +1568,10 @@ function init() {
         });
     }
     window.addEventListener("hashchange", function () { showView(currentView()); });
+    window.addEventListener("resize", function () {
+        var steps = document.querySelector(".steps");
+        if (steps) revealStep(steps);
+    });
 }
 
 init();

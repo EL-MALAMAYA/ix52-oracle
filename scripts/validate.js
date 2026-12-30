@@ -257,38 +257,80 @@ if (!archived.equals(original)) fail("2025 archive does not match data.js");
 var bodyFile = load("data/editions/2026/body.js", ["BODY_2026"]);
 var routines = bodyFile.BODY_2026;
 var routineCodes = {};
+var vague = /feel the energy|internal fire|embody the element|muscles are saying|emotions live|listen to what your/i;
+function routineMinutes(variant) {
+    return ["warmup", "physical", "mental", "cooldown"].reduce(function (total, key) {
+        return total + (variant[key] || []).reduce(function (sum, item) { return sum + (item.minutes || 0); }, 0);
+    }, 0);
+}
 if (routines.length !== 52) fail("Body & Mind should have 52 routines");
 routines.forEach(function (routine) {
     if (routineCodes[routine.card_code]) fail("Duplicate routine " + routine.card_code);
     routineCodes[routine.card_code] = true;
-    if (!routine.physical_steps.length || !routine.mental_steps.length) fail(routine.card_code + " is missing steps");
+    if (!routine.verb || !routine.theme) fail(routine.card_code + " is missing its theme");
     ["expansive", "ordinary", "constrained", "recovery"].forEach(function (mode) {
         var variant = routine.capacity_variants[mode];
-        if (!variant) fail(routine.card_code + " missing " + mode);
-        else if (variant.total_minutes > 30) fail(routine.card_code + " " + mode + " exceeds 30 minutes");
-        else if (!variant.physical_steps.length || !variant.mental_steps.length) fail(routine.card_code + " " + mode + " has empty steps");
+        if (!variant) {
+            fail(routine.card_code + " missing " + mode);
+            return;
+        }
+        if (!variant.physical.length || !variant.mental.length) fail(routine.card_code + " " + mode + " is missing a component");
+        if (routineMinutes(variant) !== variant.total_minutes) fail(routine.card_code + " " + mode + " duration does not include every block");
+        if (variant.total_minutes > 30) fail(routine.card_code + " " + mode + " exceeds 30 minutes");
+        variant.physical.concat(variant.warmup, variant.cooldown).forEach(function (item) {
+            if (!item.name || !item.instructions || item.instructions.length < 2) fail(routine.card_code + " " + mode + " has a thin exercise");
+            if (!item.sets && !item.reps && !item.durationSeconds && !item.minutes) fail(routine.card_code + " " + mode + " exercise has no dose");
+            if (vague.test(item.instructions.join(" "))) fail(routine.card_code + " uses a vague instruction");
+        });
+        variant.mental.forEach(function (item) {
+            if (!item.name || !item.instructions || item.instructions.length < 2 || !item.durationMinutes) fail(routine.card_code + " " + mode + " mental activity is incomplete");
+            if (vague.test(item.instructions.join(" "))) fail(routine.card_code + " uses a vague mental instruction");
+        });
     });
-    if (routine.capacity_variants.constrained.total_minutes > routine.capacity_variants.ordinary.total_minutes) {
-        fail(routine.card_code + " constrained is not shorter");
-    }
-    if (routine.capacity_variants.recovery.total_minutes > 10) fail(routine.card_code + " recovery exceeds 10 minutes");
+    var ordinary = routine.capacity_variants.ordinary;
+    var constrained = routine.capacity_variants.constrained;
+    var recovery = routine.capacity_variants.recovery;
+    var expansive = routine.capacity_variants.expansive;
+    if (ordinary.total_minutes < 15 || ordinary.total_minutes > 20) fail(routine.card_code + " ordinary is outside 15–20 minutes");
+    if (expansive.total_minutes < 20 || expansive.total_minutes > 30) fail(routine.card_code + " expansive is outside 20–30 minutes");
+    if (constrained.total_minutes < 5 || constrained.total_minutes > 12 || constrained.total_minutes >= ordinary.total_minutes) fail(routine.card_code + " constrained is not a shorter routine");
+    if (!recovery.optional || recovery.total_minutes > 10) fail(routine.card_code + " recovery is not optional or is too long");
 });
 oracle.forEach(function (card) {
     if (!routineCodes[card.card_code]) fail("Missing routine for " + card.card_code);
+    var routine = routines.filter(function (item) { return item.card_code === card.card_code; })[0];
+    if (routine && routine.verb !== card.daily_verb) fail(routine.card_code + " verb does not match the oracle");
 });
 var titles = routines.map(function (routine) { return routine.physical_title + "|" + routine.mental_title; });
 if (new Set(titles).size !== titles.length) fail("Body & Mind titles are not distinct");
+var signatures = routines.map(function (routine) {
+    return routine.capacity_variants.ordinary.physical.map(function (item) { return item.name; }).join("|");
+});
+if (new Set(signatures).size !== signatures.length) fail("Ordinary physical routines are not card-specific");
 var archiveBlob = JSON.stringify(archive.ORACLE_CARDS);
 routines.forEach(function (routine) {
-    routine.physical_steps.concat(routine.mental_steps).forEach(function (step) {
-        if (step.length > 40 && archiveBlob.indexOf(step) !== -1) fail("2025 text copied into " + routine.card_code);
+    ["expansive", "ordinary", "constrained", "recovery"].forEach(function (mode) {
+        var variant = routine.capacity_variants[mode];
+        ["warmup", "physical", "mental", "cooldown"].forEach(function (key) {
+            variant[key].forEach(function (item) {
+                (item.instructions || []).forEach(function (step) {
+                    if (step.length > 40 && archiveBlob.indexOf(step) !== -1) fail("2025 text copied into " + routine.card_code);
+                });
+            });
+        });
     });
 });
+var page = fs.readFileSync(path.join(root, "index.html"), "utf8");
+if (page.indexOf('href="#body"') !== -1) fail("Body & Mind is still in the primary navigation");
+if (page.indexOf('id="view-body"') !== -1) fail("Body & Mind still has a separate page");
 var caption = fs.readFileSync(path.join(root, "app.js"), "utf8");
 var hashAt = caption.indexOf('lines.push("#IX52 #Verbesque #CodeRED")');
 var urlAt = caption.indexOf('lines.push("https://ix52.maiba.studio/")');
 if (hashAt === -1 || urlAt === -1 || urlAt < hashAt) fail("Caption URL is not after the hashtags");
 if (caption.split("https://ix52.maiba.studio/").length !== 2) fail("Caption URL should be appended once");
+if (caption.indexOf("word_of_the_day.toUpperCase()") === -1) fail("Caption should use the word of the day");
+if (caption.indexOf("card.oracle.incantation") === -1) fail("Caption is missing the day's quote");
+if (caption.indexOf("Import backup") === -1 || caption.indexOf("function readPracticeBackup") === -1) fail("Practice backup import is missing");
 var pdfPath = path.join(root, "books", "the-verbesque-bible-2026.pdf");
 if (!fs.existsSync(pdfPath)) fail("Verbesque Bible PDF is missing");
 else {

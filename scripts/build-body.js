@@ -3,834 +3,355 @@
 var fs = require("fs");
 var path = require("path");
 
-function card(spec) {
-    var minutes = {
-        expansive: [12, 10, 4],
-        ordinary: [9, 8, 2],
-        constrained: [5, 4, 1],
-        recovery: [2, 2, 1]
+function ex(name, instructions, fields) {
+    var item = {
+        name: name,
+        instructions: instructions,
+        restSeconds: fields.restSeconds || 0,
+        minutes: fields.minutes,
+        easierAlternative: fields.easier || ""
     };
-    if (spec.minutes) {
-        Object.keys(spec.minutes).forEach(function (key) { minutes[key] = spec.minutes[key]; });
-    }
-    var steps = {
-        expansive: { ps: spec.eps, ms: spec.ems },
-        ordinary: { ps: spec.ps, ms: spec.ms },
-        constrained: { ps: spec.cps, ms: spec.cms },
-        recovery: { ps: spec.rps, ms: spec.rms }
-    };
-    var variants = {};
-    Object.keys(minutes).forEach(function (id) {
-        var band = minutes[id];
-        variants[id] = {
-            physical_minutes: band[0],
-            mental_minutes: band[1],
-            rest_minutes: band[2],
-            physical_steps: steps[id].ps,
-            mental_steps: steps[id].ms,
-            total_minutes: band[0] + band[1] + band[2]
-        };
-    });
+    if (fields.sets) item.sets = fields.sets;
+    if (fields.reps) item.reps = fields.reps;
+    if (fields.durationSeconds) item.durationSeconds = fields.durationSeconds;
+    return item;
+}
+
+function mind(name, instructions, minutes, category) {
+    return { name: name, instructions: instructions, durationMinutes: minutes, category: category, minutes: minutes };
+}
+
+var library = {
+    "march": ex("March in place", ["Stand tall, or sit and march the feet.", "Lift the knees only as high as is comfortable.", "Keep the movement light. Stop at the end of the minute."], { durationSeconds: 60, minutes: 1, easier: "Tap the feet on the floor while seated." }),
+    "shoulder-rolls": ex("Shoulder rolls and arm circles", ["Roll the shoulders backward slowly.", "Make small arm circles.", "Keep the neck relaxed.", "Continue for the time shown."], { durationSeconds: 60, minutes: 1, easier: "Roll the shoulders only. Skip the arm circles." }),
+    "neck-rom": ex("Neck range of motion", ["Sit tall.", "Look slowly left, center, and right.", "Tilt one ear toward the shoulder only a small distance, then the other.", "Do not force the range. Skip any direction that bothers you."], { durationSeconds: 90, minutes: 2, easier: "Turn only as far as the nose stays comfortable." }),
+    "cat-cow": ex("Cat-cow", ["On hands and knees, or seated on a chair.", "Round the back as you breathe out.", "Gently lift the chest as you breathe in.", "Move slowly for the allotted time."], { durationSeconds: 90, minutes: 2, easier: "Stay seated and only round and lengthen the upper back." }),
+    "ankle-circles": ex("Ankle circles", ["Sit with one foot lifted or resting on the opposite knee.", "Circle the ankle slowly one way, then the other.", "Repeat on the second foot."], { durationSeconds: 60, minutes: 1, easier: "Keep the foot on the floor and draw small circles with the toes." }),
+    "wrist": ex("Wrist mobility", ["Extend one arm, palm up, and gently bend the wrist with the other hand.", "Turn the palm down and repeat.", "Switch arms. Stay in an easy range."], { durationSeconds: 60, minutes: 1, easier: "Open and close the hands without pulling on the wrist." }),
+    "thoracic": ex("Seated spinal rotation", ["Sit sideways on a chair or face forward with feet planted.", "Rotate the chest to one side, using the chair for light support.", "Return to center and rotate the other way.", "Keep the movement slow."], { durationSeconds: 90, minutes: 2, easier: "Rotate only the head and upper chest a few inches." }),
+    "hip-circles": ex("Hip circles", ["Stand with a hand on a chair, or sit tall.", "Circle the hips slowly in one direction, then the other.", "Keep the circle small."], { durationSeconds: 60, minutes: 1, easier: "Seated pelvic rocks forward and back." }),
+    "ankle-rocks": ex("Ankle rocks", ["Stand facing a wall or sit with one foot forward.", "Bend the front knee so the ankle moves forward, heel down.", "Switch sides. Stay where the heel can rest down."], { durationSeconds: 60, minutes: 1, easier: "Seated, slide the foot forward and back a few inches." }),
+    "chair-squat": ex("Chair squats", ["Stand in front of a stable chair.", "Lower yourself slowly until seated or lightly touching the chair.", "Stand back up in a controlled movement.", "Rest before the next set."], { sets: 2, reps: 10, restSeconds: 30, minutes: 3, easier: "Use the chair arms to help you stand." }),
+    "wall-pushup": ex("Wall push-ups", ["Stand an arm's length from a wall.", "Place the palms on the wall at shoulder height.", "Bend the elbows and bring the chest toward the wall, then press back.", "Step closer to the wall to make it easier."], { sets: 2, reps: 8, restSeconds: 30, minutes: 3, easier: "Keep the feet closer to the wall and use a smaller bend." }),
+    "calf-raise": ex("Standing calf raises", ["Stand behind a chair and hold it lightly.", "Rise onto the balls of the feet.", "Lower the heels slowly.", "Rest before the next set."], { sets: 2, reps: 12, restSeconds: 30, minutes: 2, easier: "Seated calf raises: lift the heels while the toes stay on the floor." }),
+    "glute-bridge": ex("Glute bridges", ["Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.", "Press through the feet and lift the hips a comfortable height.", "Lower slowly.", "Rest before the next set."], { sets: 2, reps: 8, restSeconds: 30, minutes: 3, easier: "Lift the hips only a few inches, or do seated hip squeezes." }),
+    "bird-dog": ex("Bird-dogs", ["Start on hands and knees, or seated.", "Reach one arm forward and the opposite leg back only as far as you can stay steady.", "Return and switch sides. Count one repetition per side.", "Rest before the next set."], { sets: 2, reps: 6, restSeconds: 30, minutes: 3, easier: "Slide the foot back while seated and reach the opposite arm a short distance." }),
+    "dead-bug": ex("Dead bugs", ["Lie on your back with knees bent, or do the seated version.", "Lower one heel toward the floor while the low back stays comfortable.", "Return and switch sides.", "Rest before the next set."], { sets: 2, reps: 6, restSeconds: 30, minutes: 3, easier: "Seated, lift one knee, lower it, then the other knee." }),
+    "hip-hinge": ex("Standing hip hinges", ["Stand with a soft bend in the knees, hands on a chair if you like.", "Send the hips back and tip the chest forward a short distance.", "Return to standing by pressing the feet down.", "Rest before the next set."], { sets: 2, reps: 8, restSeconds: 30, minutes: 3, easier: "Smaller range, hands staying on the chair the whole time." }),
+    "reverse-lunge": ex("Supported reverse lunges", ["Hold a stable chair.", "Step one foot back and bend both knees a small amount.", "Return to standing. Alternate sides.", "Rest before the next set."], { sets: 2, reps: 6, restSeconds: 30, minutes: 3, easier: "Step back only a few inches, or march in place instead." }),
+    "step-up": ex("Low step-ups", ["Use a stable low step or the bottom stair, with a hand on a rail.", "Step up with one foot, then the other, and step back down.", "Move slowly. Count one repetition per lead foot.", "Rest before the next set."], { sets: 2, reps: 6, restSeconds: 30, minutes: 3, easier: "Tap the step with the toes without standing all the way up." }),
+    "balance": ex("Supported single-leg balance", ["Stand beside a chair and rest a hand on it.", "Lift one foot a few inches and hold.", "Switch sides.", "Look at a still point in front of you."], { sets: 2, durationSeconds: 20, restSeconds: 20, minutes: 2, easier: "Keep the toes of the lifted foot touching the floor." }),
+    "heel-toe": ex("Heel-to-toe walking", ["Walk a short line, placing the heel just in front of the other toes.", "Use a wall or counter for light support.", "Turn slowly and walk back.", "Stop if balance feels uncertain."], { durationSeconds: 60, minutes: 2, easier: "Walk normally beside the wall with a slightly narrower stance." }),
+    "knee-raises": ex("Alternating knee raises", ["Stand by a chair or sit tall.", "Lift one knee, lower it, then the other.", "Keep the pace comfortable."], { sets: 2, reps: 8, restSeconds: 30, minutes: 2, easier: "Seated marches." }),
+    "lateral": ex("Lateral steps", ["Step to one side, then bring the other foot to meet it.", "Continue for a few steps, then return.", "Stay light on the feet."], { durationSeconds: 60, minutes: 2, easier: "Seated side leans, or small steps while holding a chair." }),
+    "cross-reach": ex("Cross-body reaches", ["Stand or sit tall.", "Reach one hand across the body at chest height.", "Return and switch sides.", "Move only through a comfortable range."], { sets: 2, reps: 8, restSeconds: 20, minutes: 2, easier: "Smaller reaches while seated." }),
+    "weight-shift": ex("Standing weight shifts", ["Stand with feet hip-width apart, a chair within reach.", "Shift the weight slowly onto one foot, then the other.", "Keep both feet on the floor."], { durationSeconds: 60, minutes: 2, easier: "Seated, shift the weight from one sitting bone to the other." }),
+    "calf-stretch": ex("Calf stretch", ["Face a wall and place one foot back.", "Keep the back heel down and bend the front knee slightly.", "Hold an easy stretch, then switch sides."], { durationSeconds: 60, minutes: 1, easier: "Seated, loop a towel around the foot and draw the toes toward you gently." }),
+    "hamstring": ex("Seated hamstring stretch", ["Sit on a chair with one leg forward, heel on the floor.", "Hinge from the hips only as far as the back of the leg feels a mild stretch.", "Switch sides."], { durationSeconds: 60, minutes: 1, easier: "A smaller hinge, or skip the stretch and rest the leg." }),
+    "hip-flexor": ex("Hip flexor stretch", ["Kneel on a cushion or stand in a short stride, holding a chair.", "Gently shift the weight forward until the front of the back hip feels a mild stretch.", "Switch sides."], { durationSeconds: 60, minutes: 1, easier: "Stay standing in a short stride without kneeling." }),
+    "chest-door": ex("Chest doorway stretch", ["Stand in a doorway or beside a wall.", "Place one forearm on the frame and turn the body slightly away.", "Hold a mild stretch across the chest, then switch sides."], { durationSeconds: 60, minutes: 1, easier: "Clasp the hands behind the back, or simply open the arms a few inches while seated." }),
+    "quad": ex("Supported quadriceps stretch", ["Hold a chair.", "Bend one knee and hold the ankle or pant leg behind you.", "Keep the knees close. Switch sides.", "Skip this if the knee objects."], { durationSeconds: 45, minutes: 1, easier: "Stand in a short stride and tuck the hips slightly. Do not pull the foot." }),
+    "figure-four": ex("Seated figure-four stretch", ["Sit tall and place one ankle across the opposite knee.", "Hinge forward slightly if you want a mild stretch.", "Switch sides. Skip if the hip or knee objects."], { durationSeconds: 60, minutes: 1, easier: "Keep the ankle lower, across the shin, and do not hinge." }),
+    "cross-shoulder": ex("Shoulder cross-body stretch", ["Bring one arm across the chest.", "Use the other hand to hold it gently in place.", "Switch sides."], { durationSeconds: 45, minutes: 1, easier: "Lay the arm across the body without pulling it." }),
+    "child": ex("Supported rest pose", ["Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.", "Rest the arms.", "Breathe ordinarily. Come up if the position is not comfortable."], { durationSeconds: 60, minutes: 1, easier: "Rest the forearms on a table and let the head hang slightly." }),
+    "side-plank": ex("Knee side support", ["Lie on one side, or sit and lean onto one forearm.", "Lift the hips only a little, or simply hold a side-lean.", "Switch sides.", "Stop if the shoulder complains."], { sets: 2, durationSeconds: 15, restSeconds: 20, minutes: 2, easier: "Stay seated and lean gently to each side." }),
+    "modified-plank": ex("Incline plank", ["Place both hands on a counter or sturdy table.", "Step the feet back until the body is a straight line you can hold easily.", "Hold, then step forward.", "Bend the knees or move the feet closer to make it easier."], { sets: 2, durationSeconds: 15, restSeconds: 30, minutes: 2, easier: "A wall lean: hands on the wall, body slightly angled." }),
+    "walk": ex("Easy walk", ["Walk indoors or just outside at a pace you could keep while talking.", "Turn around whenever you like.", "Stop while the effort is still light."], { durationSeconds: 180, minutes: 3, easier: "Walk a shorter path, or march beside a chair." }),
+    "seated-shoulder": ex("Seated shoulder mobility", ["Sit comfortably.", "Roll the shoulders, then lift them and let them drop.", "Open the arms to the sides only as far as is easy."], { durationSeconds: 120, minutes: 2, easier: "Shoulder rolls only." })
+};
+
+var mental = {
+    "paced": mind("Paced breathing", ["Sit comfortably.", "Inhale gently for about 4 seconds.", "Exhale gently for about 6 seconds.", "Do not hold the breath.", "If the count is too long, use a shorter pair that still lets the exhale be a little longer."], 4, "breathing"),
+    "paced-short": mind("Paced breathing", ["Sit or lie down.", "Inhale gently, then exhale a little longer.", "Continue for the time shown, at a pace that stays easy."], 3, "breathing"),
+    "diaphragm": mind("Diaphragmatic breathing", ["Sit or lie in a comfortable position.", "Rest a hand on the belly if you want.", "Breathe gently and let the abdomen move without forcing a deep breath.", "Continue at an easy pace."], 4, "breathing"),
+    "long-exhale": mind("Extended-exhalation breathing", ["Breathe in at a comfortable size.", "Let the exhale last slightly longer than the inhale.", "If you feel strained, return to ordinary breathing."], 4, "breathing"),
+    "slow-breath": mind("Slow breathing", ["Sit or lie down.", "Breathe at a quiet, unforced pace.", "There is no count you must hit.", "Stop whenever you want."], 3, "breathing"),
+    "pmr": mind("Progressive muscle relaxation", ["Move through the hands and arms, then the shoulders, then the legs and feet.", "Gently tense each area for about 3 to 5 seconds.", "Release for about 10 seconds and notice the change.", "Skip any area that is painful. Do not use a strong contraction."], 5, "relaxation"),
+    "pmr-short": mind("Short muscle release", ["Hands, then shoulders, then feet.", "Gently tense for about 3 seconds and release.", "Skip anything painful."], 3, "relaxation"),
+    "quiet": mind("Quiet seated rest", ["Sit or lie somewhere supported.", "Let the eyes close or rest on one still point.", "When a thought arrives, return to the feeling of the chair or the bed.", "No task follows this."], 3, "relaxation"),
+    "focus": mind("Single-task focus", ["Choose one small task.", "Work on only that task.", "When you notice a distraction, return to the task.", "Stop when the time ends, even if the task is unfinished."], 4, "attention"),
+    "focus-long": mind("Single-task focus", ["Choose one small task.", "Work on only that task for 6 minutes.", "Return when distracted.", "Stop when the time ends."], 6, "attention"),
+    "recall": mind("Read and recall", ["Read a short passage, a note, or a page you already meant to read.", "Close it.", "Name up to three main ideas in your own words.", "Stop after the recall. Do not start a second passage."], 5, "attention"),
+    "reset": mind("Attention reset", ["Write the current priority in one line.", "List up to three immediate steps.", "Choose the first step.", "Set it aside or begin it for the remaining minute. Then stop."], 4, "organization"),
+    "columns": mind("Three-column notes", ["Make three short headings: What happened, What I am assuming, What I can reasonably do next.", "Write one or two lines under each.", "Stop at the end of the time. Do not solve the whole issue."], 5, "organization"),
+    "declutter": mind("Mental declutter", ["Set the time and write unfinished tasks or concerns as they come.", "Select one item to address later or in the next small step.", "Leave the rest on the page for a later review.", "Close the note."], 4, "organization"),
+    "priority": mind("Three-step plan", ["Write the one thing that would make the next hour kinder or clearer.", "List up to three steps.", "Circle the first step only.", "Do not start a second plan."], 5, "organization"),
+    "reflect": mind("Brief reflection", ["Write one concrete event from the day.", "Write one useful observation about it.", "Write one next action or one adjustment.", "Stop after those three lines."], 4, "organization")
+};
+
+function clone(item, changes) {
+    var next = JSON.parse(JSON.stringify(item));
+    Object.keys(changes || {}).forEach(function (key) { next[key] = changes[key]; });
+    return next;
+}
+
+function sum(list) {
+    return list.reduce(function (total, item) { return total + item.minutes; }, 0);
+}
+
+function variant(parts, optional) {
+    var total = sum(parts.warmup) + sum(parts.physical) + sum(parts.mental) + sum(parts.cooldown);
     return {
-        card_code: spec.code,
-        physical_title: spec.pt,
-        physical_description: spec.pd,
-        physical_steps: spec.ps,
-        mental_title: spec.mt,
-        mental_description: spec.md,
-        mental_steps: spec.ms,
-        equipment: spec.equipment || "None. A chair is enough.",
-        accessibility_alternative: spec.access,
-        philosophical_connection: spec.why,
-        total_duration_minutes: variants.ordinary.total_minutes,
-        capacity_variants: variants
+        warmup: parts.warmup,
+        physical: parts.physical,
+        mental: parts.mental,
+        cooldown: parts.cooldown,
+        total_minutes: total,
+        optional: Boolean(optional)
     };
 }
 
-var records = [
-    card({
-        code: "hearts_ace",
-        pt: "Open Receiving",
-        pd: "Make a little room in the shoulders and hands for what is already arriving.",
-        ps: ["Sit or stand with the palms open on the thighs.", "Circle the shoulders slowly, without lifting them toward the ears.", "Rest the hands and stay with the feeling of having stopped reaching.", "Finish by noticing one thing already within arm’s length."],
-        ms: ["Name one thing that came toward you today that you did not have to chase.", "Say whether you have room for it, or whether it can wait.", "Leave the answer as it is."],
-        eps: ["Palms open, then a longer round of easy shoulder circles.", "Add a slow reach forward and back only as far as it stays comfortable.", "Rest the hands and notice two things already here, not one."],
-        ems: ["Name what arrived without being chased.", "Write one sentence about the room you actually have for it.", "If there is no room, say so. Receiving includes that answer."],
-        cps: ["Open the hands for one minute. Circle the shoulders once."],
-        cms: ["Name one thing that is already here."],
-        rps: ["Optional: rest the hands open in the lap. Stop whenever you like."],
-        rms: ["Optional: one quiet acknowledgment of something that arrived. Nothing else."],
-        access: "Stay seated. Skip the reach. Open hands on a cushion if the lap is easier.",
-        why: "Receive asks for room, not pursuit. The body practices stopping the reach."
-    }),
-    card({
-        code: "hearts_2",
-        pt: "Keep Pace",
-        pd: "Walk or step at a speed that could sit beside someone without pulling ahead.",
-        ps: ["Step in place or walk a short indoor loop at an easy pace.", "Match the steps to a comfortable breath.", "If the pace speeds up, come back to the breath.", "Stop while the pace is still kind."],
-        ms: ["Choose one feeling or one person you can keep company with for a few minutes.", "Do not fix them. Stay beside the fact of them.", "End by wishing them nothing more than an ordinary good hour."],
-        eps: ["A slightly longer easy walk, indoors or just outside the door.", "Keep the same unhurried pace. Add a minute of standing still at the end."],
-        ems: ["Keep company with one feeling and one person, separately.", "Write one sentence you could say that does not try to solve them."],
-        cps: ["Twenty slow steps, or ankle circles if you stay in the chair."],
-        cms: ["Name who or what you are sitting beside. Stop there."],
-        rps: ["Optional: feel the chair supporting you, as company that does not ask for talk."],
-        rms: ["Optional: one name, held kindly. No message required."],
-        access: "Ankle circles and a still seat replace the walk.",
-        why: "Accompany is a shared pace. The practice refuses to rush ahead of care."
-    }),
-    card({
-        code: "hearts_3",
-        pt: "Unknot the Jaw",
-        pd: "Soften the places that brace when a feeling is argued with.",
-        ps: ["Drop the jaw and let the tongue rest.", "Turn the head slowly left and right, only through a comfortable range.", "Rest the hands on the ribs and feel one breath arrive.", "Stop when the jaw stays soft."],
-        ms: ["Name one feeling in ordinary words.", "Add the sentence: “This can be here.”", "Do not correct the feeling after that."],
-        eps: ["Jaw, neck, and a gentle open of the hands.", "Stay with three breaths at the ribs after the movement."],
-        ems: ["Name the feeling, where it sits, and one person who does not need to hear it.", "Write the sentence only if you want a record."],
-        cps: ["Unclench the jaw. One slow head turn."],
-        cms: ["Say, quietly, “This feeling is here.”"],
-        rps: ["Optional: let the jaw hang for a few breaths."],
-        rms: ["Optional: no words. The feeling can be unnamed today."],
-        access: "Head turns can be tiny. Skip them if the neck is unhappy. The jaw release is enough.",
-        why: "Validate is acknowledgment, not a debate. The body stops bracing for the argument."
-    }),
-    card({
-        code: "hearts_4",
-        pt: "Find the Quieter Spot",
-        pd: "Move once toward a place that asks less of you, then stay.",
-        ps: ["Choose a chair, corner, or side of the room that feels quieter.", "Sit and let the back find support.", "If you want a layer of clothing or a blanket, take it.", "Remain there without adding a task."],
-        ms: ["Name the one boundary that would make the next hour kinder.", "Decide whether you can keep it.", "If you cannot, name the smallest version of it."],
-        eps: ["Take the quieter spot and add slow seated side bends.", "Stay longer with the boundary you chose, and notice what it protects."],
-        ems: ["Write the boundary in one sentence.", "Name who it is for: you, someone else, or both."],
-        cps: ["Sit in the quieter spot. Skip the bends."],
-        cms: ["Name one thing you will not take on in the next hour."],
-        rps: ["Optional: stay where you already are. That can be the shelter."],
-        rms: ["Optional: no boundary to design. Rest is the boundary."],
-        access: "Do not get up if getting up costs too much. Make the current seat the quieter spot.",
-        why: "Shelter is a smaller room, not a disappearance. The practice chooses a kinder perimeter."
-    }),
-    card({
-        code: "hearts_5",
-        pt: "Set the Armor Down",
-        pd: "Soften the shoulders and hands that are ready for a fight you may not need.",
-        ps: ["Let the shoulders drop.", "Open and close the hands slowly.", "A small side bend each way, only if it feels easy.", "Shake the hands once and let them rest."],
-        ms: ["Name one reply you will not send yet.", "Put the phone out of the hand if it is there.", "Leave the subject for later without calling that avoidance."],
-        eps: ["Shoulders, hands, and a slow walk to another chair.", "Add one minute of standing with the arms heavy at the sides."],
-        ems: ["Name the reply and the fear under it.", "Decide a time to look again, or decide not to send it at all."],
-        cps: ["Drop the shoulders. Open the hands once."],
-        cms: ["Name the message that can wait."],
-        rps: ["Optional: unclench one hand."],
-        rms: ["Optional: you do not have to revisit the conflict."],
-        access: "Skip the side bend. Seated shoulder drops are the whole practice.",
-        why: "Disarm is a softening of readiness. The body practices not striking."
-    }),
-    card({
-        code: "hearts_6",
-        pt: "A Hand on the Chest",
-        pd: "Use contact and a slow rock, or stillness, as a way of staying with yourself.",
-        ps: ["Place a palm on the chest or the opposite arm.", "If rocking feels good, rock slightly. If not, stay still.", "Breathe without trying to deepen it.", "Keep the hand there until the contact feels ordinary."],
-        ms: ["Tell yourself one fact that is steady.", "Do not turn it into a speech.", "Let that sentence be the reassurance."],
-        eps: ["Keep the hand, and add a short easy walk back to the chair.", "Repeat the steady fact once, then write it."],
-        ems: ["Write the steady fact and one person who might need a smaller version of it.", "You do not have to send anything."],
-        cps: ["Palm on the chest for a minute."],
-        cms: ["One steady fact, spoken once."],
-        rps: ["Optional: the hand can rest anywhere comfortable, or not at all."],
-        rms: ["Optional: no sentence. Company with yourself is enough."],
-        access: "Any contact that is welcome counts. No contact is also allowed. Stillness replaces rocking.",
-        why: "Reassure is a steady fact, not a performance of cheer. Contact makes the fact physical."
-    }),
-    card({
-        code: "hearts_7",
-        pt: "Weight on the Floor",
-        pd: "Feel the body meet the chair or the floor, and let that meeting be enough belonging.",
-        ps: ["Place both feet on the floor, or sit so the body is fully supported.", "Shift the weight slightly left and right.", "Come back to the middle.", "Stay and notice the support under you."],
-        ms: ["Finish the sentence: “I am here with…”", "Use a place, a person, or a part of yourself.", "You do not have to feel delighted about it."],
-        eps: ["Add a slow stand and sit, if that is comfortable, between the weight shifts.", "Name two things you belong with, not one."],
-        ems: ["Write the sentence and one small way you will stay in the room for the next hour."],
-        cps: ["Feet on the floor. One shift of weight."],
-        cms: ["“I am here.” That sentence is complete."],
-        rps: ["Optional: notice the bed or chair holding you. Do not get up."],
-        rms: ["Optional: belonging to your own rest counts."],
-        access: "Lying down is a valid way to feel support. Skip standing.",
-        why: "Belong is presence with what is already holding you, not a performance of fitting in."
-    }),
-    card({
-        code: "hearts_8",
-        pt: "A Small Sway",
-        pd: "A little rhythm to mark that something good happened, without turning it into a show.",
-        ps: ["Sway or take three comfortable steps.", "Let the arms be loose.", "Stop before it becomes exercise.", "If a smile comes, keep it. If not, the movement still counts."],
-        ms: ["Name one finished or kind thing from today or yesterday.", "Say what was good about it in one line.", "Do not rank it against a bigger success."],
-        eps: ["Sway a little longer, then stand still and name the good thing aloud.", "Add a second small thing only if it comes easily."],
-        ems: ["Write the good thing and who else helped it, if anyone did.", "Credit them in the same sentence."],
-        cps: ["Three easy steps or a seated sway."],
-        cms: ["Name one good thing. Stop."],
-        rps: ["Optional: no movement. A small nod is enough, or nothing."],
-        rms: ["Optional: remember one good thing without writing it down."],
-        access: "Seated sway replaces steps. No rhythm is required if the body wants quiet.",
-        why: "Celebrate marks a real good thing at its actual size. The body keeps the mark small."
-    }),
-    card({
-        code: "hearts_9",
-        pt: "Turn Slightly Aside",
-        pd: "A posture for privacy: not hiding, just not performing.",
-        ps: ["Sit and turn a little away from the busiest part of the room.", "Roll the shoulders slowly.", "Rest the hands where a notebook could go.", "Stay in that quieter angle."],
-        ms: ["Write one sentence you do not have to show anyone.", "Read it once.", "Close the note."],
-        eps: ["Hold the private posture a little longer.", "Write two sentences if the second one wants to come. One is enough."],
-        ems: ["Decide whether the sentence stays private. Either choice is complete."],
-        cps: ["Turn slightly. One shoulder roll."],
-        cms: ["One private sentence, or one private word."],
-        rps: ["Optional: close your eyes for a few breaths. No writing."],
-        rms: ["Optional: you can keep the thought unspoken."],
-        access: "If turning the torso is uncomfortable, only turn the face. Writing can be a mental sentence.",
-        why: "Confide needs a private angle. The practice makes privacy physical before it makes a sentence."
-    }),
-    card({
-        code: "hearts_10",
-        pt: "The Longer Exhale",
-        pd: "Let the out-breath be a way of setting one thing down for an hour.",
-        ps: ["Sit or walk very slowly.", "Let the exhale last a little longer than the inhale, without strain.", "If the breath tightens, return to an ordinary breath.", "End on an easy exhale."],
-        ms: ["Name one grievance you will not solve today.", "Say, “Not this hour.”", "Do not explain the grievance to yourself again."],
-        eps: ["A few more easy breaths, then a short still sit.", "Write the grievance’s name only, not its history."],
-        ems: ["Add when you might look at it again, or write “not today” and close the note."],
-        cps: ["Three longer exhales, seated."],
-        cms: ["Name the thing you are not solving today."],
-        rps: ["Optional: ordinary breathing. Do not lengthen anything if it takes effort."],
-        rms: ["Optional: forgiveness can be postponed. That is allowed."],
-        access: "Stay seated. Never force the exhale. An ordinary breath is a complete version.",
-        why: "Forgive, here, is a refusal to keep rehearsing the injury. The breath sets the hour down."
-    }),
-    card({
-        code: "hearts_jack",
-        pt: "Open the Doorway",
-        pd: "A small opening of the arms or the chest, then a return to rest.",
-        ps: ["Sit or stand.", "Open the arms to a comfortable width, then let them come back down.", "Repeat slowly a few times.", "Finish with the hands at rest, as if the door can stay ajar without you holding it."],
-        ms: ["Greet one thing already in the day: a person, a task, or your own mood.", "Do not invite an extra obligation with the greeting.", "Let the welcome be brief."],
-        eps: ["Add a slow look around the room between the arm openings.", "Name two things you can welcome without adding work."],
-        ems: ["Write a two-line welcome you might actually say. Send it only if it stays light."],
-        cps: ["Open the arms once. Let them rest."],
-        cms: ["Greet one thing already here."],
-        rps: ["Optional: a small nod toward the room from where you are lying or sitting."],
-        rms: ["Optional: welcoming your own rest is a full greeting."],
-        access: "Arm range can be tiny. A nod replaces the gesture if the shoulders are sore.",
-        why: "Welcome makes room without taking on more. The arms open and then stop holding the door."
-    }),
-    card({
-        code: "hearts_queen",
-        pt: "The Next Small Care",
-        pd: "Water, warmth, or an easy neck circle: care at the size of the next few minutes.",
-        ps: ["Drink water if you can.", "Circle the neck and wrists slowly, or skip either one.", "If you are hungry and food is near, take a few bites.", "Sit afterward without turning the care into a project."],
-        ms: ["Decide the next small care: food, rest, warmth, or a kind message.", "Do that one thing, or schedule it within the hour.", "Do not design a new health plan."],
-        eps: ["Add a second easy joint circle and a little more time with the snack or the water.", "Notice which care actually helped."],
-        ems: ["Write the care you chose and the one you are deliberately not adding today."],
-        cps: ["Water, or three wrist circles. One of them is enough."],
-        cms: ["Name the next care in four words."],
-        rps: ["Optional: water only, or simply stay warm. No circles."],
-        rms: ["Optional: being cared for by the chair is enough nurture."],
-        access: "Skip neck circles entirely if they bother you. Eating and drinking are the practice.",
-        why: "Nurture is maintenance of a person, including you. It stays at the size of one next care."
-    }),
-    card({
-        code: "hearts_king",
-        pt: "Gentle Hands",
-        pd: "Hold something you care about, or your own hands, and move slowly enough to mean it.",
-        ps: ["Hold a cup, a cloth, a tool, or your own hands.", "Turn the object once, or press the palms together lightly.", "Set it down carefully.", "Leave it where you can find it again."],
-        ms: ["Name one thing you are keeping.", "Say one reason it stays.", "Do not turn the reason into a speech about your worth."],
-        eps: ["Stay with the object a little longer.", "Name a second reason, then stop."],
-        ems: ["Write the name and the reason. That is the whole note."],
-        cps: ["Hold the object for a minute. Set it down."],
-        cms: ["Name what you are keeping."],
-        rps: ["Optional: hands resting on each other. No object needed."],
-        rms: ["Optional: cherish the fact that you stopped. One breath."],
-        access: "If holding hurts, let the object rest in the lap or on a table while you look at it.",
-        why: "Cherish is attention with the hands. The practice keeps the gesture small and specific."
-    }),
-    card({
-        code: "diamonds_ace",
-        pt: "Survey What Is Near",
-        pd: "Look through the space you can actually reach and count what is usable.",
-        ps: ["Turn the head or the chair slowly to look around the near space.", "Touch two objects you might need.", "Sit or stand back in the middle.", "Leave the rest of the room alone."],
-        ms: ["Write one resource you have.", "Write one lack.", "Stop after those two lines."],
-        eps: ["Look a little longer and touch three objects, still without tidying the whole room.", "Add where the resource lives, so you can find it later."],
-        ems: ["Keep the two lines. Add only whether the lack matters in the next hour."],
-        cps: ["Look once around. Touch one object."],
-        cms: ["One resource, one lack."],
-        rps: ["Optional: name one thing within reach without turning to look."],
-        rms: ["Optional: the inventory can be a single word."],
-        access: "A seated look is complete. No need to stand or walk the room.",
-        why: "Inventory tells the truth about what is here. Two lines are a finished stocktake."
-    }),
-    card({
-        code: "diamonds_2",
-        pt: "Shift and Return",
-        pd: "Move the weight from side to side and come back to a middle that is available today.",
-        ps: ["Stand with a hand on a chair, or rock while seated.", "Shift the weight to one side and back.", "Shift to the other side and back.", "Find a middle that does not have to be perfect."],
-        ms: ["Ask: little, enough, or not enough for the next hour?", "Answer with one of those three.", "Let the answer choose the size of the next task."],
-        eps: ["Add a few slow sit-to-stands if the chair is stable.", "Answer the question for the next hour and for the evening, separately."],
-        ems: ["Write the answer and the one task that fits it."],
-        cps: ["Three weight shifts, holding the chair."],
-        cms: ["Little, enough, or not enough. One word."],
-        rps: ["Optional: feel both sides of the body on the bed or chair. Do not shift if it costs you."],
-        rms: ["Optional: “not enough for a large task” is a balanced answer."],
-        access: "Seated rocking replaces standing. Hold a stable chair if you stand.",
-        why: "Balance is a return to a usable middle, not a permanent evenness."
-    }),
-    card({
-        code: "diamonds_3",
-        pt: "Gather Three",
-        pd: "Bring three things you actually need onto one surface. Do not start the work.",
-        ps: ["Choose one table, tray, or patch of floor.", "Bring three needed objects there. Seated reaches count.", "Line them up so you can see them.", "Step back or sit back."],
-        ms: ["List the parts of the thing you might make or repair.", "Do not begin it.", "Close the list."],
-        eps: ["Gather the three things and name why each one is there.", "Add a fourth only if it is obviously missing and close by."],
-        ems: ["Write the list of parts and the first tiny action, then do not do that action yet."],
-        cps: ["Put one object where you will see it."],
-        cms: ["Name the three parts. Do not fetch them if that is hard."],
-        rps: ["Optional: point at one thing you would gather later."],
-        rms: ["Optional: assembling can wait. The idea of the pile is enough."],
-        access: "Ask for help moving an object, or assemble the list on paper instead of moving things.",
-        why: "Assemble prepares the pieces. Starting the build is a different verb."
-    }),
-    card({
-        code: "diamonds_4",
-        pt: "One Surface",
-        pd: "Care for a single small area, then stop while the room is still unfinished.",
-        ps: ["Wipe, fold, or straighten one surface you actually use.", "Roll the shoulders afterward.", "Look at the surface once.", "Do not expand into the next surface."],
-        ms: ["Name one habit or object that needs upkeep, not reinvention.", "Decide the smallest upkeep.", "If even that is too much, resting so you can return tomorrow is the upkeep."],
-        eps: ["Care for the surface and put one tool back.", "Note what upkeep can be repeated tomorrow at the same size."],
-        ems: ["Write the upkeep as a verb small enough to survive a tired day."],
-        cps: ["Wipe or straighten one corner of the surface."],
-        cms: ["Name the habit that only needs keeping."],
-        rps: ["Optional: leave the surface. Maintenance today is the rest that lets you return."],
-        rms: ["Optional: no list. The room can stay as it is."],
-        access: "A single fold or a single wipe from the chair is a full practice.",
-        why: "Maintain keeps something working. It does not require a new system."
-    }),
-    card({
-        code: "diamonds_5",
-        pt: "Clear One Thing",
-        pd: "Remove one demand from the immediate scene and do not replace it.",
-        ps: ["Move one object out of the way, or cross one item off a list.", "Sit or stand tall for a moment afterward.", "Look at the gap you made.", "Resist filling it."],
-        ms: ["Leave the removed demand crossed out.", "Say what the gap is for: ease, time, or attention.", "Do not schedule a replacement."],
-        eps: ["Clear one object and one list item.", "Spend the extra minute noticing the room with that one thing gone."],
-        ems: ["Write what you removed and confirm you are not putting it back today."],
-        cps: ["Cross out one item, or move one object."],
-        cms: ["Say “this one can go.”"],
-        rps: ["Optional: do not clear anything. Simplifying can mean not adding."],
-        rms: ["Optional: the practice itself can be the thing you shrink."],
-        access: "Crossing out a line is enough if moving objects is tiring.",
-        why: "Simplify removes a cost. The practice is unfinished if the gap is immediately filled."
-    }),
-    card({
-        code: "diamonds_6",
-        pt: "Hand to Hand",
-        pd: "Pass a light object from one hand to the other in an easy rhythm.",
-        ps: ["Hold a cup, a stone, or a folded cloth.", "Pass it to the other hand.", "Pass it back, slowly.", "Set it down between you and the table, as if the exchange is finished."],
-        ms: ["Name one small thing you can give.", "Name one small thing you can receive.", "Both may be ordinary. Neither has to be impressive."],
-        eps: ["Keep the passing rhythm a little longer, still light.", "Write the give and the receive as a pair."],
-        ems: ["Decide which one you will actually do in the next hour. One is enough."],
-        cps: ["Pass the object twice."],
-        cms: ["Name one thing you can give that is already small."],
-        rps: ["Optional: let both hands rest. No exchange is required."],
-        rms: ["Optional: receiving rest counts as your side of the exchange."],
-        access: "Slide the object across the table instead of lifting it if grip is painful.",
-        why: "Exchange is reciprocity at a humane size. The hands practice giving and getting without scorekeeping."
-    }),
-    card({
-        code: "diamonds_7",
-        pt: "Fold and Rise",
-        pd: "A small folding-in, then an easy return upright, as a way of cutting back.",
-        ps: ["From a chair, hinge forward only as far as the back likes, or stay upright.", "Rest there for a few breaths.", "Sit up slowly.", "Leave one demand out of the afternoon on purpose."],
-        ms: ["Name the task that costs more than it gives today.", "Cross it off or move it off today.", "Do not explain yourself to an imaginary critic."],
-        eps: ["Add a second, smaller fold only if the first felt kind.", "Name a second demand and keep only one of the two cuts."],
-        ems: ["Write what you pruned and what you protected by pruning it."],
-        cps: ["One small forward rest, then sit up."],
-        cms: ["Name the one demand you are cutting today."],
-        rps: ["Optional: do not fold. Pruning can be staying with the smaller day you already have."],
-        rms: ["Optional: nothing needs to be removed except the pressure to do this fully."],
-        access: "Skip the hinge if the back complains. Naming the cut is the practice.",
-        why: "Prune reduces a cost so the rest of the day can live. It is not punishment."
-    }),
-    card({
-        code: "diamonds_8",
-        pt: "One Careful Repetition",
-        pd: "Meet a single easy motion again, learn what it asks, and stop.",
-        ps: ["Choose one motion: a sit-to-stand, a reach, or a slow step back.", "Do it once with attention.", "Rest.", "Do it once more only if the first one stayed comfortable, then stop."],
-        ms: ["Note what the repetition asked of you.", "Note whether you have met this motion before.", "Returning after a gap still counts as practice."],
-        eps: ["Three attentive repetitions at most, with rest between them.", "Write what changed between the first and the last."],
-        ems: ["Name the motion you will meet again tomorrow at the same size, not a harder one."],
-        cps: ["One repetition. Stop."],
-        cms: ["“I met it once.” That is the note."],
-        rps: ["Optional: imagine the motion, or do a tiny version with the hands only."],
-        rms: ["Optional: the gap did not erase the earlier days."],
-        access: "A hand squeeze or an ankle circle can be the repetition. Use a stable chair for sit-to-stand.",
-        why: "Practice is repetition with attention. Impressive volume is not the point."
-    }),
-    card({
-        code: "diamonds_9",
-        pt: "Place the Water",
-        pd: "Fetch or pour a glass and put it where the next hour can find it.",
-        ps: ["Fill a glass, or bring one that is already full.", "Carry it, or slide it, to the place you will be.", "Set it down.", "Sit near it."],
-        ms: ["Name what the next hour actually needs.", "If you cannot prepare for later, meet the need that is in front of you.", "Stop when that need is named or met."],
-        eps: ["Place water and one other small provision, such as a charger or a cloth.", "Name the need for the evening separately, without solving it."],
-        ems: ["Write the next need and the one provision that matches it."],
-        cps: ["Move the glass closer."],
-        cms: ["Name the need in front of you."],
-        rps: ["Optional: if water is already near, leave it. You have provisioned enough."],
-        rms: ["Optional: rest is a provision. Count it."],
-        access: "Sliding a bottle across a table replaces walking to a sink.",
-        why: "Provision is care arranged in advance at a small scale, or care met right now."
-    }),
-    card({
-        code: "diamonds_10",
-        pt: "An Upright Note",
-        pd: "Sit or stand in a comfortable line and write a single fact.",
-        ps: ["Find a seated or standing posture that feels honestly upright, not rigid.", "Hold a pen or open a note.", "Write while you are still in that posture.", "Set the pen down."],
-        ms: ["Write the date and one fact.", "Do not explain the fact.", "That sentence is the document."],
-        eps: ["Stay with the posture a little longer after writing.", "Add a second fact only if it is as plain as the first."],
-        ems: ["Read the sentence aloud once. File it where you can find it."],
-        cps: ["One sentence, any posture."],
-        cms: ["Date and one fact."],
-        rps: ["Optional: remember the fact. Do not write."],
-        rms: ["Optional: an unwritten day is not an undocumented life."],
-        access: "Dictating the sentence to yourself counts. Recline if upright posture hurts.",
-        why: "Document preserves one true line. Completeness is not the virtue."
-    }),
-    card({
-        code: "diamonds_jack",
-        pt: "Counted, Not Competed",
-        pd: "Use a count only to notice scale, then put the number down.",
-        ps: ["March, walk, or tap a knee for a short easy interval.", "Count only to keep the time human.", "Stop at a round number you chose before you started.", "Do not compare the number to anyone else’s."],
-        ms: ["Ask whether the next task is the size of the energy you have.", "Answer yes, no, or a smaller size.", "If no, name the smaller size."],
-        eps: ["A slightly longer easy count, still with a stop you chose in advance.", "Measure one task and one rest by the same kindness."],
-        ems: ["Write the measurement and then close the note. Do not keep score through the day."],
-        cps: ["Count ten easy taps."],
-        cms: ["Is this the size of the hour? Yes or no."],
-        rps: ["Optional: no counting."],
-        rms: ["Optional: “not today” is a complete measure."],
-        access: "Finger taps replace steps. Choose a tiny number before you begin.",
-        why: "Measure informs a choice. It is not a verdict on your worth."
-    }),
-    card({
-        code: "diamonds_queen",
-        pt: "Check the Ground",
-        pd: "A slow sit-to-stand or a seated press through the feet, like checking soil rather than forcing a bloom.",
-        ps: ["Sit in a stable chair.", "Press the feet down and stand, or simply press and stay seated.", "Sit again.", "Repeat only while it stays easy."],
-        ms: ["Name what you are growing: a skill, a relationship, a room, a body.", "Name the one condition it lacks.", "Do nothing more if that is all you have."],
-        eps: ["A few more easy sit-to-stands, with full rest between them.", "Name one condition you can offer this week, not all of them."],
-        ems: ["Write the thing you are growing and the single condition. Leave the harvest for later."],
-        cps: ["One foot press, seated."],
-        cms: ["Name the thing and the missing condition."],
-        rps: ["Optional: do not stand. Cultivation today is letting the ground rest."],
-        rms: ["Optional: nothing has to bloom on schedule."],
-        access: "Never stand if the chair or the body feels unsure. The foot press is the whole movement.",
-        why: "Cultivate checks conditions. It does not demand a flower today."
-    }),
-    card({
-        code: "diamonds_king",
-        pt: "Return One Thing",
-        pd: "A short loop to put one object back, then stop spending.",
-        ps: ["Pick up one object that has wandered.", "Carry or slide it home.", "Come back to your seat.", "Do not continue the tidy as a tour of the house."],
-        ms: ["Name one resource you will not spend today: money, time, or energy.", "Say where it stays.", "Leave it untouched."],
-        eps: ["Return one object and notice one system that already works.", "Protect that system by not “improving” it today."],
-        ems: ["Write what you are keeping in trust and for whom, including yourself."],
-        cps: ["Return one object, or point to where it belongs."],
-        cms: ["Name what you will not spend."],
-        rps: ["Optional: spend nothing extra. Stay where you are."],
-        rms: ["Optional: stewardship of a tired body is also keeping."],
-        access: "Pointing to the object’s home counts if carrying it is too much.",
-        why: "Steward keeps something for later. The practice spends as little as possible."
-    }),
-    card({
-        code: "clubs_ace",
-        pt: "Three Easy Paths",
-        pd: "Try three different arm or step patterns and keep the one that feels workable.",
-        ps: ["Try one easy way of reaching or stepping.", "Try a second way.", "Try a third.", "Keep the one you could repeat tomorrow, and let the others go."],
-        ms: ["Write the question a small experiment would need to answer.", "Do not run the experiment unless you want to.", "A question on paper is a valid prototype."],
-        eps: ["Try the three paths more slowly, and repeat only the keeper twice.", "Add what you would need in order to try it again, in one line."],
-        ems: ["Write the question and the smallest test. Schedule nothing if the day is already full."],
-        cps: ["Try one path. Keep it or drop it."],
-        cms: ["Write the question only."],
-        rps: ["Optional: imagine one path. Do not test it."],
-        rms: ["Optional: a prototype can be a sentence."],
-        access: "Hand paths in the lap replace steps. Stay seated.",
-        why: "Prototype asks a question of reality at a size you can finish."
-    }),
-    card({
-        code: "clubs_2",
-        pt: "Keep One Motion",
-        pd: "Try two easy movements, choose one, and repeat only that one.",
-        ps: ["Do two different easy movements.", "Choose the one that fits today.", "Repeat it a few times.", "Stop while it is still a choice and not a drill."],
-        ms: ["Pick between two options only.", "If that is hard, choose rest and accept the relief.", "Name the choice in one line."],
-        eps: ["After choosing the motion, stay with it a little longer.", "Name what you are not choosing, so the selection stays clear."],
-        ems: ["Write the choice and a time to review it. Do not reopen it before then."],
-        cps: ["Choose one motion. Do it once."],
-        cms: ["Name the option you are keeping."],
-        rps: ["Optional: choose rest out loud."],
-        rms: ["Optional: choosing rest is a selection, not a failure to select."],
-        access: "Both options can be seated gestures. There is no wrong easy choice.",
-        why: "Select closes a fantasy of doing everything. One kept motion is the practice."
-    }),
-    card({
-        code: "clubs_3",
-        pt: "A Shared Rhythm",
-        pd: "Tap or step a simple rhythm you could share, even if you are alone in the room.",
-        ps: ["Tap a table or your thigh in a slow pattern.", "Or step in time with a song you already like, quietly.", "Keep it light enough to talk over.", "Let the rhythm end cleanly."],
-        ms: ["Write one question you could offer someone later.", "Do not attach a deadline you cannot keep.", "If you cannot meet anyone, the question can be for your future self."],
-        eps: ["Keep the rhythm and add a second, still simple, pattern.", "Write the question and who it is for."],
-        ems: ["Decide whether the question will be sent. Unsent is allowed."],
-        cps: ["Tap eight slow beats."],
-        cms: ["Write the question. No deadline."],
-        rps: ["Optional: listen to a rhythm that is already in the room. Do not add one."],
-        rms: ["Optional: cooperating with your limit is the partnership today."],
-        access: "Finger taps replace steps. Silence the music if sound is too much.",
-        why: "Collaborate is a rhythm two people could share. Being alone does not cancel the practice."
-    }),
-    card({
-        code: "clubs_4",
-        pt: "Inside a Short Frame",
-        pd: "Move only until a small, pre-chosen frame closes.",
-        ps: ["Decide the frame before you start: a song, or a few minutes.", "Move comfortably inside it: steps, reaches, or a seated shift.", "When the frame ends, stop, even mid-motion.", "Sit down on purpose."],
-        ms: ["Name when this piece of work stops today.", "Write that time or that boundary.", "The work may be unfinished. The frame still closes."],
-        eps: ["Use a slightly longer frame you still chose in advance.", "After it closes, note what remains without reopening the frame."],
-        ems: ["Write the stopping line you will use when the frame ends."],
-        cps: ["One minute of easy movement, then stop."],
-        cms: ["Name the stopping time."],
-        rps: ["Optional: the frame can be “I am not starting.”"],
-        rms: ["Optional: a closed frame protects the rest of the day."],
-        access: "Seated movement inside the frame is complete. Use a visible clock so you do not negotiate with yourself.",
-        why: "Frame makes an ending. An ending is part of the work."
-    }),
-    card({
-        code: "clubs_5",
-        pt: "Draw in the Air",
-        pd: "Loose shapes, or three objects rearranged, with no score.",
-        ps: ["Trace a few loose shapes in the air with a hand or a foot.", "Or move three small objects until the arrangement pleases you.", "Change it once more if you want.", "Leave it. It does not have to be useful."],
-        ms: ["Spend a few minutes on something with no audience.", "Do not photograph it unless you truly want to.", "Notice whether play got serious, and drop the serious part."],
-        eps: ["Play a little longer, still without a score.", "Name what felt like play rather than output."],
-        ems: ["Write one sentence: “This was for nothing useful, and that was the point.”"],
-        cps: ["Three air shapes, or move one object."],
-        cms: ["Do one useless pleasant thing for a minute."],
-        rps: ["Optional: look at something pleasing. Do not arrange it."],
-        rms: ["Optional: play can be rest. No making required."],
-        access: "Finger drawing on a table replaces large gestures. Objects can be moved one inch.",
-        why: "Play keeps a motion from becoming a product. Uselessness is the discipline."
-    }),
-    card({
-        code: "clubs_6",
-        pt: "Rhythm and Reach",
-        pd: "Explore a comfortable rhythm and an easy reach, then give the credit of your attention to one real thing.",
-        minutes: { ordinary: [9, 8, 0], expansive: [12, 10, 4], constrained: [5, 3, 0], recovery: [2, 2, 0] },
-        ps: ["Two minutes: march or step in place at a comfortable pace, or tap the feet while seated.", "Three minutes: slow alternating arm reaches and easy shoulder movement.", "Two minutes: a gentle side-to-side shift.", "Two minutes: slow down and recover."],
-        ms: ["Identify something worthwhile that deserves more attention.", "Write or mentally note why it matters.", "Choose one small way to help that person, idea, or effort become visible."],
-        eps: ["Keep the stepping and the reaches comfortable, and add a little time rather than speed.", "Name the person or idea aloud, with their name attached.", "Rest before you do anything public with the credit."],
-        ems: ["Write why it matters and the exact small way you will point to it.", "Include their name in the same sentence as the work."],
-        cps: ["Five minutes of gentle seated reaching or stepping, then stop."],
-        cms: ["Three minutes: name one person or idea and one way to credit them."],
-        rps: ["Optional: two minutes of comfortable movement, or rest in the chair."],
-        rms: ["Optional: a short mental acknowledgment. No task has to be completed."],
-        access: "Every step has a seated version: foot taps, small arm reaches, and a side shift of the ribs. Skip any reach that bothers the shoulder.",
-        why: "Amplify gives attention with the name attached. A small rhythm is enough to bring something worthwhile into view."
-    }),
-    card({
-        code: "clubs_7",
-        pt: "Leave and Come Back",
-        pd: "Do an easy motion, pause, and return to it once. The return is the practice.",
-        ps: ["Choose a simple reach or step.", "Do it, then pause completely.", "Come back to the same motion once.", "Stop. The pause is part of the set, not a failure."],
-        ms: ["Touch the unfinished thing: open the file, hold the tool, or read the last line.", "That return is enough.", "You do not have to advance it."],
-        eps: ["Leave and return twice, with a real pause between.", "Read the last line and write the first word of a possible next line, then stop."],
-        ems: ["Name the day you left and the fact that you came back. The missed time stays in the story without canceling it."],
-        cps: ["One motion, one pause, one return."],
-        cms: ["Open the unfinished thing and close it again."],
-        rps: ["Optional: do not return to the work. Returning to rest is persistence too."],
-        rms: ["Optional: a missed day is not a broken practice."],
-        access: "The motion can be opening and closing one hand. The unfinished thing can be touched with the eyes only.",
-        why: "Persist is coming back, not never stopping. The pause is allowed inside the verb."
-    }),
-    card({
-        code: "clubs_8",
-        pt: "Change One Detail",
-        pd: "Repeat a simple motion, then change only the speed or the side.",
-        ps: ["Do an easy reach or step.", "Repeat it.", "Change one detail: slower, or the other side.", "Keep the new version only if it is kinder or clearer."],
-        ms: ["Write the one change you would make next time.", "Do not make it today unless you want to.", "The written change is an iteration of the plan."],
-        eps: ["Try two single-detail changes, not a redesign.", "Keep the one you would actually repeat."],
-        ems: ["Write the change and what you are refusing to change yet."],
-        cps: ["Do the motion once. Change nothing if even that is enough to notice."],
-        cms: ["Write one change. Stop."],
-        rps: ["Optional: no change today. Leaving the plan untouched is allowed."],
-        rms: ["Optional: iteration can be a sentence tomorrow."],
-        access: "Change which finger taps, or how slow the breath is. Stay seated.",
-        why: "Iterate changes one detail and leaves the rest alone."
-    }),
-    card({
-        code: "clubs_9",
-        pt: "Drop the Extra",
-        pd: "Do three small movements, then repeat only the one that belonged.",
-        ps: ["Make three easy gestures.", "Notice which one the body did not need.", "Repeat only the one that belonged.", "Let the other two go."],
-        ms: ["Find the sentence, task, or object that matters.", "Leave the rest for another day.", "Do not polish the remainder."],
-        eps: ["After dropping the extra gesture, stay with the keeper a little longer.", "Cross out two items, not one."],
-        ems: ["Write the keeper sentence and pile the rest under “later,” unread."],
-        cps: ["One gesture. Decide if it stays."],
-        cms: ["Underline one sentence. Close the page."],
-        rps: ["Optional: edit nothing. A rough day can stay rough."],
-        rms: ["Optional: leaving a draft untouched is allowed."],
-        access: "Gestures can be three finger movements. Editing can be mental, with no pen.",
-        why: "Edit keeps what belongs and releases the rest. It is not a demand to refine everything."
-    }),
-    card({
-        code: "clubs_10",
-        pt: "Join Two Motions",
-        pd: "Link two small motions you already know into one short sequence.",
-        ps: ["Choose two easy motions you have already done today or know well.", "Do them separately.", "Link them once, slowly.", "Stop before you add a third."],
-        ms: ["Name where the new thing will live: a notebook, a shelf, or a time of day.", "Do not install the whole system.", "The seam is enough."],
-        eps: ["Link the two motions twice, with a breath between.", "Name the home for the new thing and the one piece you are not sewing in yet."],
-        ems: ["Write the seam: what joins, and what stays separate."],
-        cps: ["Do two motions once each. Do not link them if linking feels like too much."],
-        cms: ["Name where it will live."],
-        rps: ["Optional: leave the pieces side by side in your mind."],
-        rms: ["Optional: integration can wait for thread."],
-        access: "Two hand motions joined by a pause are a full sequence.",
-        why: "Integrate makes a seam, not a new identity. Two pieces and a join are enough."
-    }),
-    card({
-        code: "clubs_jack",
-        pt: "Stand and Let the Arms Rest",
-        pd: "A posture for saying something plainly, without a manifesto.",
-        ps: ["Sit or stand in a way you could speak from.", "Let the arms rest open, not wide.", "Take one easy breath there.", "Sit back down when the posture has been honest."],
-        ms: ["Write the announcement in two lines.", "Save it as a draft.", "Send it only if it still feels kind later."],
-        eps: ["Hold the speaking posture a little longer, then read the two lines aloud to the room.", "Revise only for kindness, not for grandeur."],
-        ems: ["Decide the audience: one person, a notebook, or no one yet."],
-        cps: ["Sit tall for three breaths."],
-        cms: ["Two lines in a draft. Do not send."],
-        rps: ["Optional: no announcement. Silence can be the true report."],
-        rms: ["Optional: you do not owe a public sentence."],
-        access: "Speaking posture can be fully seated and fully quiet. The draft can stay unsent.",
-        why: "Announce says what is true at a size other people can hear. Two lines are complete."
-    }),
-    card({
-        code: "clubs_queen",
-        pt: "Teach It Slowly",
-        pd: "Perform one easy motion slowly enough that you could explain it.",
-        ps: ["Choose a motion you already know.", "Do it slowly enough to narrate.", "Narrate it in plain words, aloud or silent.", "Stop when the explanation is clear, not when it is impressive."],
-        ms: ["Write one piece of guidance.", "Leave the choice with the other person, or with your future self.", "Do not add a second lesson."],
-        eps: ["Teach the motion once more, even slower.", "Write the guidance and the limit: what you are not asking them to do."],
-        ems: ["Address the note to a real person or to yourself. Keep their freedom in the last line."],
-        cps: ["Narrate one motion in a single sentence while you do it."],
-        cms: ["One piece of guidance. No assignment attached."],
-        rps: ["Optional: do not teach. Mentoring yourself into rest is enough."],
-        rms: ["Optional: no lesson today."],
-        access: "Narrate a breath or a hand open. No standing demonstration.",
-        why: "Mentor offers one piece of guidance and leaves the choice where it belongs."
-    }),
-    card({
-        code: "clubs_king",
-        pt: "Shake and Set Down",
-        pd: "Loosen the hands, then place them still, as a way of putting the work down.",
-        ps: ["Loosen the fingers and shake the hands lightly, or wiggle them if shaking feels like too much.", "Let the hands become still.", "Place them on the thighs or the table.", "Leave them there."],
-        ms: ["Name what is no longer in your hands today.", "Say it once.", "Do not pick it back up to check."],
-        eps: ["Add a short walk away from the work surface and back, without sitting down to restart.", "Write what you released and what remains safe without you."],
-        ems: ["Name the review time, if any. If there is none, write “set down.”"],
-        cps: ["Wiggle the fingers. Place the hands down."],
-        cms: ["Name one thing you are not carrying for the rest of today."],
-        rps: ["Optional: the hands can simply rest. No shake."],
-        rms: ["Optional: releasing the idea of a perfect day is enough."],
-        access: "Skip shaking if it jars you. Stillness of the hands is the whole release.",
-        why: "Release gives the work back to the day. The hands practice not checking."
-    }),
-    card({
-        code: "spades_ace",
-        pt: "A Still Look",
-        pd: "Stay in one place and turn the gaze, collecting facts rather than opinions.",
-        ps: ["Sit or stand without performing.", "Turn the head slowly to look left, ahead, and right.", "Let the eyes rest on one ordinary object.", "Come back to the middle."],
-        ms: ["Name five things you can see.", "Do not interpret them.", "Five facts are a complete observation."],
-        eps: ["Look a little longer, and add what you can hear.", "Keep facts and interpretations in separate sentences, and stop after the facts."],
-        ems: ["Write the five things. No thesis paragraph."],
-        cps: ["Look at one object. Name it."],
-        cms: ["Name three things you can see."],
-        rps: ["Optional: eyes closed, or open. No inventory required."],
-        rms: ["Optional: noticing the dark, or the ceiling, is enough."],
-        access: "Eye movement can be minimal. Name sounds if looking is tiring.",
-        why: "Observe collects facts. Meaning can wait."
-    }),
-    card({
-        code: "spades_2",
-        pt: "Two Ways of Sitting",
-        pd: "Try a taller seat and a supported seat, and notice which is kinder. That difference is the distinction.",
-        ps: ["Sit in a taller, easy posture.", "Then sit fully supported, even if you slump a little.", "Notice which one the body prefers today.", "Stay with the kinder one."],
-        ms: ["Finish the sentence: “This is tiredness, not proof that…”", "Or use another distinction that is true.", "One distinction is enough."],
-        eps: ["Add a third comparison only if it stays kind: feet up, or feet down.", "Write the distinction so you can see it is not a verdict."],
-        ems: ["Name what the feeling is, and what it is not."],
-        cps: ["Choose the kinder seat immediately."],
-        cms: ["One distinction, spoken once."],
-        rps: ["Optional: do not compare. The supported seat can be the whole choice."],
-        rms: ["Optional: you do not have to sort your history."],
-        access: "Both postures can be reclined variations. There is no correct posture.",
-        why: "Distinguish separates a fact from a verdict. The body supplies the comparison."
-    }),
-    card({
-        code: "spades_3",
-        pt: "Walk the Question",
-        pd: "A slow walk, or ankle circles, while one question is allowed to be simple.",
-        ps: ["Walk slowly indoors, or circle the ankles if you stay seated.", "Keep the movement quieter than the question.", "Stop walking when the question is asked, even if it is unanswered.", "Sit."],
-        ms: ["Ask: “Is this necessary today?”", "Answer yes, no, or not yet.", "Do not ask a second question."],
-        eps: ["A slightly longer slow walk.", "If the answer is yes, name the smallest necessary form. If no, leave it."],
-        ems: ["Write the question and the answer. Close the note."],
-        cps: ["Ankle circles while you ask the question once."],
-        cms: ["Yes, no, or not yet."],
-        rps: ["Optional: do not ask. Rest can be the answer already."],
-        rms: ["Optional: “I don’t know yet” is a respectable answer."],
-        access: "Ankle circles or a finger tap replace the walk. One question only.",
-        why: "Question is a single inquiry, not an interrogation of the whole day."
-    }),
-    card({
-        code: "spades_4",
-        pt: "Fewer Inputs",
-        pd: "Roll the shoulders, then reduce one source of noise or demand.",
-        ps: ["Roll the shoulders slowly, or skip this if they are sore.", "Set the phone out of reach if you can.", "Sit with the reduced input for a minute.", "Do not fill the quiet immediately."],
-        ms: ["Name one thing you will not add today.", "Tell yourself, and mean it.", "If you add it later, you can notice that without calling yourself a failure."],
-        eps: ["Reduce two inputs: sound and a screen, or a tab and a notification.", "Stay with the quieter minute a little longer."],
-        ems: ["Write the thing you will not add, where you will see it before you pick the phone up."],
-        cps: ["Put one source of noise farther away."],
-        cms: ["Name the thing you will not add."],
-        rps: ["Optional: close your eyes, or dim nothing. Filtering can be doing less."],
-        rms: ["Optional: a stricter filter on a hard day is allowed."],
-        access: "If the phone must stay near, turn the screen down and look away. Skip shoulder rolls.",
-        why: "Filter chooses which verbs get trained. Removing one input is the practice."
-    }),
-    card({
-        code: "spades_5",
-        pt: "Reverse the Short Loop",
-        pd: "Go a few steps and come back, or reverse a reach, as a way of changing your mind in the body.",
-        ps: ["Take a few steps and return, or reach forward and bring the hand back.", "Do the return as carefully as the going.", "Notice that reversing is a completed motion.", "Sit where you began."],
-        ms: ["Give one decision a new time: “I will look at this tomorrow.”", "That postponement is a valid result.", "Do not reopen the decision in the next breath."],
-        eps: ["Reverse the loop twice, slowly.", "Write the new time and what you are allowed to do before then: anything except that decision."],
-        ems: ["Name what new fact, if any, made the old plan less honest."],
-        cps: ["Reach and return the hand once."],
-        cms: ["Say the new time for the decision."],
-        rps: ["Optional: do not reverse anything. Staying is a reconsideration too."],
-        rms: ["Optional: the decision can remain unmade."],
-        access: "A hand reaching and returning replaces walking.",
-        why: "Reconsider lets a plan change when the body or the facts disagree. Coming back is part of the motion."
-    }),
-    card({
-        code: "spades_6",
-        pt: "Let It Settle",
-        pd: "Sit and lengthen nothing on purpose. Let the breath and the feeling find their own level.",
-        ps: ["Sit with support.", "Breathe ordinarily.", "If an urge to solve something arises, feel the feet or the chair instead.", "Stay until the urge is a little quieter, or until you are simply done."],
-        ms: ["Choose one feeling and do not stir it.", "Do not analyze it.", "If nothing clarifies, stop stirring anyway."],
-        eps: ["Stay a little longer, still without a technique to perfect.", "Afterward, write only whether the feeling moved, not what it means."],
-        ems: ["One line: “I let it be.” Nothing explanatory."],
-        cps: ["Sit for two quiet minutes."],
-        cms: ["Do not stir. That is the whole mental practice."],
-        rps: ["Optional: lie down. Settling can be sleep, or the edge of it."],
-        rms: ["Optional: no feeling has to clarify."],
-        access: "Recline. There is no required posture and no required breath count.",
-        why: "Decant lets a mixture settle. Clarity is not always available on demand."
-    }),
-    card({
-        code: "spades_7",
-        pt: "Three Gestures, Keep One",
-        pd: "Offer the body three easy options and keep the one that makes the day kinder.",
-        ps: ["Make three easy, different gestures.", "Keep the one that feels most useful or kind.", "Let the other two go.", "Do the keeper once more, then stop."],
-        ms: ["Choose the single thing that, if done or rested through, would make the day kinder.", "Name it.", "On a recovery day, rest is allowed to be that thing."],
-        eps: ["After keeping one gesture, name the kinder task and the first two minutes of it.", "Do only those two minutes if you do anything."],
-        ems: ["Write the priority and the items that are not moral failures for being left."],
-        cps: ["One gesture. Call it the keeper."],
-        cms: ["Name the kinder thing. One phrase."],
-        rps: ["Optional: the priority is rest. No gesture."],
-        rms: ["Optional: other items are not failures."],
-        access: "All three gestures can be done with one hand while seated.",
-        why: "Prioritize keeps one kindness and releases the ranking of the rest."
-    }),
-    card({
-        code: "spades_8",
-        pt: "Within Arm’s Reach",
-        pd: "Move only inside a small area, so the limit is physical and obvious.",
-        ps: ["Choose a small zone: the chair, or a mat under the feet.", "Move only inside it: reaches, shifts, a head turn.", "When you meet the edge, stop.", "Let the edge be informative, not punishing."],
-        ms: ["Decide one thing you will not do today.", "Say it and mean it.", "The smallest constraint can steady the day."],
-        eps: ["Keep the small zone, and name a second limit only if the first one feels kind.", "Write both, and keep the kinder one if two is too many."],
-        ems: ["Write the limit where you will see it before you break it by habit."],
-        cps: ["Stay in the chair. One reach to the edge of your arm."],
-        cms: ["Name one thing you will not do."],
-        rps: ["Optional: the limit is “I will not add a practice.” Honor it."],
-        rms: ["Optional: stopping is inside the constraint, not outside it."],
-        access: "The zone can be the lap. Do not use the limit as a reason to stretch farther.",
-        why: "Constrain draws an edge so the day can be held. The edge is care."
-    }),
-    card({
-        code: "spades_9",
-        pt: "Point and Name",
-        pd: "Point toward something real, then give a feeling its closest ordinary word.",
-        ps: ["Extend a hand toward something in the room, or point from the lap.", "Name the object aloud.", "Bring the hand back.", "The pointing is only to make naming physical."],
-        ms: ["Pick the closest ordinary word for a feeling: sad, angry, tired, hungry, lonely, unsure, or another plain word.", "Do not upgrade it into a diagnosis.", "One true word is complete."],
-        eps: ["Point to two objects, then name the feeling with the same plainness.", "Add where the feeling sits, in ordinary body words."],
-        ems: ["Write the word. Do not explain it into a story unless you want one sentence of context."],
-        cps: ["Point to one thing and name it."],
-        cms: ["One ordinary word for the feeling."],
-        rps: ["Optional: no pointing. The word can be “tired,” or there can be no word."],
-        rms: ["Optional: unnamed is allowed on a recovery day."],
-        access: "A glance can replace the point. The word can be thought rather than spoken.",
-        why: "Name uses the nearest true word. It does not require a brand for the feeling."
-    }),
-    card({
-        code: "spades_10",
-        pt: "Close the Shape",
-        pd: "Bring the hands together or rest them, as a physical period at the end of a sentence.",
-        ps: ["Bring the hands together, or rest them in the lap.", "A small bow if you want one. No bow if you do not.", "Hold the closed shape for a breath.", "Open the hands only when you are actually done."],
-        ms: ["Write or say one closing sentence for the notebook, the tab, or the conversation.", "Stop after that sentence.", "Do not add a postscript."],
-        eps: ["Close the shape, then name what is finished and what is allowed to remain unfinished.", "The closing sentence covers only the finished part."],
-        ems: ["Write the closing sentence and shut the note. Do not reopen it for a better ending."],
-        cps: ["Hands in the lap. One closing word."],
-        cms: ["One closing sentence."],
-        rps: ["Optional: the day can close by stopping, with no ceremony."],
-        rms: ["Optional: an unfinished day can still be closed."],
-        access: "Hands resting is the full gesture. Skip the bow.",
-        why: "Conclude gives the day a period. A period is not a verdict."
-    }),
-    card({
-        code: "spades_jack",
-        pt: "Trace One Sensation",
-        pd: "Follow a single sensation in the shoulders, feet, or breath with a little movement, then write only what you noticed.",
-        ps: ["Find one sensation that is already present.", "Follow it with a small movement: a roll, a press of the foot, or a breath.", "Do not chase a second sensation.", "Stop when you can describe the first one plainly."],
-        ms: ["Write what you noticed, not what it means.", "One clue is enough.", "Leave the interpretation for later, or never."],
-        eps: ["Stay with the same sensation a little longer.", "Add only the conditions around it: chair, hour, noise. Still no theory."],
-        ems: ["Write the clue and the question it suggests. Do not answer the question today."],
-        cps: ["Notice one sensation. Move only if movement helps you notice."],
-        cms: ["One sentence of what you noticed."],
-        rps: ["Optional: do not investigate. Sensations can be left alone."],
-        rms: ["Optional: no notes."],
-        access: "If movement increases pain, stop and describe only what you felt before the movement.",
-        why: "Investigate gathers one clue. It does not owe a case."
-    }),
-    card({
-        code: "spades_queen",
-        pt: "Clear a Small View",
-        pd: "Slow looks or gentle neck turns, then one plain sentence instead of a circling one.",
-        ps: ["Look slowly left and right, or turn the neck only if it feels safe.", "Pause in the middle.", "Blink or soften the gaze.", "Come back to one point in the room."],
-        ms: ["Take something you have been circling.", "Write the plain version in one line.", "Stop when it is clearer, even if it is not pretty."],
-        eps: ["Repeat the slow look once more.", "Write the plain line and the foggy line above it, then cross out the foggy one."],
-        ems: ["Read the plain line aloud. If it is still muddy, shorten it, do not decorate it."],
-        cps: ["Look at one point. Soften the jaw."],
-        cms: ["One plain line."],
-        rps: ["Optional: no clarifying. Murk can wait."],
-        rms: ["Optional: you do not have to understand the day to rest in it."],
-        access: "Skip neck turns. Eye movement or none at all. The sentence can be very short.",
-        why: "Clarify shortens a circling thought into a line someone, including you, can use."
-    }),
-    card({
-        code: "spades_king",
-        pt: "Step and Stay",
-        pd: "Make one small bodily choice and remain with it long enough to feel that it was a choice.",
-        ps: ["Take a small step to one side, or choose to remain seated.", "Stay with that choice for a few breaths.", "Do not correct it immediately.", "Then return, or remain, on purpose."],
-        ms: ["Choose one thing.", "Name the choice.", "Give it a review time if it needs one. Then leave it until then."],
-        eps: ["Stay with the step a little longer.", "Name the choice, the reason in one line, and the review time."],
-        ems: ["Write the decision where you will not renegotiate it every ten minutes."],
-        cps: ["Remain seated and call that the decision, or take one small step."],
-        cms: ["Name the choice in a few words."],
-        rps: ["Optional: the decision is to stop deciding."],
-        rms: ["Optional: no review time. Rest is the resolution."],
-        access: "Remaining seated is a full choice. Do not step if balance is uncertain.",
-        why: "Decide names a choice and gives it a boundary in time. The body practices staying with it briefly."
-    })
+function byId(id) {
+    var item = library[id] || mental[id];
+    if (!item) throw new Error("Missing " + id);
+    return JSON.parse(JSON.stringify(item));
+}
+
+function scaleMain(id, mode) {
+    var item = byId(id);
+    if (mode === "ordinary") return item;
+    if (mode === "expansive") {
+        if (item.sets) {
+            item.sets += 1;
+            item.minutes += 1;
+        } else {
+            item.minutes += 1;
+            if (item.durationSeconds) item.durationSeconds += 30;
+        }
+        return item;
+    }
+    if (item.sets) {
+        item.sets = 1;
+        if (item.reps) item.reps = Math.max(4, Math.round(item.reps * 0.7));
+        item.minutes = Math.max(1, Math.round(item.minutes * 0.6));
+    } else {
+        item.minutes = Math.max(1, Math.round(item.minutes * 0.6));
+        if (item.durationSeconds) item.durationSeconds = Math.max(30, Math.round(item.durationSeconds * 0.6));
+    }
+    return item;
+}
+
+var cards = [
+    ["hearts_ace", "Receive", "Chest opening and an easy belly breath", "Open the Chest", "Diaphragmatic Breathing", ["shoulder-rolls"], ["chest-door", "cat-cow"], ["child"], "diaphragm", "seated-shoulder"],
+    ["hearts_2", "Accompany", "A shared pace and a longer exhale", "Keep an Easy Pace", "Extended Exhale", ["march"], ["lateral", "hip-circles"], ["cross-shoulder"], "long-exhale", "ankle-circles"],
+    ["hearts_3", "Validate", "Shoulder ease and muscle release", "Soften the Shoulders", "Muscle Release", ["shoulder-rolls"], ["cross-shoulder", "neck-rom"], ["child"], "pmr", "seated-shoulder"],
+    ["hearts_4", "Shelter", "A quieter seat and slow breathing", "Find a Supported Seat", "Quiet Breathing", ["neck-rom"], ["thoracic", "child"], ["cross-shoulder"], "slow-breath", "child"],
+    ["hearts_5", "Disarm", "Chest stretch and a short release", "Set the Shoulders Down", "Shoulder Release", ["shoulder-rolls"], ["chest-door", "wrist"], ["cross-shoulder"], "pmr-short", "seated-shoulder"],
+    ["hearts_6", "Reassure", "Calf ease and a steady breath", "Steady the Legs", "Steady Breath", ["ankle-circles"], ["calf-stretch", "walk"], ["child"], "diaphragm", "calf-stretch"],
+    ["hearts_7", "Belong", "Hip ease and paced breathing", "Settle the Hips", "Paced Breathing", ["hip-circles"], ["figure-four", "ankle-circles"], ["hamstring"], "paced", "figure-four"],
+    ["hearts_8", "Celebrate", "Light rhythm and a three-line note", "Light Rhythm", "Three-Line Note", ["march"], ["knee-raises", "lateral"], ["cross-shoulder"], "reflect", "seated-shoulder"],
+    ["hearts_9", "Confide", "Hip flexor ease and a short written sort", "Ease the Front of the Hip", "Sort One Concern", ["hip-circles"], ["hip-flexor", "hamstring"], ["child"], "columns", "hip-flexor"],
+    ["hearts_10", "Forgive", "A rest pose and a longer exhale", "Rest the Back", "Longer Exhale", ["cat-cow"], ["child", "cross-shoulder"], ["neck-rom"], "long-exhale", "child"],
+    ["hearts_jack", "Welcome", "Side steps and a short list", "Open the Room", "Park the Extra List", ["ankle-circles"], ["lateral", "ankle-rocks"], ["calf-stretch"], "declutter", "ankle-circles"],
+    ["hearts_queen", "Nurture", "Supported stretches and muscle relaxation", "Care for the Legs and Chest", "Progressive Muscle Relaxation", ["ankle-circles"], ["quad", "calf-stretch"], ["child"], "pmr", "seated-shoulder"],
+    ["hearts_king", "Cherish", "A supported fold and a hamstring stretch, then quiet rest", "Rest Forward", "Quiet Rest", ["neck-rom"], ["child", "hamstring"], ["wrist"], "quiet", "child"],
+    ["diamonds_ace", "Inventory", "A first squat and push pattern, then a written stocktake", "Learn Two Basics", "Three-Column Stocktake", ["shoulder-rolls"], ["chair-squat", "wall-pushup"], ["hip-hinge"], "columns", "seated-shoulder"],
+    ["diamonds_2", "Balance", "Supported balance and slow breathing", "Balance with Support", "Paced Breathing", ["weight-shift"], ["balance", "heel-toe"], ["ankle-circles"], "paced", "weight-shift"],
+    ["diamonds_3", "Assemble", "Bridge and bird-dog, then a three-step list", "Put Two Patterns Together", "Attention Reset", ["cat-cow"], ["glute-bridge", "bird-dog"], ["child"], "reset", "cat-cow"],
+    ["diamonds_4", "Maintain", "Calves and a hip hinge, then one list to park", "Keep the Basics", "Park the Extra Tasks", ["ankle-circles"], ["calf-raise", "hip-hinge"], ["calf-stretch"], "declutter", "calf-stretch"],
+    ["diamonds_5", "Simplify", "Spine mobility and a short priority list", "Simplify the Spine", "Choose One Task", ["ankle-circles"], ["cat-cow", "thoracic"], ["hamstring"], "priority", "thoracic"],
+    ["diamonds_6", "Exchange", "Step-ups and side steps, then one timed task", "Step and Return", "One Task Only", ["march"], ["step-up", "lateral"], ["calf-stretch"], "focus", "march"],
+    ["diamonds_7", "Prune", "A smaller core pattern and a shorter list", "Trim the Effort", "Cross Off the Rest", ["dead-bug"], ["wall-pushup", "dead-bug"], ["child"], "declutter", "dead-bug"],
+    ["diamonds_8", "Practice", "Repeatable squats and calf raises, then focused attention", "Repeat Two Lifts", "Five-Minute Focus", ["march"], ["chair-squat", "calf-raise"], ["calf-stretch"], "focus", "chair-squat"],
+    ["diamonds_9", "Provision", "A short walk and a bridge, then the next three steps", "Prepare the Next Hour", "Three-Step Plan", ["march"], ["walk", "glute-bridge"], ["hip-flexor"], "priority", "walk"],
+    ["diamonds_10", "Document", "A hip hinge and bird-dog, then three written lines", "Note the Position", "Three Lines", ["shoulder-rolls"], ["hip-hinge", "bird-dog"], ["hamstring"], "reflect", "hip-hinge"],
+    ["diamonds_jack", "Measure", "A measured walk and a balance hold", "Count Only the Form", "Set the Next Step", ["weight-shift"], ["heel-toe", "balance"], ["ankle-circles"], "reset", "balance"],
+    ["diamonds_queen", "Cultivate", "Squats and a hip-flexor stretch, then a written check", "Tend the Basics", "What Needs One Condition", ["hip-circles"], ["chair-squat", "hip-flexor"], ["hamstring"], "columns", "hip-flexor"],
+    ["diamonds_king", "Steward", "Bridges and calf raises, then one kept task", "Keep What Works", "Keep One Item", ["ankle-rocks"], ["glute-bridge", "calf-raise"], ["calf-stretch"], "declutter", "calf-raise"],
+    ["clubs_ace", "Prototype", "A first circuit of squat, wall push-up, and marching", "Try a Small Circuit", "Name the First Test", ["march"], ["chair-squat", "wall-pushup", "knee-raises"], ["cross-shoulder"], "reset", "march"],
+    ["clubs_2", "Select", "Bird-dog and dead bug, then one chosen task", "Choose One Pattern", "Work on One Thing", ["cat-cow"], ["bird-dog", "dead-bug"], ["child"], "focus", "bird-dog"],
+    ["clubs_3", "Collaborate", "Side steps and cross-body reaches, then a timed focus", "Share a Rhythm", "Stay with One Task", ["march"], ["lateral", "cross-reach"], ["cross-shoulder"], "focus", "cross-reach"],
+    ["clubs_4", "Frame", "Timed marching and wall push-ups inside a short window", "Move Inside a Timer", "Stop When the Timer Ends", ["march"], ["wall-pushup", "knee-raises"], ["chest-door"], "focus", "march"],
+    ["clubs_5", "Play", "Light side steps and knee raises with no score", "Move without a Score", "Read and Recall", ["shoulder-rolls"], ["lateral", "knee-raises"], ["cross-shoulder"], "recall", "lateral"],
+    ["clubs_6", "Amplify", "A full-body set and a focus block that stays moderate", "Full-Body Activation", "Breathing and Focus", ["march", "shoulder-rolls"], ["chair-squat", "wall-pushup", "calf-raise"], ["calf-stretch", "cross-shoulder"], "paced", "seated-shoulder"],
+    ["clubs_7", "Persist", "Squats, bridges, and calf raises, returned to at an easy pace", "Return to the Set", "Return to the Task", ["march"], ["chair-squat", "glute-bridge", "calf-raise"], ["calf-stretch"], "focus", "chair-squat"],
+    ["clubs_8", "Iterate", "Bird-dog, dead bug, and a wall push-up with one change of pace", "Change One Detail", "Stay with the Revision", ["cat-cow"], ["bird-dog", "dead-bug", "wall-pushup"], ["child"], "focus", "cat-cow"],
+    ["clubs_9", "Edit", "A shorter support hold and a shorter list", "Keep the Short Version", "Keep One Line", ["shoulder-rolls"], ["modified-plank", "side-plank"], ["chest-door"], "declutter", "modified-plank"],
+    ["clubs_10", "Integrate", "Squat, bird-dog, and bridge joined into one short session", "Join Three Patterns", "Join the Next Steps", ["hip-circles"], ["chair-squat", "bird-dog", "glute-bridge"], ["hamstring"], "priority", "chair-squat"],
+    ["clubs_jack", "Announce", "Hip hinge and calf raises, then a plain three-step note", "Stand and Speak from a Stable Base", "Write the Next Step Plainly", ["shoulder-rolls"], ["hip-hinge", "calf-raise"], ["chest-door"], "reset", "hip-hinge"],
+    ["clubs_queen", "Mentor", "Slow bird-dogs and bridges, then a read-and-recall", "Teach the Pace", "Read and Recall", ["cat-cow"], ["bird-dog", "glute-bridge"], ["child"], "recall", "bird-dog"],
+    ["clubs_king", "Release", "Easy marching and a shoulder stretch, then a long exhale", "Put the Arms Down", "Extended Exhale", ["march"], ["cross-shoulder", "lateral"], ["child"], "long-exhale", "cross-shoulder"],
+    ["spades_ace", "Observe", "Neck and shoulder mobility, then paced breathing", "Look without Forcing Range", "Paced Breathing", ["neck-rom"], ["shoulder-rolls", "thoracic"], ["cross-shoulder"], "paced", "neck-rom"],
+    ["spades_2", "Distinguish", "A rotation and a weight shift, then a three-column note", "Two Positions", "Separate Fact from Assumption", ["weight-shift"], ["thoracic", "balance"], ["neck-rom"], "columns", "thoracic"],
+    ["spades_3", "Question", "A short walk and ankle rocks, then one written priority", "Walk the Question", "One Next Step", ["ankle-rocks"], ["walk", "ankle-circles"], ["calf-stretch"], "reset", "walk"],
+    ["spades_4", "Filter", "Wrist and upper-back mobility, then a parked list", "Reduce the Input", "Leave the Rest on the Page", ["neck-rom"], ["wrist", "thoracic"], ["cross-shoulder"], "declutter", "neck-rom"],
+    ["spades_5", "Reconsider", "A supported reverse step and a short balance walk", "Step Back and Return", "Rewrite the Next Step", ["weight-shift"], ["reverse-lunge", "heel-toe"], ["hip-flexor"], "columns", "reverse-lunge"],
+    ["spades_6", "Decant", "A rest pose and a longer exhale", "Let the Breath Settle", "Extended Exhale", ["cat-cow"], ["child", "neck-rom"], ["cross-shoulder"], "long-exhale", "child"],
+    ["spades_7", "Prioritize", "A short walk and a calf stretch, then a three-step plan", "Walk, Then Choose", "Three-Step Plan", ["march"], ["walk", "calf-stretch"], ["hamstring"], "priority", "walk"],
+    ["spades_8", "Constrain", "Movement kept close to the chair, then one parked item", "Stay in a Small Area", "Choose One Limit", ["wrist"], ["thoracic", "march"], ["cross-shoulder"], "declutter", "thoracic"],
+    ["spades_9", "Name", "Neck and shoulder stretches, then three plain lines", "Name the Range", "Write It Plainly", ["neck-rom"], ["cross-shoulder", "wrist"], ["child"], "reflect", "neck-rom"],
+    ["spades_10", "Conclude", "A shoulder stretch and a hamstring stretch, then a closing breath", "Close the Session", "Closing Breath", ["shoulder-rolls"], ["cross-shoulder", "hamstring"], ["child"], "long-exhale", "cross-shoulder"],
+    ["spades_jack", "Investigate", "Ankle rocks and neck motion, then a short read", "Check One Joint", "Read and Recall", ["ankle-rocks"], ["ankle-circles", "neck-rom"], ["calf-stretch"], "recall", "ankle-circles"],
+    ["spades_queen", "Clarify", "Upper-back rotation and a chest stretch, then three columns", "Clear the Upper Back", "Three Clear Lines", ["thoracic"], ["chest-door", "neck-rom"], ["cross-shoulder"], "columns", "thoracic"],
+    ["spades_king", "Decide", "A balance hold and a hip hinge, then one chosen step", "Choose a Side and Stay", "Name the First Step", ["weight-shift"], ["balance", "hip-hinge", "lateral"], ["calf-stretch"], "reset", "balance"]
 ];
 
-var lines = ["/* Body & Mind routines for the 52 standard cards of IX:52 2026. */", "var BODY_2026 = " + JSON.stringify(records, null, 4) + ";", ""];
-fs.writeFileSync(path.join(__dirname, "..", "data", "editions", "2026", "body.js"), lines.join("\n"));
-console.log("Wrote " + records.length + " routines");
+function budget(variant, target) {
+    var items = [];
+    ["warmup", "physical", "mental", "cooldown"].forEach(function (key) {
+        variant[key].forEach(function (item) {
+            items.push({ key: key, item: item, weight: key === "physical" || key === "mental" ? 3 : 1 });
+        });
+    });
+    if (!items.length) return variant;
+    items.forEach(function (entry) { entry.item.minutes = 1; });
+    var remaining = target - items.length;
+    var weight = items.reduce(function (sum, entry) { return sum + entry.weight; }, 0);
+    items.forEach(function (entry) {
+        var share = remaining > 0 ? Math.floor(remaining * entry.weight / weight) : 0;
+        entry.item.minutes += share;
+        entry.share = share;
+    });
+    var used = items.reduce(function (sum, entry) { return sum + entry.item.minutes; }, 0);
+    var leftover = target - used;
+    var index = 0;
+    while (leftover > 0) {
+        items[index % items.length].item.minutes += 1;
+        leftover -= 1;
+        index += 1;
+    }
+    variant.mental.forEach(function (item) { item.durationMinutes = item.minutes; });
+    ["warmup", "physical", "cooldown"].forEach(function (key) {
+        variant[key].forEach(function (item) {
+            if (!item.sets) item.durationSeconds = item.minutes * 60;
+        });
+    });
+    variant.total_minutes = target;
+    return variant;
+}
+
+function build(mode, card) {
+    if (card[0] === "clubs_6") return clubsSix(mode);
+    if (mode === "recovery") {
+        return budget(variant({
+            warmup: [],
+            physical: [byId(card[9])],
+            mental: [byId("slow-breath")],
+            cooldown: []
+        }, true), 5);
+    }
+    if (mode === "constrained") {
+        var move = scaleMain(card[6][0], "constrained");
+        var breath = clone(byId("paced-short"), {});
+        var transition = ex("Transition", ["Sit down.", "Shake the hands lightly or let them rest.", "Take one ordinary breath before the next part."], { durationSeconds: 60, minutes: 1, easier: "Remain seated." });
+        return budget(variant({ warmup: [], physical: [move], mental: [breath], cooldown: [transition] }, false), 9);
+    }
+    var warmup = card[5].map(function (id) {
+        var item = byId(id);
+        if (mode === "expansive") item.minutes += 1;
+        return item;
+    });
+    var physical = card[6].map(function (id) { return scaleMain(id, mode); });
+    var cooldown = card[7].map(function (id) {
+        var item = byId(id);
+        if (mode === "expansive") item.minutes += 1;
+        return item;
+    });
+    var mentalId = card[8];
+    var mentalItem = byId(mentalId);
+    if (mode === "expansive") {
+        mentalItem.durationMinutes = Math.min(6, mentalItem.durationMinutes + 2);
+        mentalItem.minutes = mentalItem.durationMinutes;
+    }
+    var built = variant({ warmup: warmup, physical: physical, mental: [mentalItem], cooldown: cooldown }, false);
+    var targets = { expansive: 26, ordinary: 18, constrained: 9, recovery: 5 };
+    return budget(built, targets[mode]);
+}
+
+function clubsSix(mode) {
+    if (mode === "ordinary") {
+        return variant({
+            warmup: [
+                ex("March in place", ["March for 60 seconds at a talking pace.", "If standing is tiring, march the feet while seated."], { durationSeconds: 60, minutes: 1, easier: "Seated foot taps for 60 seconds." }),
+                ex("Shoulder rolls and arm circles", ["30 seconds of slow shoulder rolls.", "30 seconds of small arm circles."], { durationSeconds: 60, minutes: 1, easier: "Shoulder rolls only." })
+            ],
+            physical: [
+                ex("Chair squats", ["Stand in front of a stable chair.", "Lower yourself slowly until seated or lightly touching the chair.", "Stand back up in a controlled movement.", "Repeat 10 times.", "Rest 30 seconds before the second set."], { sets: 2, reps: 10, restSeconds: 30, minutes: 2, easier: "Use the chair arms for support." }),
+                ex("Wall push-ups", ["Stand an arm's length from a wall, palms at shoulder height.", "Bend the elbows and bring the chest toward the wall.", "Press back to the start.", "Repeat 8 times.", "Rest 30 seconds before the second set."], { sets: 2, reps: 8, restSeconds: 30, minutes: 2, easier: "Step the feet closer to the wall." }),
+                ex("Standing calf raises", ["Hold a chair lightly.", "Rise onto the balls of the feet and lower slowly.", "Repeat 12 times.", "Rest 30 seconds before the second set."], { sets: 2, reps: 12, restSeconds: 30, minutes: 2, easier: "Seated heel lifts." })
+            ],
+            mental: [
+                mind("Paced breathing", ["Sit comfortably.", "Inhale gently for about 4 seconds.", "Exhale gently for about 6 seconds.", "Continue for 4 minutes without holding the breath.", "Shorten the count if it feels forced."], 4, "breathing"),
+                mind("Focus practice", ["Choose one small task.", "Work on that task without switching activities.", "When distracted, return to the task.", "Stop when 4 minutes end."], 4, "attention")
+            ],
+            cooldown: [
+                ex("Calf and shoulder stretch", ["Hold an easy calf stretch for about 30 seconds per side.", "Then hold an easy cross-body shoulder stretch for about 20 seconds per side."], { durationSeconds: 90, minutes: 2, easier: "Seated calf stretch with a towel, and a smaller shoulder stretch." })
+            ]
+        }, false);
+    }
+    if (mode === "expansive") {
+        return variant({
+            warmup: [
+                ex("March in place", ["March for 90 seconds at a talking pace.", "Keep the effort light enough that you could talk."], { durationSeconds: 90, minutes: 2, easier: "Seated marching." }),
+                ex("Shoulder rolls and arm circles", ["Shoulder rolls for 30 seconds.", "Arm circles for 30 seconds."], { durationSeconds: 60, minutes: 1, easier: "Shoulder rolls only." })
+            ],
+            physical: [
+                ex("Chair squats", ["Same chair squat as the ordinary set.", "Perform 3 sets of 10.", "Rest 30 seconds between sets.", "Stop early if the legs feel heavy."], { sets: 3, reps: 10, restSeconds: 30, minutes: 4, easier: "2 sets of 8 with the hands on the chair." }),
+                ex("Wall push-ups", ["3 sets of 8 wall push-ups.", "Rest 30 seconds between sets."], { sets: 3, reps: 8, restSeconds: 30, minutes: 4, easier: "2 sets of 6, feet closer to the wall." }),
+                ex("Standing calf raises", ["2 sets of 12.", "Rest 30 seconds between sets."], { sets: 2, reps: 12, restSeconds: 30, minutes: 2, easier: "Seated heel lifts, 2 sets of 10." })
+            ],
+            mental: [
+                mind("Paced breathing", ["Inhale about 4 seconds, exhale about 6.", "Continue for 5 minutes. Shorten the count if needed."], 5, "breathing"),
+                mind("Focus practice", ["Choose one small task and stay with it for 6 minutes.", "Return when distracted. Stop when the time ends."], 6, "attention")
+            ],
+            cooldown: [
+                ex("Calf and shoulder stretch", ["Calf stretch, about 30 seconds per side.", "Shoulder stretch, about 20 seconds per side.", "Then sit for the remaining time."], { durationSeconds: 120, minutes: 3, easier: "Seated versions of both stretches." })
+            ]
+        }, false);
+    }
+    if (mode === "constrained") {
+        return variant({
+            warmup: [ex("Gentle marching", ["March or tap the feet for 2 minutes.", "Stop if you want a pause, then continue at the same easy pace."], { durationSeconds: 120, minutes: 2, easier: "Seated foot taps." })],
+            physical: [
+                ex("Chair squats", ["1 set of 8 chair squats.", "Rest as needed. Use the chair arms if you want."], { sets: 1, reps: 8, restSeconds: 20, minutes: 2, easier: "1 set of 5 with arm support." }),
+                ex("Wall push-ups", ["Stand an arm's length from the wall.", "1 set of 6 wall push-ups. Step closer if you want them easier."], { sets: 1, reps: 6, restSeconds: 20, minutes: 1, easier: "1 set of 4, feet closer to the wall." })
+            ],
+            mental: [mind("Paced breathing", ["Inhale gently and exhale a little longer.", "Continue for 3 minutes."], 3, "breathing")],
+            cooldown: [ex("Transition", ["Sit down.", "Let the hands rest.", "Take one ordinary breath."], { durationSeconds: 60, minutes: 1, easier: "Already seated is fine." })]
+        }, false);
+    }
+    return variant({
+        warmup: [],
+        physical: [ex("Seated shoulder mobility", ["For 2 minutes, roll the shoulders and lift the arms only as far as is comfortable.", "Skip the arm lifts if the shoulders are sore."], { durationSeconds: 120, minutes: 2, easier: "Shoulder rolls only, or skip movement." })],
+        mental: [mind("Comfortable slow breathing", ["Breathe at an easy pace for 3 minutes.", "No count is required.", "You may stop at any time."], 3, "breathing")],
+        cooldown: []
+    }, true);
+}
+
+var records = cards.map(function (card) {
+    var variants = {
+        expansive: build("expansive", card),
+        ordinary: build("ordinary", card),
+        constrained: build("constrained", card),
+        recovery: build("recovery", card)
+    };
+    return {
+        card_code: card[0],
+        verb: card[1],
+        theme: card[2],
+        physical_title: card[3],
+        mental_title: card[4],
+        capacity_variants: variants
+    };
+});
+
+var seen = {};
+records.forEach(function (record) {
+    var key = record.capacity_variants.ordinary.physical.map(function (item) { return item.name; }).join("|") + "::" + record.capacity_variants.ordinary.mental.map(function (item) { return item.name; }).join("|");
+    if (seen[key]) throw new Error("Duplicate ordinary pair " + record.card_code + " and " + seen[key]);
+    seen[key] = record.card_code;
+});
+
+fs.writeFileSync(path.join(__dirname, "..", "data", "editions", "2026", "body.js"), "/* Concrete Body & Mind routines for the 52 standard cards. */\nvar BODY_2026 = " + JSON.stringify(records, null, 4) + ";\n");
+records.forEach(function (record) {
+    ["expansive", "ordinary", "constrained", "recovery"].forEach(function (mode) {
+        var variant = record.capacity_variants[mode];
+        var total = ["warmup", "physical", "mental", "cooldown"].reduce(function (sum, key) {
+            return sum + variant[key].reduce(function (inner, item) { return inner + item.minutes; }, 0);
+        }, 0);
+        if (total !== variant.total_minutes) throw new Error(record.card_code + " " + mode + " total mismatch");
+        if (variant.total_minutes > 30) throw new Error(record.card_code + " " + mode + " over 30");
+    });
+});
+console.log("Wrote " + records.length + " exercise routines");
+console.log("Ordinary minutes", records.map(function (record) { return record.capacity_variants.ordinary.total_minutes; }).join(","));

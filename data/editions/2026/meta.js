@@ -97,7 +97,8 @@ var PRACTICE_STEPS_2026 = [
     { id: "choose", label: "Choose", prompt: "What movement is worth making?" },
     { id: "enact", label: "Enact", prompt: "How will intention encounter reality?" },
     { id: "restore", label: "Restore", prompt: "What must remain protected?" },
-    { id: "renew", label: "Renew", prompt: "What did reality teach me?" }
+    { id: "renew", label: "Renew", prompt: "What did reality teach me?" },
+    { id: "body", label: "Body & Mind", prompt: "A practical routine for today's card." }
 ];
 
 var CAPACITY_MODES_2026 = [

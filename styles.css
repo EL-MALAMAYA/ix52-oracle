@@ -209,6 +209,22 @@ button { cursor: pointer; }
     font-size: 0.85rem;
 }
 
+.import-button {
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.import-file {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
 .solid {
     background: var(--code-red);
     border-color: var(--code-red);
@@ -468,20 +484,24 @@ h3 { font-size: 1.45rem; margin: 0 0 0.4rem; }
 }
 
 .steps {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: nowrap;
     gap: 0.35rem;
     margin: 0.8rem 0 1rem;
     max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
 }
 
-.step { min-height: 44px; min-width: 0; padding: 0.35rem 0.15rem; font-size: clamp(0.68rem, 1.5vw, 0.85rem); }
+.steps::-webkit-scrollbar { display: none; }
+
+.step { flex: 0 0 auto; min-height: 44px; padding: 0.45rem 0.85rem; font-size: 0.85rem; }
 
 .step {
     border: 1px solid var(--border);
     background: transparent;
     border-radius: 999px;
-    padding: 0.35rem 0.1rem;
     white-space: nowrap;
 }
 
@@ -659,6 +679,12 @@ dialog::backdrop { background: rgba(25, 25, 25, 0.45); }
 .body-grid { display: grid; grid-template-columns: 1fr; gap: 0.8rem; }
 .body-head h2 { margin-bottom: 0.2rem; }
 .body-clock { font-variant-numeric: tabular-nums; font-size: 1.6rem; margin: 0.2rem 0 0.6rem; }
+.exercise { padding: 0.55rem 0; border-top: 1px solid var(--border); }
+.exercise strong { display: block; }
+.exercise summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+.breath-guide { width: 4.5rem; height: 4.5rem; border-radius: 50%; border: 1px solid var(--border); margin: 0.4rem 0; transform: scale(0.75); }
+.breath-guide.is-on { animation: breath-cycle 10s ease-in-out infinite; }
+@keyframes breath-cycle { 0%, 100% { transform: scale(0.75); } 40% { transform: scale(1); } }
 .body-timer .actions, .bible-nav, .bible-tools, .bible-zoom { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
 .bible-wrap { width: min(1120px, calc(100% - 1rem)); }
 .bible-bar, .bible-nav { display: flex; justify-content: space-between; gap: 0.75rem; align-items: flex-end; flex-wrap: wrap; }

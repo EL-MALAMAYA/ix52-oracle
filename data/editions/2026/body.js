@@ -1,3965 +1,12674 @@
-/* Body & Mind routines for the 52 standard cards of IX:52 2026. */
+/* Concrete Body & Mind routines for the 52 standard cards. */
 var BODY_2026 = [
     {
         "card_code": "hearts_ace",
-        "physical_title": "Open Receiving",
-        "physical_description": "Make a little room in the shoulders and hands for what is already arriving.",
-        "physical_steps": [
-            "Sit or stand with the palms open on the thighs.",
-            "Circle the shoulders slowly, without lifting them toward the ears.",
-            "Rest the hands and stay with the feeling of having stopped reaching.",
-            "Finish by noticing one thing already within arm’s length."
-        ],
-        "mental_steps": [
-            "Name one thing that came toward you today that you did not have to chase.",
-            "Say whether you have room for it, or whether it can wait.",
-            "Leave the answer as it is."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Stay seated. Skip the reach. Open hands on a cushion if the lap is easier.",
-        "philosophical_connection": "Receive asks for room, not pursuit. The body practices stopping the reach.",
-        "total_duration_minutes": 19,
+        "verb": "Receive",
+        "theme": "Chest opening and an easy belly breath",
+        "physical_title": "Open the Chest",
+        "mental_title": "Diaphragmatic Breathing",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Palms open, then a longer round of easy shoulder circles.",
-                    "Add a slow reach forward and back only as far as it stays comfortable.",
-                    "Rest the hands and notice two things already here, not one."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name what arrived without being chased.",
-                    "Write one sentence about the room you actually have for it.",
-                    "If there is no room, say so. Receiving includes that answer."
+                "physical": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Diaphragmatic breathing",
+                        "instructions": [
+                            "Sit or lie in a comfortable position.",
+                            "Rest a hand on the belly if you want.",
+                            "Breathe gently and let the abdomen move without forcing a deep breath.",
+                            "Continue at an easy pace."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "breathing",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Sit or stand with the palms open on the thighs.",
-                    "Circle the shoulders slowly, without lifting them toward the ears.",
-                    "Rest the hands and stay with the feeling of having stopped reaching.",
-                    "Finish by noticing one thing already within arm’s length."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name one thing that came toward you today that you did not have to chase.",
-                    "Say whether you have room for it, or whether it can wait.",
-                    "Leave the answer as it is."
+                "physical": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Diaphragmatic breathing",
+                        "instructions": [
+                            "Sit or lie in a comfortable position.",
+                            "Rest a hand on the belly if you want.",
+                            "Breathe gently and let the abdomen move without forcing a deep breath.",
+                            "Continue at an easy pace."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Open the hands for one minute. Circle the shoulders once."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name one thing that is already here."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: rest the hands open in the lap. Stop whenever you like."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated shoulder mobility",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Roll the shoulders, then lift them and let them drop.",
+                            "Open the arms to the sides only as far as is easy."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Shoulder rolls only.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: one quiet acknowledgment of something that arrived. Nothing else."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_2",
-        "physical_title": "Keep Pace",
-        "physical_description": "Walk or step at a speed that could sit beside someone without pulling ahead.",
-        "physical_steps": [
-            "Step in place or walk a short indoor loop at an easy pace.",
-            "Match the steps to a comfortable breath.",
-            "If the pace speeds up, come back to the breath.",
-            "Stop while the pace is still kind."
-        ],
-        "mental_steps": [
-            "Choose one feeling or one person you can keep company with for a few minutes.",
-            "Do not fix them. Stay beside the fact of them.",
-            "End by wishing them nothing more than an ordinary good hour."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Ankle circles and a still seat replace the walk.",
-        "philosophical_connection": "Accompany is a shared pace. The practice refuses to rush ahead of care.",
-        "total_duration_minutes": 19,
+        "verb": "Accompany",
+        "theme": "A shared pace and a longer exhale",
+        "physical_title": "Keep an Easy Pace",
+        "mental_title": "Extended Exhale",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "A slightly longer easy walk, indoors or just outside the door.",
-                    "Keep the same unhurried pace. Add a minute of standing still at the end."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Keep company with one feeling and one person, separately.",
-                    "Write one sentence you could say that does not try to solve them."
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Hip circles",
+                        "instructions": [
+                            "Stand with a hand on a chair, or sit tall.",
+                            "Circle the hips slowly in one direction, then the other.",
+                            "Keep the circle small."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated pelvic rocks forward and back.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Extended-exhalation breathing",
+                        "instructions": [
+                            "Breathe in at a comfortable size.",
+                            "Let the exhale last slightly longer than the inhale.",
+                            "If you feel strained, return to ordinary breathing."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "breathing",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Step in place or walk a short indoor loop at an easy pace.",
-                    "Match the steps to a comfortable breath.",
-                    "If the pace speeds up, come back to the breath.",
-                    "Stop while the pace is still kind."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Choose one feeling or one person you can keep company with for a few minutes.",
-                    "Do not fix them. Stay beside the fact of them.",
-                    "End by wishing them nothing more than an ordinary good hour."
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Hip circles",
+                        "instructions": [
+                            "Stand with a hand on a chair, or sit tall.",
+                            "Circle the hips slowly in one direction, then the other.",
+                            "Keep the circle small."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated pelvic rocks forward and back.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Extended-exhalation breathing",
+                        "instructions": [
+                            "Breathe in at a comfortable size.",
+                            "Let the exhale last slightly longer than the inhale.",
+                            "If you feel strained, return to ordinary breathing."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Twenty slow steps, or ankle circles if you stay in the chair."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name who or what you are sitting beside. Stop there."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: feel the chair supporting you, as company that does not ask for talk."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: one name, held kindly. No message required."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_3",
-        "physical_title": "Unknot the Jaw",
-        "physical_description": "Soften the places that brace when a feeling is argued with.",
-        "physical_steps": [
-            "Drop the jaw and let the tongue rest.",
-            "Turn the head slowly left and right, only through a comfortable range.",
-            "Rest the hands on the ribs and feel one breath arrive.",
-            "Stop when the jaw stays soft."
-        ],
-        "mental_steps": [
-            "Name one feeling in ordinary words.",
-            "Add the sentence: “This can be here.”",
-            "Do not correct the feeling after that."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Head turns can be tiny. Skip them if the neck is unhappy. The jaw release is enough.",
-        "philosophical_connection": "Validate is acknowledgment, not a debate. The body stops bracing for the argument.",
-        "total_duration_minutes": 19,
+        "verb": "Validate",
+        "theme": "Shoulder ease and muscle release",
+        "physical_title": "Soften the Shoulders",
+        "mental_title": "Muscle Release",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Jaw, neck, and a gentle open of the hands.",
-                    "Stay with three breaths at the ribs after the movement."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name the feeling, where it sits, and one person who does not need to hear it.",
-                    "Write the sentence only if you want a record."
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Progressive muscle relaxation",
+                        "instructions": [
+                            "Move through the hands and arms, then the shoulders, then the legs and feet.",
+                            "Gently tense each area for about 3 to 5 seconds.",
+                            "Release for about 10 seconds and notice the change.",
+                            "Skip any area that is painful. Do not use a strong contraction."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "relaxation",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Drop the jaw and let the tongue rest.",
-                    "Turn the head slowly left and right, only through a comfortable range.",
-                    "Rest the hands on the ribs and feel one breath arrive.",
-                    "Stop when the jaw stays soft."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name one feeling in ordinary words.",
-                    "Add the sentence: “This can be here.”",
-                    "Do not correct the feeling after that."
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Progressive muscle relaxation",
+                        "instructions": [
+                            "Move through the hands and arms, then the shoulders, then the legs and feet.",
+                            "Gently tense each area for about 3 to 5 seconds.",
+                            "Release for about 10 seconds and notice the change.",
+                            "Skip any area that is painful. Do not use a strong contraction."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "relaxation",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Unclench the jaw. One slow head turn."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Say, quietly, “This feeling is here.”"
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: let the jaw hang for a few breaths."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated shoulder mobility",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Roll the shoulders, then lift them and let them drop.",
+                            "Open the arms to the sides only as far as is easy."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Shoulder rolls only.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: no words. The feeling can be unnamed today."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_4",
-        "physical_title": "Find the Quieter Spot",
-        "physical_description": "Move once toward a place that asks less of you, then stay.",
-        "physical_steps": [
-            "Choose a chair, corner, or side of the room that feels quieter.",
-            "Sit and let the back find support.",
-            "If you want a layer of clothing or a blanket, take it.",
-            "Remain there without adding a task."
-        ],
-        "mental_steps": [
-            "Name the one boundary that would make the next hour kinder.",
-            "Decide whether you can keep it.",
-            "If you cannot, name the smallest version of it."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Do not get up if getting up costs too much. Make the current seat the quieter spot.",
-        "philosophical_connection": "Shelter is a smaller room, not a disappearance. The practice chooses a kinder perimeter.",
-        "total_duration_minutes": 19,
+        "verb": "Shelter",
+        "theme": "A quieter seat and slow breathing",
+        "physical_title": "Find a Supported Seat",
+        "mental_title": "Quiet Breathing",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Take the quieter spot and add slow seated side bends.",
-                    "Stay longer with the boundary you chose, and notice what it protects."
+                "warmup": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the boundary in one sentence.",
-                    "Name who it is for: you, someone else, or both."
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "breathing",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Choose a chair, corner, or side of the room that feels quieter.",
-                    "Sit and let the back find support.",
-                    "If you want a layer of clothing or a blanket, take it.",
-                    "Remain there without adding a task."
+                "warmup": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name the one boundary that would make the next hour kinder.",
-                    "Decide whether you can keep it.",
-                    "If you cannot, name the smallest version of it."
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Sit in the quieter spot. Skip the bends."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name one thing you will not take on in the next hour."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: stay where you already are. That can be the shelter."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: no boundary to design. Rest is the boundary."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_5",
-        "physical_title": "Set the Armor Down",
-        "physical_description": "Soften the shoulders and hands that are ready for a fight you may not need.",
-        "physical_steps": [
-            "Let the shoulders drop.",
-            "Open and close the hands slowly.",
-            "A small side bend each way, only if it feels easy.",
-            "Shake the hands once and let them rest."
-        ],
-        "mental_steps": [
-            "Name one reply you will not send yet.",
-            "Put the phone out of the hand if it is there.",
-            "Leave the subject for later without calling that avoidance."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Skip the side bend. Seated shoulder drops are the whole practice.",
-        "philosophical_connection": "Disarm is a softening of readiness. The body practices not striking.",
-        "total_duration_minutes": 19,
+        "verb": "Disarm",
+        "theme": "Chest stretch and a short release",
+        "physical_title": "Set the Shoulders Down",
+        "mental_title": "Shoulder Release",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Shoulders, hands, and a slow walk to another chair.",
-                    "Add one minute of standing with the arms heavy at the sides."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name the reply and the fear under it.",
-                    "Decide a time to look again, or decide not to send it at all."
+                "physical": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Wrist mobility",
+                        "instructions": [
+                            "Extend one arm, palm up, and gently bend the wrist with the other hand.",
+                            "Turn the palm down and repeat.",
+                            "Switch arms. Stay in an easy range."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Open and close the hands without pulling on the wrist.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Short muscle release",
+                        "instructions": [
+                            "Hands, then shoulders, then feet.",
+                            "Gently tense for about 3 seconds and release.",
+                            "Skip anything painful."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "relaxation",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Let the shoulders drop.",
-                    "Open and close the hands slowly.",
-                    "A small side bend each way, only if it feels easy.",
-                    "Shake the hands once and let them rest."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name one reply you will not send yet.",
-                    "Put the phone out of the hand if it is there.",
-                    "Leave the subject for later without calling that avoidance."
+                "physical": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Wrist mobility",
+                        "instructions": [
+                            "Extend one arm, palm up, and gently bend the wrist with the other hand.",
+                            "Turn the palm down and repeat.",
+                            "Switch arms. Stay in an easy range."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Open and close the hands without pulling on the wrist.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Short muscle release",
+                        "instructions": [
+                            "Hands, then shoulders, then feet.",
+                            "Gently tense for about 3 seconds and release.",
+                            "Skip anything painful."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "relaxation",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Drop the shoulders. Open the hands once."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name the message that can wait."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: unclench one hand."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated shoulder mobility",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Roll the shoulders, then lift them and let them drop.",
+                            "Open the arms to the sides only as far as is easy."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Shoulder rolls only.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: you do not have to revisit the conflict."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_6",
-        "physical_title": "A Hand on the Chest",
-        "physical_description": "Use contact and a slow rock, or stillness, as a way of staying with yourself.",
-        "physical_steps": [
-            "Place a palm on the chest or the opposite arm.",
-            "If rocking feels good, rock slightly. If not, stay still.",
-            "Breathe without trying to deepen it.",
-            "Keep the hand there until the contact feels ordinary."
-        ],
-        "mental_steps": [
-            "Tell yourself one fact that is steady.",
-            "Do not turn it into a speech.",
-            "Let that sentence be the reassurance."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Any contact that is welcome counts. No contact is also allowed. Stillness replaces rocking.",
-        "philosophical_connection": "Reassure is a steady fact, not a performance of cheer. Contact makes the fact physical.",
-        "total_duration_minutes": 19,
+        "verb": "Reassure",
+        "theme": "Calf ease and a steady breath",
+        "physical_title": "Steady the Legs",
+        "mental_title": "Steady Breath",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Keep the hand, and add a short easy walk back to the chair.",
-                    "Repeat the steady fact once, then write it."
+                "warmup": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the steady fact and one person who might need a smaller version of it.",
-                    "You do not have to send anything."
+                "physical": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Diaphragmatic breathing",
+                        "instructions": [
+                            "Sit or lie in a comfortable position.",
+                            "Rest a hand on the belly if you want.",
+                            "Breathe gently and let the abdomen move without forcing a deep breath.",
+                            "Continue at an easy pace."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "breathing",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Place a palm on the chest or the opposite arm.",
-                    "If rocking feels good, rock slightly. If not, stay still.",
-                    "Breathe without trying to deepen it.",
-                    "Keep the hand there until the contact feels ordinary."
+                "warmup": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Tell yourself one fact that is steady.",
-                    "Do not turn it into a speech.",
-                    "Let that sentence be the reassurance."
+                "physical": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Diaphragmatic breathing",
+                        "instructions": [
+                            "Sit or lie in a comfortable position.",
+                            "Rest a hand on the belly if you want.",
+                            "Breathe gently and let the abdomen move without forcing a deep breath.",
+                            "Continue at an easy pace."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Palm on the chest for a minute."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "One steady fact, spoken once."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: the hand can rest anywhere comfortable, or not at all."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: no sentence. Company with yourself is enough."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_7",
-        "physical_title": "Weight on the Floor",
-        "physical_description": "Feel the body meet the chair or the floor, and let that meeting be enough belonging.",
-        "physical_steps": [
-            "Place both feet on the floor, or sit so the body is fully supported.",
-            "Shift the weight slightly left and right.",
-            "Come back to the middle.",
-            "Stay and notice the support under you."
-        ],
-        "mental_steps": [
-            "Finish the sentence: “I am here with…”",
-            "Use a place, a person, or a part of yourself.",
-            "You do not have to feel delighted about it."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Lying down is a valid way to feel support. Skip standing.",
-        "philosophical_connection": "Belong is presence with what is already holding you, not a performance of fitting in.",
-        "total_duration_minutes": 19,
+        "verb": "Belong",
+        "theme": "Hip ease and paced breathing",
+        "physical_title": "Settle the Hips",
+        "mental_title": "Paced Breathing",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Add a slow stand and sit, if that is comfortable, between the weight shifts.",
-                    "Name two things you belong with, not one."
+                "warmup": [
+                    {
+                        "name": "Hip circles",
+                        "instructions": [
+                            "Stand with a hand on a chair, or sit tall.",
+                            "Circle the hips slowly in one direction, then the other.",
+                            "Keep the circle small."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated pelvic rocks forward and back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the sentence and one small way you will stay in the room for the next hour."
+                "physical": [
+                    {
+                        "name": "Seated figure-four stretch",
+                        "instructions": [
+                            "Sit tall and place one ankle across the opposite knee.",
+                            "Hinge forward slightly if you want a mild stretch.",
+                            "Switch sides. Skip if the hip or knee objects."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Keep the ankle lower, across the shin, and do not hinge.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Inhale gently for about 4 seconds.",
+                            "Exhale gently for about 6 seconds.",
+                            "Do not hold the breath.",
+                            "If the count is too long, use a shorter pair that still lets the exhale be a little longer."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "breathing",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Place both feet on the floor, or sit so the body is fully supported.",
-                    "Shift the weight slightly left and right.",
-                    "Come back to the middle.",
-                    "Stay and notice the support under you."
+                "warmup": [
+                    {
+                        "name": "Hip circles",
+                        "instructions": [
+                            "Stand with a hand on a chair, or sit tall.",
+                            "Circle the hips slowly in one direction, then the other.",
+                            "Keep the circle small."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated pelvic rocks forward and back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Finish the sentence: “I am here with…”",
-                    "Use a place, a person, or a part of yourself.",
-                    "You do not have to feel delighted about it."
+                "physical": [
+                    {
+                        "name": "Seated figure-four stretch",
+                        "instructions": [
+                            "Sit tall and place one ankle across the opposite knee.",
+                            "Hinge forward slightly if you want a mild stretch.",
+                            "Switch sides. Skip if the hip or knee objects."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Keep the ankle lower, across the shin, and do not hinge.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Inhale gently for about 4 seconds.",
+                            "Exhale gently for about 6 seconds.",
+                            "Do not hold the breath.",
+                            "If the count is too long, use a shorter pair that still lets the exhale be a little longer."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Feet on the floor. One shift of weight."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated figure-four stretch",
+                        "instructions": [
+                            "Sit tall and place one ankle across the opposite knee.",
+                            "Hinge forward slightly if you want a mild stretch.",
+                            "Switch sides. Skip if the hip or knee objects."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the ankle lower, across the shin, and do not hinge.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "“I am here.” That sentence is complete."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: notice the bed or chair holding you. Do not get up."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated figure-four stretch",
+                        "instructions": [
+                            "Sit tall and place one ankle across the opposite knee.",
+                            "Hinge forward slightly if you want a mild stretch.",
+                            "Switch sides. Skip if the hip or knee objects."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the ankle lower, across the shin, and do not hinge.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: belonging to your own rest counts."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_8",
-        "physical_title": "A Small Sway",
-        "physical_description": "A little rhythm to mark that something good happened, without turning it into a show.",
-        "physical_steps": [
-            "Sway or take three comfortable steps.",
-            "Let the arms be loose.",
-            "Stop before it becomes exercise.",
-            "If a smile comes, keep it. If not, the movement still counts."
-        ],
-        "mental_steps": [
-            "Name one finished or kind thing from today or yesterday.",
-            "Say what was good about it in one line.",
-            "Do not rank it against a bigger success."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Seated sway replaces steps. No rhythm is required if the body wants quiet.",
-        "philosophical_connection": "Celebrate marks a real good thing at its actual size. The body keeps the mark small.",
-        "total_duration_minutes": 19,
+        "verb": "Celebrate",
+        "theme": "Light rhythm and a three-line note",
+        "physical_title": "Light Rhythm",
+        "mental_title": "Three-Line Note",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Sway a little longer, then stand still and name the good thing aloud.",
-                    "Add a second small thing only if it comes easily."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the good thing and who else helped it, if anyone did.",
-                    "Credit them in the same sentence."
+                "physical": [
+                    {
+                        "name": "Alternating knee raises",
+                        "instructions": [
+                            "Stand by a chair or sit tall.",
+                            "Lift one knee, lower it, then the other.",
+                            "Keep the pace comfortable."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Seated marches.",
+                        "sets": 3,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Brief reflection",
+                        "instructions": [
+                            "Write one concrete event from the day.",
+                            "Write one useful observation about it.",
+                            "Write one next action or one adjustment.",
+                            "Stop after those three lines."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Sway or take three comfortable steps.",
-                    "Let the arms be loose.",
-                    "Stop before it becomes exercise.",
-                    "If a smile comes, keep it. If not, the movement still counts."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name one finished or kind thing from today or yesterday.",
-                    "Say what was good about it in one line.",
-                    "Do not rank it against a bigger success."
+                "physical": [
+                    {
+                        "name": "Alternating knee raises",
+                        "instructions": [
+                            "Stand by a chair or sit tall.",
+                            "Lift one knee, lower it, then the other.",
+                            "Keep the pace comfortable."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Seated marches.",
+                        "sets": 2,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Brief reflection",
+                        "instructions": [
+                            "Write one concrete event from the day.",
+                            "Write one useful observation about it.",
+                            "Write one next action or one adjustment.",
+                            "Stop after those three lines."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Three easy steps or a seated sway."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Alternating knee raises",
+                        "instructions": [
+                            "Stand by a chair or sit tall.",
+                            "Lift one knee, lower it, then the other.",
+                            "Keep the pace comfortable."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated marches.",
+                        "sets": 1,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Name one good thing. Stop."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: no movement. A small nod is enough, or nothing."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated shoulder mobility",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Roll the shoulders, then lift them and let them drop.",
+                            "Open the arms to the sides only as far as is easy."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Shoulder rolls only.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: remember one good thing without writing it down."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_9",
-        "physical_title": "Turn Slightly Aside",
-        "physical_description": "A posture for privacy: not hiding, just not performing.",
-        "physical_steps": [
-            "Sit and turn a little away from the busiest part of the room.",
-            "Roll the shoulders slowly.",
-            "Rest the hands where a notebook could go.",
-            "Stay in that quieter angle."
-        ],
-        "mental_steps": [
-            "Write one sentence you do not have to show anyone.",
-            "Read it once.",
-            "Close the note."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "If turning the torso is uncomfortable, only turn the face. Writing can be a mental sentence.",
-        "philosophical_connection": "Confide needs a private angle. The practice makes privacy physical before it makes a sentence.",
-        "total_duration_minutes": 19,
+        "verb": "Confide",
+        "theme": "Hip flexor ease and a short written sort",
+        "physical_title": "Ease the Front of the Hip",
+        "mental_title": "Sort One Concern",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Hold the private posture a little longer.",
-                    "Write two sentences if the second one wants to come. One is enough."
+                "warmup": [
+                    {
+                        "name": "Hip circles",
+                        "instructions": [
+                            "Stand with a hand on a chair, or sit tall.",
+                            "Circle the hips slowly in one direction, then the other.",
+                            "Keep the circle small."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated pelvic rocks forward and back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Decide whether the sentence stays private. Either choice is complete."
+                "physical": [
+                    {
+                        "name": "Hip flexor stretch",
+                        "instructions": [
+                            "Kneel on a cushion or stand in a short stride, holding a chair.",
+                            "Gently shift the weight forward until the front of the back hip feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Stay standing in a short stride without kneeling.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Sit and turn a little away from the busiest part of the room.",
-                    "Roll the shoulders slowly.",
-                    "Rest the hands where a notebook could go.",
-                    "Stay in that quieter angle."
+                "warmup": [
+                    {
+                        "name": "Hip circles",
+                        "instructions": [
+                            "Stand with a hand on a chair, or sit tall.",
+                            "Circle the hips slowly in one direction, then the other.",
+                            "Keep the circle small."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated pelvic rocks forward and back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write one sentence you do not have to show anyone.",
-                    "Read it once.",
-                    "Close the note."
+                "physical": [
+                    {
+                        "name": "Hip flexor stretch",
+                        "instructions": [
+                            "Kneel on a cushion or stand in a short stride, holding a chair.",
+                            "Gently shift the weight forward until the front of the back hip feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Stay standing in a short stride without kneeling.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Turn slightly. One shoulder roll."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Hip flexor stretch",
+                        "instructions": [
+                            "Kneel on a cushion or stand in a short stride, holding a chair.",
+                            "Gently shift the weight forward until the front of the back hip feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Stay standing in a short stride without kneeling.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "One private sentence, or one private word."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: close your eyes for a few breaths. No writing."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Hip flexor stretch",
+                        "instructions": [
+                            "Kneel on a cushion or stand in a short stride, holding a chair.",
+                            "Gently shift the weight forward until the front of the back hip feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay standing in a short stride without kneeling.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: you can keep the thought unspoken."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_10",
-        "physical_title": "The Longer Exhale",
-        "physical_description": "Let the out-breath be a way of setting one thing down for an hour.",
-        "physical_steps": [
-            "Sit or walk very slowly.",
-            "Let the exhale last a little longer than the inhale, without strain.",
-            "If the breath tightens, return to an ordinary breath.",
-            "End on an easy exhale."
-        ],
-        "mental_steps": [
-            "Name one grievance you will not solve today.",
-            "Say, “Not this hour.”",
-            "Do not explain the grievance to yourself again."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Stay seated. Never force the exhale. An ordinary breath is a complete version.",
-        "philosophical_connection": "Forgive, here, is a refusal to keep rehearsing the injury. The breath sets the hour down.",
-        "total_duration_minutes": 19,
+        "verb": "Forgive",
+        "theme": "A rest pose and a longer exhale",
+        "physical_title": "Rest the Back",
+        "mental_title": "Longer Exhale",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "A few more easy breaths, then a short still sit.",
-                    "Write the grievance’s name only, not its history."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Add when you might look at it again, or write “not today” and close the note."
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Extended-exhalation breathing",
+                        "instructions": [
+                            "Breathe in at a comfortable size.",
+                            "Let the exhale last slightly longer than the inhale.",
+                            "If you feel strained, return to ordinary breathing."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "breathing",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Sit or walk very slowly.",
-                    "Let the exhale last a little longer than the inhale, without strain.",
-                    "If the breath tightens, return to an ordinary breath.",
-                    "End on an easy exhale."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name one grievance you will not solve today.",
-                    "Say, “Not this hour.”",
-                    "Do not explain the grievance to yourself again."
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Extended-exhalation breathing",
+                        "instructions": [
+                            "Breathe in at a comfortable size.",
+                            "Let the exhale last slightly longer than the inhale.",
+                            "If you feel strained, return to ordinary breathing."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Three longer exhales, seated."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name the thing you are not solving today."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: ordinary breathing. Do not lengthen anything if it takes effort."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: forgiveness can be postponed. That is allowed."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_jack",
-        "physical_title": "Open the Doorway",
-        "physical_description": "A small opening of the arms or the chest, then a return to rest.",
-        "physical_steps": [
-            "Sit or stand.",
-            "Open the arms to a comfortable width, then let them come back down.",
-            "Repeat slowly a few times.",
-            "Finish with the hands at rest, as if the door can stay ajar without you holding it."
-        ],
-        "mental_steps": [
-            "Greet one thing already in the day: a person, a task, or your own mood.",
-            "Do not invite an extra obligation with the greeting.",
-            "Let the welcome be brief."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Arm range can be tiny. A nod replaces the gesture if the shoulders are sore.",
-        "philosophical_connection": "Welcome makes room without taking on more. The arms open and then stop holding the door.",
-        "total_duration_minutes": 19,
+        "verb": "Welcome",
+        "theme": "Side steps and a short list",
+        "physical_title": "Open the Room",
+        "mental_title": "Park the Extra List",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Add a slow look around the room between the arm openings.",
-                    "Name two things you can welcome without adding work."
+                "warmup": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write a two-line welcome you might actually say. Send it only if it stays light."
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Ankle rocks",
+                        "instructions": [
+                            "Stand facing a wall or sit with one foot forward.",
+                            "Bend the front knee so the ankle moves forward, heel down.",
+                            "Switch sides. Stay where the heel can rest down."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated, slide the foot forward and back a few inches.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Sit or stand.",
-                    "Open the arms to a comfortable width, then let them come back down.",
-                    "Repeat slowly a few times.",
-                    "Finish with the hands at rest, as if the door can stay ajar without you holding it."
+                "warmup": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Greet one thing already in the day: a person, a task, or your own mood.",
-                    "Do not invite an extra obligation with the greeting.",
-                    "Let the welcome be brief."
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Ankle rocks",
+                        "instructions": [
+                            "Stand facing a wall or sit with one foot forward.",
+                            "Bend the front knee so the ankle moves forward, heel down.",
+                            "Switch sides. Stay where the heel can rest down."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated, slide the foot forward and back a few inches.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Open the arms once. Let them rest."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Greet one thing already here."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: a small nod toward the room from where you are lying or sitting."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: welcoming your own rest is a full greeting."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_queen",
-        "physical_title": "The Next Small Care",
-        "physical_description": "Water, warmth, or an easy neck circle: care at the size of the next few minutes.",
-        "physical_steps": [
-            "Drink water if you can.",
-            "Circle the neck and wrists slowly, or skip either one.",
-            "If you are hungry and food is near, take a few bites.",
-            "Sit afterward without turning the care into a project."
-        ],
-        "mental_steps": [
-            "Decide the next small care: food, rest, warmth, or a kind message.",
-            "Do that one thing, or schedule it within the hour.",
-            "Do not design a new health plan."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Skip neck circles entirely if they bother you. Eating and drinking are the practice.",
-        "philosophical_connection": "Nurture is maintenance of a person, including you. It stays at the size of one next care.",
-        "total_duration_minutes": 19,
+        "verb": "Nurture",
+        "theme": "Supported stretches and muscle relaxation",
+        "physical_title": "Care for the Legs and Chest",
+        "mental_title": "Progressive Muscle Relaxation",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Add a second easy joint circle and a little more time with the snack or the water.",
-                    "Notice which care actually helped."
+                "warmup": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the care you chose and the one you are deliberately not adding today."
+                "physical": [
+                    {
+                        "name": "Supported quadriceps stretch",
+                        "instructions": [
+                            "Hold a chair.",
+                            "Bend one knee and hold the ankle or pant leg behind you.",
+                            "Keep the knees close. Switch sides.",
+                            "Skip this if the knee objects."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Stand in a short stride and tuck the hips slightly. Do not pull the foot.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Progressive muscle relaxation",
+                        "instructions": [
+                            "Move through the hands and arms, then the shoulders, then the legs and feet.",
+                            "Gently tense each area for about 3 to 5 seconds.",
+                            "Release for about 10 seconds and notice the change.",
+                            "Skip any area that is painful. Do not use a strong contraction."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "relaxation",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Drink water if you can.",
-                    "Circle the neck and wrists slowly, or skip either one.",
-                    "If you are hungry and food is near, take a few bites.",
-                    "Sit afterward without turning the care into a project."
+                "warmup": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Decide the next small care: food, rest, warmth, or a kind message.",
-                    "Do that one thing, or schedule it within the hour.",
-                    "Do not design a new health plan."
+                "physical": [
+                    {
+                        "name": "Supported quadriceps stretch",
+                        "instructions": [
+                            "Hold a chair.",
+                            "Bend one knee and hold the ankle or pant leg behind you.",
+                            "Keep the knees close. Switch sides.",
+                            "Skip this if the knee objects."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Stand in a short stride and tuck the hips slightly. Do not pull the foot.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Progressive muscle relaxation",
+                        "instructions": [
+                            "Move through the hands and arms, then the shoulders, then the legs and feet.",
+                            "Gently tense each area for about 3 to 5 seconds.",
+                            "Release for about 10 seconds and notice the change.",
+                            "Skip any area that is painful. Do not use a strong contraction."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "relaxation",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Water, or three wrist circles. One of them is enough."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported quadriceps stretch",
+                        "instructions": [
+                            "Hold a chair.",
+                            "Bend one knee and hold the ankle or pant leg behind you.",
+                            "Keep the knees close. Switch sides.",
+                            "Skip this if the knee objects."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Stand in a short stride and tuck the hips slightly. Do not pull the foot.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name the next care in four words."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: water only, or simply stay warm. No circles."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated shoulder mobility",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Roll the shoulders, then lift them and let them drop.",
+                            "Open the arms to the sides only as far as is easy."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Shoulder rolls only.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: being cared for by the chair is enough nurture."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "hearts_king",
-        "physical_title": "Gentle Hands",
-        "physical_description": "Hold something you care about, or your own hands, and move slowly enough to mean it.",
-        "physical_steps": [
-            "Hold a cup, a cloth, a tool, or your own hands.",
-            "Turn the object once, or press the palms together lightly.",
-            "Set it down carefully.",
-            "Leave it where you can find it again."
-        ],
-        "mental_steps": [
-            "Name one thing you are keeping.",
-            "Say one reason it stays.",
-            "Do not turn the reason into a speech about your worth."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "If holding hurts, let the object rest in the lap or on a table while you look at it.",
-        "philosophical_connection": "Cherish is attention with the hands. The practice keeps the gesture small and specific.",
-        "total_duration_minutes": 19,
+        "verb": "Cherish",
+        "theme": "A supported fold and a hamstring stretch, then quiet rest",
+        "physical_title": "Rest Forward",
+        "mental_title": "Quiet Rest",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Stay with the object a little longer.",
-                    "Name a second reason, then stop."
+                "warmup": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the name and the reason. That is the whole note."
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Quiet seated rest",
+                        "instructions": [
+                            "Sit or lie somewhere supported.",
+                            "Let the eyes close or rest on one still point.",
+                            "When a thought arrives, return to the feeling of the chair or the bed.",
+                            "No task follows this."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "relaxation",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Wrist mobility",
+                        "instructions": [
+                            "Extend one arm, palm up, and gently bend the wrist with the other hand.",
+                            "Turn the palm down and repeat.",
+                            "Switch arms. Stay in an easy range."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Open and close the hands without pulling on the wrist.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Hold a cup, a cloth, a tool, or your own hands.",
-                    "Turn the object once, or press the palms together lightly.",
-                    "Set it down carefully.",
-                    "Leave it where you can find it again."
+                "warmup": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name one thing you are keeping.",
-                    "Say one reason it stays.",
-                    "Do not turn the reason into a speech about your worth."
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Quiet seated rest",
+                        "instructions": [
+                            "Sit or lie somewhere supported.",
+                            "Let the eyes close or rest on one still point.",
+                            "When a thought arrives, return to the feeling of the chair or the bed.",
+                            "No task follows this."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "relaxation",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Wrist mobility",
+                        "instructions": [
+                            "Extend one arm, palm up, and gently bend the wrist with the other hand.",
+                            "Turn the palm down and repeat.",
+                            "Switch arms. Stay in an easy range."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Open and close the hands without pulling on the wrist.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Hold the object for a minute. Set it down."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name what you are keeping."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: hands resting on each other. No object needed."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: cherish the fact that you stopped. One breath."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_ace",
-        "physical_title": "Survey What Is Near",
-        "physical_description": "Look through the space you can actually reach and count what is usable.",
-        "physical_steps": [
-            "Turn the head or the chair slowly to look around the near space.",
-            "Touch two objects you might need.",
-            "Sit or stand back in the middle.",
-            "Leave the rest of the room alone."
-        ],
-        "mental_steps": [
-            "Write one resource you have.",
-            "Write one lack.",
-            "Stop after those two lines."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "A seated look is complete. No need to stand or walk the room.",
-        "philosophical_connection": "Inventory tells the truth about what is here. Two lines are a finished stocktake.",
-        "total_duration_minutes": 19,
+        "verb": "Inventory",
+        "theme": "A first squat and push pattern, then a written stocktake",
+        "physical_title": "Learn Two Basics",
+        "mental_title": "Three-Column Stocktake",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Look a little longer and touch three objects, still without tidying the whole room.",
-                    "Add where the resource lives, so you can find it later."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Keep the two lines. Add only whether the lack matters in the next hour."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 3,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 3,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 2,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 2,
+                        "reps": 8
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Turn the head or the chair slowly to look around the near space.",
-                    "Touch two objects you might need.",
-                    "Sit or stand back in the middle.",
-                    "Leave the rest of the room alone."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write one resource you have.",
-                    "Write one lack.",
-                    "Stop after those two lines."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 2,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 2,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 2,
+                        "reps": 8
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Look once around. Touch one object."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 1,
+                        "reps": 7
+                    }
                 ],
-                "mental_steps": [
-                    "One resource, one lack."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: name one thing within reach without turning to look."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated shoulder mobility",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Roll the shoulders, then lift them and let them drop.",
+                            "Open the arms to the sides only as far as is easy."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Shoulder rolls only.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: the inventory can be a single word."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_2",
-        "physical_title": "Shift and Return",
-        "physical_description": "Move the weight from side to side and come back to a middle that is available today.",
-        "physical_steps": [
-            "Stand with a hand on a chair, or rock while seated.",
-            "Shift the weight to one side and back.",
-            "Shift to the other side and back.",
-            "Find a middle that does not have to be perfect."
-        ],
-        "mental_steps": [
-            "Ask: little, enough, or not enough for the next hour?",
-            "Answer with one of those three.",
-            "Let the answer choose the size of the next task."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Seated rocking replaces standing. Hold a stable chair if you stand.",
-        "philosophical_connection": "Balance is a return to a usable middle, not a permanent evenness.",
-        "total_duration_minutes": 19,
+        "verb": "Balance",
+        "theme": "Supported balance and slow breathing",
+        "physical_title": "Balance with Support",
+        "mental_title": "Paced Breathing",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Add a few slow sit-to-stands if the chair is stable.",
-                    "Answer the question for the next hour and for the evening, separately."
+                "warmup": [
+                    {
+                        "name": "Standing weight shifts",
+                        "instructions": [
+                            "Stand with feet hip-width apart, a chair within reach.",
+                            "Shift the weight slowly onto one foot, then the other.",
+                            "Keep both feet on the floor."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, shift the weight from one sitting bone to the other.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the answer and the one task that fits it."
+                "physical": [
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 7,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 3,
+                        "durationSeconds": 20
+                    },
+                    {
+                        "name": "Heel-to-toe walking",
+                        "instructions": [
+                            "Walk a short line, placing the heel just in front of the other toes.",
+                            "Use a wall or counter for light support.",
+                            "Turn slowly and walk back.",
+                            "Stop if balance feels uncertain."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Walk normally beside the wall with a slightly narrower stance.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Inhale gently for about 4 seconds.",
+                            "Exhale gently for about 6 seconds.",
+                            "Do not hold the breath.",
+                            "If the count is too long, use a shorter pair that still lets the exhale be a little longer."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "breathing",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Stand with a hand on a chair, or rock while seated.",
-                    "Shift the weight to one side and back.",
-                    "Shift to the other side and back.",
-                    "Find a middle that does not have to be perfect."
+                "warmup": [
+                    {
+                        "name": "Standing weight shifts",
+                        "instructions": [
+                            "Stand with feet hip-width apart, a chair within reach.",
+                            "Shift the weight slowly onto one foot, then the other.",
+                            "Keep both feet on the floor."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, shift the weight from one sitting bone to the other.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Ask: little, enough, or not enough for the next hour?",
-                    "Answer with one of those three.",
-                    "Let the answer choose the size of the next task."
+                "physical": [
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 5,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 2,
+                        "durationSeconds": 20
+                    },
+                    {
+                        "name": "Heel-to-toe walking",
+                        "instructions": [
+                            "Walk a short line, placing the heel just in front of the other toes.",
+                            "Use a wall or counter for light support.",
+                            "Turn slowly and walk back.",
+                            "Stop if balance feels uncertain."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Walk normally beside the wall with a slightly narrower stance.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Inhale gently for about 4 seconds.",
+                            "Exhale gently for about 6 seconds.",
+                            "Do not hold the breath.",
+                            "If the count is too long, use a shorter pair that still lets the exhale be a little longer."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Three weight shifts, holding the chair."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 1,
+                        "durationSeconds": 20
+                    }
                 ],
-                "mental_steps": [
-                    "Little, enough, or not enough. One word."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: feel both sides of the body on the bed or chair. Do not shift if it costs you."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Standing weight shifts",
+                        "instructions": [
+                            "Stand with feet hip-width apart, a chair within reach.",
+                            "Shift the weight slowly onto one foot, then the other.",
+                            "Keep both feet on the floor."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, shift the weight from one sitting bone to the other.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: “not enough for a large task” is a balanced answer."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_3",
-        "physical_title": "Gather Three",
-        "physical_description": "Bring three things you actually need onto one surface. Do not start the work.",
-        "physical_steps": [
-            "Choose one table, tray, or patch of floor.",
-            "Bring three needed objects there. Seated reaches count.",
-            "Line them up so you can see them.",
-            "Step back or sit back."
-        ],
-        "mental_steps": [
-            "List the parts of the thing you might make or repair.",
-            "Do not begin it.",
-            "Close the list."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Ask for help moving an object, or assemble the list on paper instead of moving things.",
-        "philosophical_connection": "Assemble prepares the pieces. Starting the build is a different verb.",
-        "total_duration_minutes": 19,
+        "verb": "Assemble",
+        "theme": "Bridge and bird-dog, then a three-step list",
+        "physical_title": "Put Two Patterns Together",
+        "mental_title": "Attention Reset",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Gather the three things and name why each one is there.",
-                    "Add a fourth only if it is obviously missing and close by."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the list of parts and the first tiny action, then do not do that action yet."
+                "physical": [
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 3,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 3,
+                        "reps": 6
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Choose one table, tray, or patch of floor.",
-                    "Bring three needed objects there. Seated reaches count.",
-                    "Line them up so you can see them.",
-                    "Step back or sit back."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "List the parts of the thing you might make or repair.",
-                    "Do not begin it.",
-                    "Close the list."
+                "physical": [
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 2,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 2,
+                        "reps": 6
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Put one object where you will see it."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 1,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Name the three parts. Do not fetch them if that is hard."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: point at one thing you would gather later."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: assembling can wait. The idea of the pile is enough."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_4",
-        "physical_title": "One Surface",
-        "physical_description": "Care for a single small area, then stop while the room is still unfinished.",
-        "physical_steps": [
-            "Wipe, fold, or straighten one surface you actually use.",
-            "Roll the shoulders afterward.",
-            "Look at the surface once.",
-            "Do not expand into the next surface."
-        ],
-        "mental_steps": [
-            "Name one habit or object that needs upkeep, not reinvention.",
-            "Decide the smallest upkeep.",
-            "If even that is too much, resting so you can return tomorrow is the upkeep."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "A single fold or a single wipe from the chair is a full practice.",
-        "philosophical_connection": "Maintain keeps something working. It does not require a new system.",
-        "total_duration_minutes": 19,
+        "verb": "Maintain",
+        "theme": "Calves and a hip hinge, then one list to park",
+        "physical_title": "Keep the Basics",
+        "mental_title": "Park the Extra Tasks",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Care for the surface and put one tool back.",
-                    "Note what upkeep can be repeated tomorrow at the same size."
+                "warmup": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the upkeep as a verb small enough to survive a tired day."
+                "physical": [
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 3,
+                        "reps": 12
+                    },
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 3,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Wipe, fold, or straighten one surface you actually use.",
-                    "Roll the shoulders afterward.",
-                    "Look at the surface once.",
-                    "Do not expand into the next surface."
+                "warmup": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name one habit or object that needs upkeep, not reinvention.",
-                    "Decide the smallest upkeep.",
-                    "If even that is too much, resting so you can return tomorrow is the upkeep."
+                "physical": [
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 2,
+                        "reps": 12
+                    },
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Wipe or straighten one corner of the surface."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 1,
+                        "reps": 8
+                    }
                 ],
-                "mental_steps": [
-                    "Name the habit that only needs keeping."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: leave the surface. Maintenance today is the rest that lets you return."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: no list. The room can stay as it is."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_5",
-        "physical_title": "Clear One Thing",
-        "physical_description": "Remove one demand from the immediate scene and do not replace it.",
-        "physical_steps": [
-            "Move one object out of the way, or cross one item off a list.",
-            "Sit or stand tall for a moment afterward.",
-            "Look at the gap you made.",
-            "Resist filling it."
-        ],
-        "mental_steps": [
-            "Leave the removed demand crossed out.",
-            "Say what the gap is for: ease, time, or attention.",
-            "Do not schedule a replacement."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Crossing out a line is enough if moving objects is tiring.",
-        "philosophical_connection": "Simplify removes a cost. The practice is unfinished if the gap is immediately filled.",
-        "total_duration_minutes": 19,
+        "verb": "Simplify",
+        "theme": "Spine mobility and a short priority list",
+        "physical_title": "Simplify the Spine",
+        "mental_title": "Choose One Task",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Clear one object and one list item.",
-                    "Spend the extra minute noticing the room with that one thing gone."
+                "warmup": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write what you removed and confirm you are not putting it back today."
+                "physical": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Three-step plan",
+                        "instructions": [
+                            "Write the one thing that would make the next hour kinder or clearer.",
+                            "List up to three steps.",
+                            "Circle the first step only.",
+                            "Do not start a second plan."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Move one object out of the way, or cross one item off a list.",
-                    "Sit or stand tall for a moment afterward.",
-                    "Look at the gap you made.",
-                    "Resist filling it."
+                "warmup": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Leave the removed demand crossed out.",
-                    "Say what the gap is for: ease, time, or attention.",
-                    "Do not schedule a replacement."
+                "physical": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Three-step plan",
+                        "instructions": [
+                            "Write the one thing that would make the next hour kinder or clearer.",
+                            "List up to three steps.",
+                            "Circle the first step only.",
+                            "Do not start a second plan."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Cross out one item, or move one object."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Say “this one can go.”"
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: do not clear anything. Simplifying can mean not adding."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: the practice itself can be the thing you shrink."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_6",
-        "physical_title": "Hand to Hand",
-        "physical_description": "Pass a light object from one hand to the other in an easy rhythm.",
-        "physical_steps": [
-            "Hold a cup, a stone, or a folded cloth.",
-            "Pass it to the other hand.",
-            "Pass it back, slowly.",
-            "Set it down between you and the table, as if the exchange is finished."
-        ],
-        "mental_steps": [
-            "Name one small thing you can give.",
-            "Name one small thing you can receive.",
-            "Both may be ordinary. Neither has to be impressive."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Slide the object across the table instead of lifting it if grip is painful.",
-        "philosophical_connection": "Exchange is reciprocity at a humane size. The hands practice giving and getting without scorekeeping.",
-        "total_duration_minutes": 19,
+        "verb": "Exchange",
+        "theme": "Step-ups and side steps, then one timed task",
+        "physical_title": "Step and Return",
+        "mental_title": "One Task Only",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Keep the passing rhythm a little longer, still light.",
-                    "Write the give and the receive as a pair."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Decide which one you will actually do in the next hour. One is enough."
+                "physical": [
+                    {
+                        "name": "Low step-ups",
+                        "instructions": [
+                            "Use a stable low step or the bottom stair, with a hand on a rail.",
+                            "Step up with one foot, then the other, and step back down.",
+                            "Move slowly. Count one repetition per lead foot.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Tap the step with the toes without standing all the way up.",
+                        "sets": 3,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "attention",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Hold a cup, a stone, or a folded cloth.",
-                    "Pass it to the other hand.",
-                    "Pass it back, slowly.",
-                    "Set it down between you and the table, as if the exchange is finished."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name one small thing you can give.",
-                    "Name one small thing you can receive.",
-                    "Both may be ordinary. Neither has to be impressive."
+                "physical": [
+                    {
+                        "name": "Low step-ups",
+                        "instructions": [
+                            "Use a stable low step or the bottom stair, with a hand on a rail.",
+                            "Step up with one foot, then the other, and step back down.",
+                            "Move slowly. Count one repetition per lead foot.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Tap the step with the toes without standing all the way up.",
+                        "sets": 2,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "attention",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Pass the object twice."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Low step-ups",
+                        "instructions": [
+                            "Use a stable low step or the bottom stair, with a hand on a rail.",
+                            "Step up with one foot, then the other, and step back down.",
+                            "Move slowly. Count one repetition per lead foot.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Tap the step with the toes without standing all the way up.",
+                        "sets": 1,
+                        "reps": 4
+                    }
                 ],
-                "mental_steps": [
-                    "Name one thing you can give that is already small."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: let both hands rest. No exchange is required."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: receiving rest counts as your side of the exchange."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_7",
-        "physical_title": "Fold and Rise",
-        "physical_description": "A small folding-in, then an easy return upright, as a way of cutting back.",
-        "physical_steps": [
-            "From a chair, hinge forward only as far as the back likes, or stay upright.",
-            "Rest there for a few breaths.",
-            "Sit up slowly.",
-            "Leave one demand out of the afternoon on purpose."
-        ],
-        "mental_steps": [
-            "Name the task that costs more than it gives today.",
-            "Cross it off or move it off today.",
-            "Do not explain yourself to an imaginary critic."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Skip the hinge if the back complains. Naming the cut is the practice.",
-        "philosophical_connection": "Prune reduces a cost so the rest of the day can live. It is not punishment.",
-        "total_duration_minutes": 19,
+        "verb": "Prune",
+        "theme": "A smaller core pattern and a shorter list",
+        "physical_title": "Trim the Effort",
+        "mental_title": "Cross Off the Rest",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Add a second, smaller fold only if the first felt kind.",
-                    "Name a second demand and keep only one of the two cuts."
+                "warmup": [
+                    {
+                        "name": "Dead bugs",
+                        "instructions": [
+                            "Lie on your back with knees bent, or do the seated version.",
+                            "Lower one heel toward the floor while the low back stays comfortable.",
+                            "Return and switch sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, lift one knee, lower it, then the other knee.",
+                        "sets": 2,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Write what you pruned and what you protected by pruning it."
+                "physical": [
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 3,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Dead bugs",
+                        "instructions": [
+                            "Lie on your back with knees bent, or do the seated version.",
+                            "Lower one heel toward the floor while the low back stays comfortable.",
+                            "Return and switch sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Seated, lift one knee, lower it, then the other knee.",
+                        "sets": 3,
+                        "reps": 6
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "From a chair, hinge forward only as far as the back likes, or stay upright.",
-                    "Rest there for a few breaths.",
-                    "Sit up slowly.",
-                    "Leave one demand out of the afternoon on purpose."
+                "warmup": [
+                    {
+                        "name": "Dead bugs",
+                        "instructions": [
+                            "Lie on your back with knees bent, or do the seated version.",
+                            "Lower one heel toward the floor while the low back stays comfortable.",
+                            "Return and switch sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, lift one knee, lower it, then the other knee.",
+                        "sets": 2,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Name the task that costs more than it gives today.",
-                    "Cross it off or move it off today.",
-                    "Do not explain yourself to an imaginary critic."
+                "physical": [
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 2,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Dead bugs",
+                        "instructions": [
+                            "Lie on your back with knees bent, or do the seated version.",
+                            "Lower one heel toward the floor while the low back stays comfortable.",
+                            "Return and switch sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated, lift one knee, lower it, then the other knee.",
+                        "sets": 2,
+                        "reps": 6
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "One small forward rest, then sit up."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 1,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Name the one demand you are cutting today."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: do not fold. Pruning can be staying with the smaller day you already have."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Dead bugs",
+                        "instructions": [
+                            "Lie on your back with knees bent, or do the seated version.",
+                            "Lower one heel toward the floor while the low back stays comfortable.",
+                            "Return and switch sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, lift one knee, lower it, then the other knee.",
+                        "sets": 2,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: nothing needs to be removed except the pressure to do this fully."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_8",
-        "physical_title": "One Careful Repetition",
-        "physical_description": "Meet a single easy motion again, learn what it asks, and stop.",
-        "physical_steps": [
-            "Choose one motion: a sit-to-stand, a reach, or a slow step back.",
-            "Do it once with attention.",
-            "Rest.",
-            "Do it once more only if the first one stayed comfortable, then stop."
-        ],
-        "mental_steps": [
-            "Note what the repetition asked of you.",
-            "Note whether you have met this motion before.",
-            "Returning after a gap still counts as practice."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "A hand squeeze or an ankle circle can be the repetition. Use a stable chair for sit-to-stand.",
-        "philosophical_connection": "Practice is repetition with attention. Impressive volume is not the point.",
-        "total_duration_minutes": 19,
+        "verb": "Practice",
+        "theme": "Repeatable squats and calf raises, then focused attention",
+        "physical_title": "Repeat Two Lifts",
+        "mental_title": "Five-Minute Focus",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Three attentive repetitions at most, with rest between them.",
-                    "Write what changed between the first and the last."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name the motion you will meet again tomorrow at the same size, not a harder one."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 3,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 3,
+                        "reps": 12
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "attention",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Choose one motion: a sit-to-stand, a reach, or a slow step back.",
-                    "Do it once with attention.",
-                    "Rest.",
-                    "Do it once more only if the first one stayed comfortable, then stop."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Note what the repetition asked of you.",
-                    "Note whether you have met this motion before.",
-                    "Returning after a gap still counts as practice."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 2,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 2,
+                        "reps": 12
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "attention",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "One repetition. Stop."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 1,
+                        "reps": 7
+                    }
                 ],
-                "mental_steps": [
-                    "“I met it once.” That is the note."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: imagine the motion, or do a tiny version with the hands only."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 2,
+                        "reps": 10
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: the gap did not erase the earlier days."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_9",
-        "physical_title": "Place the Water",
-        "physical_description": "Fetch or pour a glass and put it where the next hour can find it.",
-        "physical_steps": [
-            "Fill a glass, or bring one that is already full.",
-            "Carry it, or slide it, to the place you will be.",
-            "Set it down.",
-            "Sit near it."
-        ],
-        "mental_steps": [
-            "Name what the next hour actually needs.",
-            "If you cannot prepare for later, meet the need that is in front of you.",
-            "Stop when that need is named or met."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Sliding a bottle across a table replaces walking to a sink.",
-        "philosophical_connection": "Provision is care arranged in advance at a small scale, or care met right now.",
-        "total_duration_minutes": 19,
+        "verb": "Provision",
+        "theme": "A short walk and a bridge, then the next three steps",
+        "physical_title": "Prepare the Next Hour",
+        "mental_title": "Three-Step Plan",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Place water and one other small provision, such as a charger or a cloth.",
-                    "Name the need for the evening separately, without solving it."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the next need and the one provision that matches it."
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 3,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Three-step plan",
+                        "instructions": [
+                            "Write the one thing that would make the next hour kinder or clearer.",
+                            "List up to three steps.",
+                            "Circle the first step only.",
+                            "Do not start a second plan."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Hip flexor stretch",
+                        "instructions": [
+                            "Kneel on a cushion or stand in a short stride, holding a chair.",
+                            "Gently shift the weight forward until the front of the back hip feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Stay standing in a short stride without kneeling.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Fill a glass, or bring one that is already full.",
-                    "Carry it, or slide it, to the place you will be.",
-                    "Set it down.",
-                    "Sit near it."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name what the next hour actually needs.",
-                    "If you cannot prepare for later, meet the need that is in front of you.",
-                    "Stop when that need is named or met."
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Three-step plan",
+                        "instructions": [
+                            "Write the one thing that would make the next hour kinder or clearer.",
+                            "List up to three steps.",
+                            "Circle the first step only.",
+                            "Do not start a second plan."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Hip flexor stretch",
+                        "instructions": [
+                            "Kneel on a cushion or stand in a short stride, holding a chair.",
+                            "Gently shift the weight forward until the front of the back hip feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Stay standing in a short stride without kneeling.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Move the glass closer."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name the need in front of you."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: if water is already near, leave it. You have provisioned enough."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: rest is a provision. Count it."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_10",
-        "physical_title": "An Upright Note",
-        "physical_description": "Sit or stand in a comfortable line and write a single fact.",
-        "physical_steps": [
-            "Find a seated or standing posture that feels honestly upright, not rigid.",
-            "Hold a pen or open a note.",
-            "Write while you are still in that posture.",
-            "Set the pen down."
-        ],
-        "mental_steps": [
-            "Write the date and one fact.",
-            "Do not explain the fact.",
-            "That sentence is the document."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Dictating the sentence to yourself counts. Recline if upright posture hurts.",
-        "philosophical_connection": "Document preserves one true line. Completeness is not the virtue.",
-        "total_duration_minutes": 19,
+        "verb": "Document",
+        "theme": "A hip hinge and bird-dog, then three written lines",
+        "physical_title": "Note the Position",
+        "mental_title": "Three Lines",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Stay with the posture a little longer after writing.",
-                    "Add a second fact only if it is as plain as the first."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Read the sentence aloud once. File it where you can find it."
+                "physical": [
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 3,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 3,
+                        "reps": 6
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Brief reflection",
+                        "instructions": [
+                            "Write one concrete event from the day.",
+                            "Write one useful observation about it.",
+                            "Write one next action or one adjustment.",
+                            "Stop after those three lines."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Find a seated or standing posture that feels honestly upright, not rigid.",
-                    "Hold a pen or open a note.",
-                    "Write while you are still in that posture.",
-                    "Set the pen down."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the date and one fact.",
-                    "Do not explain the fact.",
-                    "That sentence is the document."
+                "physical": [
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 2,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 2,
+                        "reps": 6
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Brief reflection",
+                        "instructions": [
+                            "Write one concrete event from the day.",
+                            "Write one useful observation about it.",
+                            "Write one next action or one adjustment.",
+                            "Stop after those three lines."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "One sentence, any posture."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 1,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Date and one fact."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: remember the fact. Do not write."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: an unwritten day is not an undocumented life."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_jack",
-        "physical_title": "Counted, Not Competed",
-        "physical_description": "Use a count only to notice scale, then put the number down.",
-        "physical_steps": [
-            "March, walk, or tap a knee for a short easy interval.",
-            "Count only to keep the time human.",
-            "Stop at a round number you chose before you started.",
-            "Do not compare the number to anyone else’s."
-        ],
-        "mental_steps": [
-            "Ask whether the next task is the size of the energy you have.",
-            "Answer yes, no, or a smaller size.",
-            "If no, name the smaller size."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Finger taps replace steps. Choose a tiny number before you begin.",
-        "philosophical_connection": "Measure informs a choice. It is not a verdict on your worth.",
-        "total_duration_minutes": 19,
+        "verb": "Measure",
+        "theme": "A measured walk and a balance hold",
+        "physical_title": "Count Only the Form",
+        "mental_title": "Set the Next Step",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "A slightly longer easy count, still with a stop you chose in advance.",
-                    "Measure one task and one rest by the same kindness."
+                "warmup": [
+                    {
+                        "name": "Standing weight shifts",
+                        "instructions": [
+                            "Stand with feet hip-width apart, a chair within reach.",
+                            "Shift the weight slowly onto one foot, then the other.",
+                            "Keep both feet on the floor."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, shift the weight from one sitting bone to the other.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the measurement and then close the note. Do not keep score through the day."
+                "physical": [
+                    {
+                        "name": "Heel-to-toe walking",
+                        "instructions": [
+                            "Walk a short line, placing the heel just in front of the other toes.",
+                            "Use a wall or counter for light support.",
+                            "Turn slowly and walk back.",
+                            "Stop if balance feels uncertain."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Walk normally beside the wall with a slightly narrower stance.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 7,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 3,
+                        "durationSeconds": 20
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "March, walk, or tap a knee for a short easy interval.",
-                    "Count only to keep the time human.",
-                    "Stop at a round number you chose before you started.",
-                    "Do not compare the number to anyone else’s."
+                "warmup": [
+                    {
+                        "name": "Standing weight shifts",
+                        "instructions": [
+                            "Stand with feet hip-width apart, a chair within reach.",
+                            "Shift the weight slowly onto one foot, then the other.",
+                            "Keep both feet on the floor."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, shift the weight from one sitting bone to the other.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Ask whether the next task is the size of the energy you have.",
-                    "Answer yes, no, or a smaller size.",
-                    "If no, name the smaller size."
+                "physical": [
+                    {
+                        "name": "Heel-to-toe walking",
+                        "instructions": [
+                            "Walk a short line, placing the heel just in front of the other toes.",
+                            "Use a wall or counter for light support.",
+                            "Turn slowly and walk back.",
+                            "Stop if balance feels uncertain."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Walk normally beside the wall with a slightly narrower stance.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 2,
+                        "durationSeconds": 20
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Count ten easy taps."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Heel-to-toe walking",
+                        "instructions": [
+                            "Walk a short line, placing the heel just in front of the other toes.",
+                            "Use a wall or counter for light support.",
+                            "Turn slowly and walk back.",
+                            "Stop if balance feels uncertain."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Walk normally beside the wall with a slightly narrower stance.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Is this the size of the hour? Yes or no."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: no counting."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 2,
+                        "durationSeconds": 20
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: “not today” is a complete measure."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_queen",
-        "physical_title": "Check the Ground",
-        "physical_description": "A slow sit-to-stand or a seated press through the feet, like checking soil rather than forcing a bloom.",
-        "physical_steps": [
-            "Sit in a stable chair.",
-            "Press the feet down and stand, or simply press and stay seated.",
-            "Sit again.",
-            "Repeat only while it stays easy."
-        ],
-        "mental_steps": [
-            "Name what you are growing: a skill, a relationship, a room, a body.",
-            "Name the one condition it lacks.",
-            "Do nothing more if that is all you have."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Never stand if the chair or the body feels unsure. The foot press is the whole movement.",
-        "philosophical_connection": "Cultivate checks conditions. It does not demand a flower today.",
-        "total_duration_minutes": 19,
+        "verb": "Cultivate",
+        "theme": "Squats and a hip-flexor stretch, then a written check",
+        "physical_title": "Tend the Basics",
+        "mental_title": "What Needs One Condition",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "A few more easy sit-to-stands, with full rest between them.",
-                    "Name one condition you can offer this week, not all of them."
+                "warmup": [
+                    {
+                        "name": "Hip circles",
+                        "instructions": [
+                            "Stand with a hand on a chair, or sit tall.",
+                            "Circle the hips slowly in one direction, then the other.",
+                            "Keep the circle small."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated pelvic rocks forward and back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the thing you are growing and the single condition. Leave the harvest for later."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 3,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Hip flexor stretch",
+                        "instructions": [
+                            "Kneel on a cushion or stand in a short stride, holding a chair.",
+                            "Gently shift the weight forward until the front of the back hip feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Stay standing in a short stride without kneeling.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Sit in a stable chair.",
-                    "Press the feet down and stand, or simply press and stay seated.",
-                    "Sit again.",
-                    "Repeat only while it stays easy."
+                "warmup": [
+                    {
+                        "name": "Hip circles",
+                        "instructions": [
+                            "Stand with a hand on a chair, or sit tall.",
+                            "Circle the hips slowly in one direction, then the other.",
+                            "Keep the circle small."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated pelvic rocks forward and back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name what you are growing: a skill, a relationship, a room, a body.",
-                    "Name the one condition it lacks.",
-                    "Do nothing more if that is all you have."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 2,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Hip flexor stretch",
+                        "instructions": [
+                            "Kneel on a cushion or stand in a short stride, holding a chair.",
+                            "Gently shift the weight forward until the front of the back hip feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Stay standing in a short stride without kneeling.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "One foot press, seated."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 1,
+                        "reps": 7
+                    }
                 ],
-                "mental_steps": [
-                    "Name the thing and the missing condition."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: do not stand. Cultivation today is letting the ground rest."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Hip flexor stretch",
+                        "instructions": [
+                            "Kneel on a cushion or stand in a short stride, holding a chair.",
+                            "Gently shift the weight forward until the front of the back hip feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay standing in a short stride without kneeling.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: nothing has to bloom on schedule."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "diamonds_king",
-        "physical_title": "Return One Thing",
-        "physical_description": "A short loop to put one object back, then stop spending.",
-        "physical_steps": [
-            "Pick up one object that has wandered.",
-            "Carry or slide it home.",
-            "Come back to your seat.",
-            "Do not continue the tidy as a tour of the house."
-        ],
-        "mental_steps": [
-            "Name one resource you will not spend today: money, time, or energy.",
-            "Say where it stays.",
-            "Leave it untouched."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Pointing to the object’s home counts if carrying it is too much.",
-        "philosophical_connection": "Steward keeps something for later. The practice spends as little as possible.",
-        "total_duration_minutes": 19,
+        "verb": "Steward",
+        "theme": "Bridges and calf raises, then one kept task",
+        "physical_title": "Keep What Works",
+        "mental_title": "Keep One Item",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Return one object and notice one system that already works.",
-                    "Protect that system by not “improving” it today."
+                "warmup": [
+                    {
+                        "name": "Ankle rocks",
+                        "instructions": [
+                            "Stand facing a wall or sit with one foot forward.",
+                            "Bend the front knee so the ankle moves forward, heel down.",
+                            "Switch sides. Stay where the heel can rest down."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, slide the foot forward and back a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write what you are keeping in trust and for whom, including yourself."
+                "physical": [
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 3,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 3,
+                        "reps": 12
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Pick up one object that has wandered.",
-                    "Carry or slide it home.",
-                    "Come back to your seat.",
-                    "Do not continue the tidy as a tour of the house."
+                "warmup": [
+                    {
+                        "name": "Ankle rocks",
+                        "instructions": [
+                            "Stand facing a wall or sit with one foot forward.",
+                            "Bend the front knee so the ankle moves forward, heel down.",
+                            "Switch sides. Stay where the heel can rest down."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, slide the foot forward and back a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name one resource you will not spend today: money, time, or energy.",
-                    "Say where it stays.",
-                    "Leave it untouched."
+                "physical": [
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 2,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 2,
+                        "reps": 12
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Return one object, or point to where it belongs."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 1,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Name what you will not spend."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: spend nothing extra. Stay where you are."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 2,
+                        "reps": 12
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: stewardship of a tired body is also keeping."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_ace",
-        "physical_title": "Three Easy Paths",
-        "physical_description": "Try three different arm or step patterns and keep the one that feels workable.",
-        "physical_steps": [
-            "Try one easy way of reaching or stepping.",
-            "Try a second way.",
-            "Try a third.",
-            "Keep the one you could repeat tomorrow, and let the others go."
-        ],
-        "mental_steps": [
-            "Write the question a small experiment would need to answer.",
-            "Do not run the experiment unless you want to.",
-            "A question on paper is a valid prototype."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Hand paths in the lap replace steps. Stay seated.",
-        "philosophical_connection": "Prototype asks a question of reality at a size you can finish.",
-        "total_duration_minutes": 19,
+        "verb": "Prototype",
+        "theme": "A first circuit of squat, wall push-up, and marching",
+        "physical_title": "Try a Small Circuit",
+        "mental_title": "Name the First Test",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Try the three paths more slowly, and repeat only the keeper twice.",
-                    "Add what you would need in order to try it again, in one line."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the question and the smallest test. Schedule nothing if the day is already full."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 6,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 3,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 3,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Alternating knee raises",
+                        "instructions": [
+                            "Stand by a chair or sit tall.",
+                            "Lift one knee, lower it, then the other.",
+                            "Keep the pace comfortable."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Seated marches.",
+                        "sets": 3,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 5,
+                        "category": "organization",
+                        "minutes": 5
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Try one easy way of reaching or stepping.",
-                    "Try a second way.",
-                    "Try a third.",
-                    "Keep the one you could repeat tomorrow, and let the others go."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 120
+                    }
                 ],
-                "mental_steps": [
-                    "Write the question a small experiment would need to answer.",
-                    "Do not run the experiment unless you want to.",
-                    "A question on paper is a valid prototype."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 2,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 2,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Alternating knee raises",
+                        "instructions": [
+                            "Stand by a chair or sit tall.",
+                            "Lift one knee, lower it, then the other.",
+                            "Keep the pace comfortable."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated marches.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 3,
+                        "category": "organization",
+                        "minutes": 3
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Try one path. Keep it or drop it."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 1,
+                        "reps": 7
+                    }
                 ],
-                "mental_steps": [
-                    "Write the question only."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: imagine one path. Do not test it."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: a prototype can be a sentence."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_2",
-        "physical_title": "Keep One Motion",
-        "physical_description": "Try two easy movements, choose one, and repeat only that one.",
-        "physical_steps": [
-            "Do two different easy movements.",
-            "Choose the one that fits today.",
-            "Repeat it a few times.",
-            "Stop while it is still a choice and not a drill."
-        ],
-        "mental_steps": [
-            "Pick between two options only.",
-            "If that is hard, choose rest and accept the relief.",
-            "Name the choice in one line."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Both options can be seated gestures. There is no wrong easy choice.",
-        "philosophical_connection": "Select closes a fantasy of doing everything. One kept motion is the practice.",
-        "total_duration_minutes": 19,
+        "verb": "Select",
+        "theme": "Bird-dog and dead bug, then one chosen task",
+        "physical_title": "Choose One Pattern",
+        "mental_title": "Work on One Thing",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "After choosing the motion, stay with it a little longer.",
-                    "Name what you are not choosing, so the selection stays clear."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the choice and a time to review it. Do not reopen it before then."
+                "physical": [
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 3,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Dead bugs",
+                        "instructions": [
+                            "Lie on your back with knees bent, or do the seated version.",
+                            "Lower one heel toward the floor while the low back stays comfortable.",
+                            "Return and switch sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Seated, lift one knee, lower it, then the other knee.",
+                        "sets": 3,
+                        "reps": 6
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "attention",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Do two different easy movements.",
-                    "Choose the one that fits today.",
-                    "Repeat it a few times.",
-                    "Stop while it is still a choice and not a drill."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Pick between two options only.",
-                    "If that is hard, choose rest and accept the relief.",
-                    "Name the choice in one line."
+                "physical": [
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 2,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Dead bugs",
+                        "instructions": [
+                            "Lie on your back with knees bent, or do the seated version.",
+                            "Lower one heel toward the floor while the low back stays comfortable.",
+                            "Return and switch sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated, lift one knee, lower it, then the other knee.",
+                        "sets": 2,
+                        "reps": 6
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "attention",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Choose one motion. Do it once."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 1,
+                        "reps": 4
+                    }
                 ],
-                "mental_steps": [
-                    "Name the option you are keeping."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: choose rest out loud."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 2,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: choosing rest is a selection, not a failure to select."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_3",
-        "physical_title": "A Shared Rhythm",
-        "physical_description": "Tap or step a simple rhythm you could share, even if you are alone in the room.",
-        "physical_steps": [
-            "Tap a table or your thigh in a slow pattern.",
-            "Or step in time with a song you already like, quietly.",
-            "Keep it light enough to talk over.",
-            "Let the rhythm end cleanly."
-        ],
-        "mental_steps": [
-            "Write one question you could offer someone later.",
-            "Do not attach a deadline you cannot keep.",
-            "If you cannot meet anyone, the question can be for your future self."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Finger taps replace steps. Silence the music if sound is too much.",
-        "philosophical_connection": "Collaborate is a rhythm two people could share. Being alone does not cancel the practice.",
-        "total_duration_minutes": 19,
+        "verb": "Collaborate",
+        "theme": "Side steps and cross-body reaches, then a timed focus",
+        "physical_title": "Share a Rhythm",
+        "mental_title": "Stay with One Task",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Keep the rhythm and add a second, still simple, pattern.",
-                    "Write the question and who it is for."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Decide whether the question will be sent. Unsent is allowed."
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Cross-body reaches",
+                        "instructions": [
+                            "Stand or sit tall.",
+                            "Reach one hand across the body at chest height.",
+                            "Return and switch sides.",
+                            "Move only through a comfortable range."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 7,
+                        "easierAlternative": "Smaller reaches while seated.",
+                        "sets": 3,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "attention",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Tap a table or your thigh in a slow pattern.",
-                    "Or step in time with a song you already like, quietly.",
-                    "Keep it light enough to talk over.",
-                    "Let the rhythm end cleanly."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write one question you could offer someone later.",
-                    "Do not attach a deadline you cannot keep.",
-                    "If you cannot meet anyone, the question can be for your future self."
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Cross-body reaches",
+                        "instructions": [
+                            "Stand or sit tall.",
+                            "Reach one hand across the body at chest height.",
+                            "Return and switch sides.",
+                            "Move only through a comfortable range."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 4,
+                        "easierAlternative": "Smaller reaches while seated.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "attention",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Tap eight slow beats."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Write the question. No deadline."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: listen to a rhythm that is already in the room. Do not add one."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Cross-body reaches",
+                        "instructions": [
+                            "Stand or sit tall.",
+                            "Reach one hand across the body at chest height.",
+                            "Return and switch sides.",
+                            "Move only through a comfortable range."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 3,
+                        "easierAlternative": "Smaller reaches while seated.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: cooperating with your limit is the partnership today."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_4",
-        "physical_title": "Inside a Short Frame",
-        "physical_description": "Move only until a small, pre-chosen frame closes.",
-        "physical_steps": [
-            "Decide the frame before you start: a song, or a few minutes.",
-            "Move comfortably inside it: steps, reaches, or a seated shift.",
-            "When the frame ends, stop, even mid-motion.",
-            "Sit down on purpose."
-        ],
-        "mental_steps": [
-            "Name when this piece of work stops today.",
-            "Write that time or that boundary.",
-            "The work may be unfinished. The frame still closes."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Seated movement inside the frame is complete. Use a visible clock so you do not negotiate with yourself.",
-        "philosophical_connection": "Frame makes an ending. An ending is part of the work.",
-        "total_duration_minutes": 19,
+        "verb": "Frame",
+        "theme": "Timed marching and wall push-ups inside a short window",
+        "physical_title": "Move Inside a Timer",
+        "mental_title": "Stop When the Timer Ends",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Use a slightly longer frame you still chose in advance.",
-                    "After it closes, note what remains without reopening the frame."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the stopping line you will use when the frame ends."
+                "physical": [
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 3,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Alternating knee raises",
+                        "instructions": [
+                            "Stand by a chair or sit tall.",
+                            "Lift one knee, lower it, then the other.",
+                            "Keep the pace comfortable."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Seated marches.",
+                        "sets": 3,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "attention",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Decide the frame before you start: a song, or a few minutes.",
-                    "Move comfortably inside it: steps, reaches, or a seated shift.",
-                    "When the frame ends, stop, even mid-motion.",
-                    "Sit down on purpose."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name when this piece of work stops today.",
-                    "Write that time or that boundary.",
-                    "The work may be unfinished. The frame still closes."
+                "physical": [
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 2,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Alternating knee raises",
+                        "instructions": [
+                            "Stand by a chair or sit tall.",
+                            "Lift one knee, lower it, then the other.",
+                            "Keep the pace comfortable."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated marches.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "attention",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "One minute of easy movement, then stop."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 1,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Name the stopping time."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: the frame can be “I am not starting.”"
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: a closed frame protects the rest of the day."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_5",
-        "physical_title": "Draw in the Air",
-        "physical_description": "Loose shapes, or three objects rearranged, with no score.",
-        "physical_steps": [
-            "Trace a few loose shapes in the air with a hand or a foot.",
-            "Or move three small objects until the arrangement pleases you.",
-            "Change it once more if you want.",
-            "Leave it. It does not have to be useful."
-        ],
-        "mental_steps": [
-            "Spend a few minutes on something with no audience.",
-            "Do not photograph it unless you truly want to.",
-            "Notice whether play got serious, and drop the serious part."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Finger drawing on a table replaces large gestures. Objects can be moved one inch.",
-        "philosophical_connection": "Play keeps a motion from becoming a product. Uselessness is the discipline.",
-        "total_duration_minutes": 19,
+        "verb": "Play",
+        "theme": "Light side steps and knee raises with no score",
+        "physical_title": "Move without a Score",
+        "mental_title": "Read and Recall",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Play a little longer, still without a score.",
-                    "Name what felt like play rather than output."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write one sentence: “This was for nothing useful, and that was the point.”"
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Alternating knee raises",
+                        "instructions": [
+                            "Stand by a chair or sit tall.",
+                            "Lift one knee, lower it, then the other.",
+                            "Keep the pace comfortable."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Seated marches.",
+                        "sets": 3,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Read and recall",
+                        "instructions": [
+                            "Read a short passage, a note, or a page you already meant to read.",
+                            "Close it.",
+                            "Name up to three main ideas in your own words.",
+                            "Stop after the recall. Do not start a second passage."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "attention",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Trace a few loose shapes in the air with a hand or a foot.",
-                    "Or move three small objects until the arrangement pleases you.",
-                    "Change it once more if you want.",
-                    "Leave it. It does not have to be useful."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Spend a few minutes on something with no audience.",
-                    "Do not photograph it unless you truly want to.",
-                    "Notice whether play got serious, and drop the serious part."
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Alternating knee raises",
+                        "instructions": [
+                            "Stand by a chair or sit tall.",
+                            "Lift one knee, lower it, then the other.",
+                            "Keep the pace comfortable."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated marches.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Read and recall",
+                        "instructions": [
+                            "Read a short passage, a note, or a page you already meant to read.",
+                            "Close it.",
+                            "Name up to three main ideas in your own words.",
+                            "Stop after the recall. Do not start a second passage."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "attention",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Three air shapes, or move one object."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Do one useless pleasant thing for a minute."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: look at something pleasing. Do not arrange it."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: play can be rest. No making required."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_6",
-        "physical_title": "Rhythm and Reach",
-        "physical_description": "Explore a comfortable rhythm and an easy reach, then give the credit of your attention to one real thing.",
-        "physical_steps": [
-            "Two minutes: march or step in place at a comfortable pace, or tap the feet while seated.",
-            "Three minutes: slow alternating arm reaches and easy shoulder movement.",
-            "Two minutes: a gentle side-to-side shift.",
-            "Two minutes: slow down and recover."
-        ],
-        "mental_steps": [
-            "Identify something worthwhile that deserves more attention.",
-            "Write or mentally note why it matters.",
-            "Choose one small way to help that person, idea, or effort become visible."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Every step has a seated version: foot taps, small arm reaches, and a side shift of the ribs. Skip any reach that bothers the shoulder.",
-        "philosophical_connection": "Amplify gives attention with the name attached. A small rhythm is enough to bring something worthwhile into view.",
-        "total_duration_minutes": 17,
+        "verb": "Amplify",
+        "theme": "A full-body set and a focus block that stays moderate",
+        "physical_title": "Full-Body Activation",
+        "mental_title": "Breathing and Focus",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Keep the stepping and the reaches comfortable, and add a little time rather than speed.",
-                    "Name the person or idea aloud, with their name attached.",
-                    "Rest before you do anything public with the credit."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "March for 90 seconds at a talking pace.",
+                            "Keep the effort light enough that you could talk."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated marching.",
+                        "durationSeconds": 90
+                    },
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Shoulder rolls for 30 seconds.",
+                            "Arm circles for 30 seconds."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Shoulder rolls only.",
+                        "durationSeconds": 60
+                    }
                 ],
-                "mental_steps": [
-                    "Write why it matters and the exact small way you will point to it.",
-                    "Include their name in the same sentence as the work."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Same chair squat as the ordinary set.",
+                            "Perform 3 sets of 10.",
+                            "Rest 30 seconds between sets.",
+                            "Stop early if the legs feel heavy."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "2 sets of 8 with the hands on the chair.",
+                        "sets": 3,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "3 sets of 8 wall push-ups.",
+                            "Rest 30 seconds between sets."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "2 sets of 6, feet closer to the wall.",
+                        "sets": 3,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "2 sets of 12.",
+                            "Rest 30 seconds between sets."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 2,
+                        "easierAlternative": "Seated heel lifts, 2 sets of 10.",
+                        "sets": 2,
+                        "reps": 12
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Inhale about 4 seconds, exhale about 6.",
+                            "Continue for 5 minutes. Shorten the count if needed."
+                        ],
+                        "durationMinutes": 5,
+                        "category": "breathing",
+                        "minutes": 5
+                    },
+                    {
+                        "name": "Focus practice",
+                        "instructions": [
+                            "Choose one small task and stay with it for 6 minutes.",
+                            "Return when distracted. Stop when the time ends."
+                        ],
+                        "durationMinutes": 6,
+                        "category": "attention",
+                        "minutes": 6
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf and shoulder stretch",
+                        "instructions": [
+                            "Calf stretch, about 30 seconds per side.",
+                            "Shoulder stretch, about 20 seconds per side.",
+                            "Then sit for the remaining time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated versions of both stretches.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 27,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 0,
-                "physical_steps": [
-                    "Two minutes: march or step in place at a comfortable pace, or tap the feet while seated.",
-                    "Three minutes: slow alternating arm reaches and easy shoulder movement.",
-                    "Two minutes: a gentle side-to-side shift.",
-                    "Two minutes: slow down and recover."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "March for 60 seconds at a talking pace.",
+                            "If standing is tiring, march the feet while seated."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Seated foot taps for 60 seconds.",
+                        "durationSeconds": 60
+                    },
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "30 seconds of slow shoulder rolls.",
+                            "30 seconds of small arm circles."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Shoulder rolls only.",
+                        "durationSeconds": 60
+                    }
                 ],
-                "mental_steps": [
-                    "Identify something worthwhile that deserves more attention.",
-                    "Write or mentally note why it matters.",
-                    "Choose one small way to help that person, idea, or effort become visible."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Repeat 10 times.",
+                            "Rest 30 seconds before the second set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 2,
+                        "easierAlternative": "Use the chair arms for support.",
+                        "sets": 2,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall, palms at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall.",
+                            "Press back to the start.",
+                            "Repeat 8 times.",
+                            "Rest 30 seconds before the second set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 2,
+                        "easierAlternative": "Step the feet closer to the wall.",
+                        "sets": 2,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Hold a chair lightly.",
+                            "Rise onto the balls of the feet and lower slowly.",
+                            "Repeat 12 times.",
+                            "Rest 30 seconds before the second set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 2,
+                        "easierAlternative": "Seated heel lifts.",
+                        "sets": 2,
+                        "reps": 12
+                    }
                 ],
-                "total_minutes": 17
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Inhale gently for about 4 seconds.",
+                            "Exhale gently for about 6 seconds.",
+                            "Continue for 4 minutes without holding the breath.",
+                            "Shorten the count if it feels forced."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    },
+                    {
+                        "name": "Focus practice",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on that task without switching activities.",
+                            "When distracted, return to the task.",
+                            "Stop when 4 minutes end."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "attention",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf and shoulder stretch",
+                        "instructions": [
+                            "Hold an easy calf stretch for about 30 seconds per side.",
+                            "Then hold an easy cross-body shoulder stretch for about 20 seconds per side."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated calf stretch with a towel, and a smaller shoulder stretch.",
+                        "durationSeconds": 90
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 3,
-                "rest_minutes": 0,
-                "physical_steps": [
-                    "Five minutes of gentle seated reaching or stepping, then stop."
+                "warmup": [
+                    {
+                        "name": "Gentle marching",
+                        "instructions": [
+                            "March or tap the feet for 2 minutes.",
+                            "Stop if you want a pause, then continue at the same easy pace."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated foot taps.",
+                        "durationSeconds": 120
+                    }
                 ],
-                "mental_steps": [
-                    "Three minutes: name one person or idea and one way to credit them."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "1 set of 8 chair squats.",
+                            "Rest as needed. Use the chair arms if you want."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 2,
+                        "easierAlternative": "1 set of 5 with arm support.",
+                        "sets": 1,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from the wall.",
+                            "1 set of 6 wall push-ups. Step closer if you want them easier."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 1,
+                        "easierAlternative": "1 set of 4, feet closer to the wall.",
+                        "sets": 1,
+                        "reps": 6
+                    }
                 ],
-                "total_minutes": 8
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Inhale gently and exhale a little longer.",
+                            "Continue for 3 minutes."
+                        ],
+                        "durationMinutes": 3,
+                        "category": "breathing",
+                        "minutes": 3
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Let the hands rest.",
+                            "Take one ordinary breath."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Already seated is fine.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 0,
-                "physical_steps": [
-                    "Optional: two minutes of comfortable movement, or rest in the chair."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated shoulder mobility",
+                        "instructions": [
+                            "For 2 minutes, roll the shoulders and lift the arms only as far as is comfortable.",
+                            "Skip the arm lifts if the shoulders are sore."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Shoulder rolls only, or skip movement.",
+                        "durationSeconds": 120
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: a short mental acknowledgment. No task has to be completed."
+                "mental": [
+                    {
+                        "name": "Comfortable slow breathing",
+                        "instructions": [
+                            "Breathe at an easy pace for 3 minutes.",
+                            "No count is required.",
+                            "You may stop at any time."
+                        ],
+                        "durationMinutes": 3,
+                        "category": "breathing",
+                        "minutes": 3
+                    }
                 ],
-                "total_minutes": 4
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_7",
-        "physical_title": "Leave and Come Back",
-        "physical_description": "Do an easy motion, pause, and return to it once. The return is the practice.",
-        "physical_steps": [
-            "Choose a simple reach or step.",
-            "Do it, then pause completely.",
-            "Come back to the same motion once.",
-            "Stop. The pause is part of the set, not a failure."
-        ],
-        "mental_steps": [
-            "Touch the unfinished thing: open the file, hold the tool, or read the last line.",
-            "That return is enough.",
-            "You do not have to advance it."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "The motion can be opening and closing one hand. The unfinished thing can be touched with the eyes only.",
-        "philosophical_connection": "Persist is coming back, not never stopping. The pause is allowed inside the verb.",
-        "total_duration_minutes": 19,
+        "verb": "Persist",
+        "theme": "Squats, bridges, and calf raises, returned to at an easy pace",
+        "physical_title": "Return to the Set",
+        "mental_title": "Return to the Task",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Leave and return twice, with a real pause between.",
-                    "Read the last line and write the first word of a possible next line, then stop."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name the day you left and the fact that you came back. The missed time stays in the story without canceling it."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 6,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 3,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 3,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 3,
+                        "reps": 12
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 5,
+                        "category": "attention",
+                        "minutes": 5
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Choose a simple reach or step.",
-                    "Do it, then pause completely.",
-                    "Come back to the same motion once.",
-                    "Stop. The pause is part of the set, not a failure."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 120
+                    }
                 ],
-                "mental_steps": [
-                    "Touch the unfinished thing: open the file, hold the tool, or read the last line.",
-                    "That return is enough.",
-                    "You do not have to advance it."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 2,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 2,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 2,
+                        "reps": 12
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 3,
+                        "category": "attention",
+                        "minutes": 3
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "One motion, one pause, one return."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 1,
+                        "reps": 7
+                    }
                 ],
-                "mental_steps": [
-                    "Open the unfinished thing and close it again."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: do not return to the work. Returning to rest is persistence too."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 2,
+                        "reps": 10
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: a missed day is not a broken practice."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_8",
+        "verb": "Iterate",
+        "theme": "Bird-dog, dead bug, and a wall push-up with one change of pace",
         "physical_title": "Change One Detail",
-        "physical_description": "Repeat a simple motion, then change only the speed or the side.",
-        "physical_steps": [
-            "Do an easy reach or step.",
-            "Repeat it.",
-            "Change one detail: slower, or the other side.",
-            "Keep the new version only if it is kinder or clearer."
-        ],
-        "mental_steps": [
-            "Write the one change you would make next time.",
-            "Do not make it today unless you want to.",
-            "The written change is an iteration of the plan."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Change which finger taps, or how slow the breath is. Stay seated.",
-        "philosophical_connection": "Iterate changes one detail and leaves the rest alone.",
-        "total_duration_minutes": 19,
+        "mental_title": "Stay with the Revision",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Try two single-detail changes, not a redesign.",
-                    "Keep the one you would actually repeat."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the change and what you are refusing to change yet."
+                "physical": [
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 6,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 3,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Dead bugs",
+                        "instructions": [
+                            "Lie on your back with knees bent, or do the seated version.",
+                            "Lower one heel toward the floor while the low back stays comfortable.",
+                            "Return and switch sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Seated, lift one knee, lower it, then the other knee.",
+                        "sets": 3,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 3,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 5,
+                        "category": "attention",
+                        "minutes": 5
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Do an easy reach or step.",
-                    "Repeat it.",
-                    "Change one detail: slower, or the other side.",
-                    "Keep the new version only if it is kinder or clearer."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 120
+                    }
                 ],
-                "mental_steps": [
-                    "Write the one change you would make next time.",
-                    "Do not make it today unless you want to.",
-                    "The written change is an iteration of the plan."
+                "physical": [
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 2,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Dead bugs",
+                        "instructions": [
+                            "Lie on your back with knees bent, or do the seated version.",
+                            "Lower one heel toward the floor while the low back stays comfortable.",
+                            "Return and switch sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated, lift one knee, lower it, then the other knee.",
+                        "sets": 2,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Wall push-ups",
+                        "instructions": [
+                            "Stand an arm's length from a wall.",
+                            "Place the palms on the wall at shoulder height.",
+                            "Bend the elbows and bring the chest toward the wall, then press back.",
+                            "Step closer to the wall to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the feet closer to the wall and use a smaller bend.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Single-task focus",
+                        "instructions": [
+                            "Choose one small task.",
+                            "Work on only that task.",
+                            "When you notice a distraction, return to the task.",
+                            "Stop when the time ends, even if the task is unfinished."
+                        ],
+                        "durationMinutes": 3,
+                        "category": "attention",
+                        "minutes": 3
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Do the motion once. Change nothing if even that is enough to notice."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 1,
+                        "reps": 4
+                    }
                 ],
-                "mental_steps": [
-                    "Write one change. Stop."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: no change today. Leaving the plan untouched is allowed."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: iteration can be a sentence tomorrow."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_9",
-        "physical_title": "Drop the Extra",
-        "physical_description": "Do three small movements, then repeat only the one that belonged.",
-        "physical_steps": [
-            "Make three easy gestures.",
-            "Notice which one the body did not need.",
-            "Repeat only the one that belonged.",
-            "Let the other two go."
-        ],
-        "mental_steps": [
-            "Find the sentence, task, or object that matters.",
-            "Leave the rest for another day.",
-            "Do not polish the remainder."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Gestures can be three finger movements. Editing can be mental, with no pen.",
-        "philosophical_connection": "Edit keeps what belongs and releases the rest. It is not a demand to refine everything.",
-        "total_duration_minutes": 19,
+        "verb": "Edit",
+        "theme": "A shorter support hold and a shorter list",
+        "physical_title": "Keep the Short Version",
+        "mental_title": "Keep One Line",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "After dropping the extra gesture, stay with the keeper a little longer.",
-                    "Cross out two items, not one."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the keeper sentence and pile the rest under “later,” unread."
+                "physical": [
+                    {
+                        "name": "Incline plank",
+                        "instructions": [
+                            "Place both hands on a counter or sturdy table.",
+                            "Step the feet back until the body is a straight line you can hold easily.",
+                            "Hold, then step forward.",
+                            "Bend the knees or move the feet closer to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "A wall lean: hands on the wall, body slightly angled.",
+                        "sets": 3,
+                        "durationSeconds": 15
+                    },
+                    {
+                        "name": "Knee side support",
+                        "instructions": [
+                            "Lie on one side, or sit and lean onto one forearm.",
+                            "Lift the hips only a little, or simply hold a side-lean.",
+                            "Switch sides.",
+                            "Stop if the shoulder complains."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 7,
+                        "easierAlternative": "Stay seated and lean gently to each side.",
+                        "sets": 3,
+                        "durationSeconds": 15
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Make three easy gestures.",
-                    "Notice which one the body did not need.",
-                    "Repeat only the one that belonged.",
-                    "Let the other two go."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Find the sentence, task, or object that matters.",
-                    "Leave the rest for another day.",
-                    "Do not polish the remainder."
+                "physical": [
+                    {
+                        "name": "Incline plank",
+                        "instructions": [
+                            "Place both hands on a counter or sturdy table.",
+                            "Step the feet back until the body is a straight line you can hold easily.",
+                            "Hold, then step forward.",
+                            "Bend the knees or move the feet closer to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "A wall lean: hands on the wall, body slightly angled.",
+                        "sets": 2,
+                        "durationSeconds": 15
+                    },
+                    {
+                        "name": "Knee side support",
+                        "instructions": [
+                            "Lie on one side, or sit and lean onto one forearm.",
+                            "Lift the hips only a little, or simply hold a side-lean.",
+                            "Switch sides.",
+                            "Stop if the shoulder complains."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 4,
+                        "easierAlternative": "Stay seated and lean gently to each side.",
+                        "sets": 2,
+                        "durationSeconds": 15
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "One gesture. Decide if it stays."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Incline plank",
+                        "instructions": [
+                            "Place both hands on a counter or sturdy table.",
+                            "Step the feet back until the body is a straight line you can hold easily.",
+                            "Hold, then step forward.",
+                            "Bend the knees or move the feet closer to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "A wall lean: hands on the wall, body slightly angled.",
+                        "sets": 1,
+                        "durationSeconds": 15
+                    }
                 ],
-                "mental_steps": [
-                    "Underline one sentence. Close the page."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: edit nothing. A rough day can stay rough."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Incline plank",
+                        "instructions": [
+                            "Place both hands on a counter or sturdy table.",
+                            "Step the feet back until the body is a straight line you can hold easily.",
+                            "Hold, then step forward.",
+                            "Bend the knees or move the feet closer to make it easier."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "A wall lean: hands on the wall, body slightly angled.",
+                        "sets": 2,
+                        "durationSeconds": 15
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: leaving a draft untouched is allowed."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_10",
-        "physical_title": "Join Two Motions",
-        "physical_description": "Link two small motions you already know into one short sequence.",
-        "physical_steps": [
-            "Choose two easy motions you have already done today or know well.",
-            "Do them separately.",
-            "Link them once, slowly.",
-            "Stop before you add a third."
-        ],
-        "mental_steps": [
-            "Name where the new thing will live: a notebook, a shelf, or a time of day.",
-            "Do not install the whole system.",
-            "The seam is enough."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Two hand motions joined by a pause are a full sequence.",
-        "philosophical_connection": "Integrate makes a seam, not a new identity. Two pieces and a join are enough.",
-        "total_duration_minutes": 19,
+        "verb": "Integrate",
+        "theme": "Squat, bird-dog, and bridge joined into one short session",
+        "physical_title": "Join Three Patterns",
+        "mental_title": "Join the Next Steps",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Link the two motions twice, with a breath between.",
-                    "Name the home for the new thing and the one piece you are not sewing in yet."
+                "warmup": [
+                    {
+                        "name": "Hip circles",
+                        "instructions": [
+                            "Stand with a hand on a chair, or sit tall.",
+                            "Circle the hips slowly in one direction, then the other.",
+                            "Keep the circle small."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated pelvic rocks forward and back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the seam: what joins, and what stays separate."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 6,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 3,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 3,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 3,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Three-step plan",
+                        "instructions": [
+                            "Write the one thing that would make the next hour kinder or clearer.",
+                            "List up to three steps.",
+                            "Circle the first step only.",
+                            "Do not start a second plan."
+                        ],
+                        "durationMinutes": 5,
+                        "category": "organization",
+                        "minutes": 5
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Choose two easy motions you have already done today or know well.",
-                    "Do them separately.",
-                    "Link them once, slowly.",
-                    "Stop before you add a third."
+                "warmup": [
+                    {
+                        "name": "Hip circles",
+                        "instructions": [
+                            "Stand with a hand on a chair, or sit tall.",
+                            "Circle the hips slowly in one direction, then the other.",
+                            "Keep the circle small."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated pelvic rocks forward and back.",
+                        "durationSeconds": 120
+                    }
                 ],
-                "mental_steps": [
-                    "Name where the new thing will live: a notebook, a shelf, or a time of day.",
-                    "Do not install the whole system.",
-                    "The seam is enough."
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 2,
+                        "reps": 10
+                    },
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 2,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Three-step plan",
+                        "instructions": [
+                            "Write the one thing that would make the next hour kinder or clearer.",
+                            "List up to three steps.",
+                            "Circle the first step only.",
+                            "Do not start a second plan."
+                        ],
+                        "durationMinutes": 3,
+                        "category": "organization",
+                        "minutes": 3
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Do two motions once each. Do not link them if linking feels like too much."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 1,
+                        "reps": 7
+                    }
                 ],
-                "mental_steps": [
-                    "Name where it will live."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: leave the pieces side by side in your mind."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chair squats",
+                        "instructions": [
+                            "Stand in front of a stable chair.",
+                            "Lower yourself slowly until seated or lightly touching the chair.",
+                            "Stand back up in a controlled movement.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Use the chair arms to help you stand.",
+                        "sets": 2,
+                        "reps": 10
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: integration can wait for thread."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_jack",
-        "physical_title": "Stand and Let the Arms Rest",
-        "physical_description": "A posture for saying something plainly, without a manifesto.",
-        "physical_steps": [
-            "Sit or stand in a way you could speak from.",
-            "Let the arms rest open, not wide.",
-            "Take one easy breath there.",
-            "Sit back down when the posture has been honest."
-        ],
-        "mental_steps": [
-            "Write the announcement in two lines.",
-            "Save it as a draft.",
-            "Send it only if it still feels kind later."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Speaking posture can be fully seated and fully quiet. The draft can stay unsent.",
-        "philosophical_connection": "Announce says what is true at a size other people can hear. Two lines are complete.",
-        "total_duration_minutes": 19,
+        "verb": "Announce",
+        "theme": "Hip hinge and calf raises, then a plain three-step note",
+        "physical_title": "Stand and Speak from a Stable Base",
+        "mental_title": "Write the Next Step Plainly",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Hold the speaking posture a little longer, then read the two lines aloud to the room.",
-                    "Revise only for kindness, not for grandeur."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Decide the audience: one person, a notebook, or no one yet."
+                "physical": [
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 3,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 3,
+                        "reps": 12
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Sit or stand in a way you could speak from.",
-                    "Let the arms rest open, not wide.",
-                    "Take one easy breath there.",
-                    "Sit back down when the posture has been honest."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the announcement in two lines.",
-                    "Save it as a draft.",
-                    "Send it only if it still feels kind later."
+                "physical": [
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 2,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Standing calf raises",
+                        "instructions": [
+                            "Stand behind a chair and hold it lightly.",
+                            "Rise onto the balls of the feet.",
+                            "Lower the heels slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Seated calf raises: lift the heels while the toes stay on the floor.",
+                        "sets": 2,
+                        "reps": 12
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Sit tall for three breaths."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 1,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Two lines in a draft. Do not send."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: no announcement. Silence can be the true report."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: you do not owe a public sentence."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_queen",
-        "physical_title": "Teach It Slowly",
-        "physical_description": "Perform one easy motion slowly enough that you could explain it.",
-        "physical_steps": [
-            "Choose a motion you already know.",
-            "Do it slowly enough to narrate.",
-            "Narrate it in plain words, aloud or silent.",
-            "Stop when the explanation is clear, not when it is impressive."
-        ],
-        "mental_steps": [
-            "Write one piece of guidance.",
-            "Leave the choice with the other person, or with your future self.",
-            "Do not add a second lesson."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Narrate a breath or a hand open. No standing demonstration.",
-        "philosophical_connection": "Mentor offers one piece of guidance and leaves the choice where it belongs.",
-        "total_duration_minutes": 19,
+        "verb": "Mentor",
+        "theme": "Slow bird-dogs and bridges, then a read-and-recall",
+        "physical_title": "Teach the Pace",
+        "mental_title": "Read and Recall",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Teach the motion once more, even slower.",
-                    "Write the guidance and the limit: what you are not asking them to do."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Address the note to a real person or to yourself. Keep their freedom in the last line."
+                "physical": [
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 3,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 3,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Read and recall",
+                        "instructions": [
+                            "Read a short passage, a note, or a page you already meant to read.",
+                            "Close it.",
+                            "Name up to three main ideas in your own words.",
+                            "Stop after the recall. Do not start a second passage."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "attention",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Choose a motion you already know.",
-                    "Do it slowly enough to narrate.",
-                    "Narrate it in plain words, aloud or silent.",
-                    "Stop when the explanation is clear, not when it is impressive."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write one piece of guidance.",
-                    "Leave the choice with the other person, or with your future self.",
-                    "Do not add a second lesson."
+                "physical": [
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 2,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Glute bridges",
+                        "instructions": [
+                            "Lie on your back with knees bent and feet flat, or skip this if lying down is uncomfortable.",
+                            "Press through the feet and lift the hips a comfortable height.",
+                            "Lower slowly.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Lift the hips only a few inches, or do seated hip squeezes.",
+                        "sets": 2,
+                        "reps": 8
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Read and recall",
+                        "instructions": [
+                            "Read a short passage, a note, or a page you already meant to read.",
+                            "Close it.",
+                            "Name up to three main ideas in your own words.",
+                            "Stop after the recall. Do not start a second passage."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "attention",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Narrate one motion in a single sentence while you do it."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 1,
+                        "reps": 4
+                    }
                 ],
-                "mental_steps": [
-                    "One piece of guidance. No assignment attached."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: do not teach. Mentoring yourself into rest is enough."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Bird-dogs",
+                        "instructions": [
+                            "Start on hands and knees, or seated.",
+                            "Reach one arm forward and the opposite leg back only as far as you can stay steady.",
+                            "Return and switch sides. Count one repetition per side.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Slide the foot back while seated and reach the opposite arm a short distance.",
+                        "sets": 2,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: no lesson today."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "clubs_king",
-        "physical_title": "Shake and Set Down",
-        "physical_description": "Loosen the hands, then place them still, as a way of putting the work down.",
-        "physical_steps": [
-            "Loosen the fingers and shake the hands lightly, or wiggle them if shaking feels like too much.",
-            "Let the hands become still.",
-            "Place them on the thighs or the table.",
-            "Leave them there."
-        ],
-        "mental_steps": [
-            "Name what is no longer in your hands today.",
-            "Say it once.",
-            "Do not pick it back up to check."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Skip shaking if it jars you. Stillness of the hands is the whole release.",
-        "philosophical_connection": "Release gives the work back to the day. The hands practice not checking.",
-        "total_duration_minutes": 19,
+        "verb": "Release",
+        "theme": "Easy marching and a shoulder stretch, then a long exhale",
+        "physical_title": "Put the Arms Down",
+        "mental_title": "Extended Exhale",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Add a short walk away from the work surface and back, without sitting down to restart.",
-                    "Write what you released and what remains safe without you."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name the review time, if any. If there is none, write “set down.”"
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Extended-exhalation breathing",
+                        "instructions": [
+                            "Breathe in at a comfortable size.",
+                            "Let the exhale last slightly longer than the inhale.",
+                            "If you feel strained, return to ordinary breathing."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "breathing",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Loosen the fingers and shake the hands lightly, or wiggle them if shaking feels like too much.",
-                    "Let the hands become still.",
-                    "Place them on the thighs or the table.",
-                    "Leave them there."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name what is no longer in your hands today.",
-                    "Say it once.",
-                    "Do not pick it back up to check."
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Extended-exhalation breathing",
+                        "instructions": [
+                            "Breathe in at a comfortable size.",
+                            "Let the exhale last slightly longer than the inhale.",
+                            "If you feel strained, return to ordinary breathing."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Wiggle the fingers. Place the hands down."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name one thing you are not carrying for the rest of today."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: the hands can simply rest. No shake."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: releasing the idea of a perfect day is enough."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_ace",
-        "physical_title": "A Still Look",
-        "physical_description": "Stay in one place and turn the gaze, collecting facts rather than opinions.",
-        "physical_steps": [
-            "Sit or stand without performing.",
-            "Turn the head slowly to look left, ahead, and right.",
-            "Let the eyes rest on one ordinary object.",
-            "Come back to the middle."
-        ],
-        "mental_steps": [
-            "Name five things you can see.",
-            "Do not interpret them.",
-            "Five facts are a complete observation."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Eye movement can be minimal. Name sounds if looking is tiring.",
-        "philosophical_connection": "Observe collects facts. Meaning can wait.",
-        "total_duration_minutes": 19,
+        "verb": "Observe",
+        "theme": "Neck and shoulder mobility, then paced breathing",
+        "physical_title": "Look without Forcing Range",
+        "mental_title": "Paced Breathing",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Look a little longer, and add what you can hear.",
-                    "Keep facts and interpretations in separate sentences, and stop after the facts."
+                "warmup": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the five things. No thesis paragraph."
+                "physical": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Inhale gently for about 4 seconds.",
+                            "Exhale gently for about 6 seconds.",
+                            "Do not hold the breath.",
+                            "If the count is too long, use a shorter pair that still lets the exhale be a little longer."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "breathing",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Sit or stand without performing.",
-                    "Turn the head slowly to look left, ahead, and right.",
-                    "Let the eyes rest on one ordinary object.",
-                    "Come back to the middle."
+                "warmup": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name five things you can see.",
-                    "Do not interpret them.",
-                    "Five facts are a complete observation."
+                "physical": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit comfortably.",
+                            "Inhale gently for about 4 seconds.",
+                            "Exhale gently for about 6 seconds.",
+                            "Do not hold the breath.",
+                            "If the count is too long, use a shorter pair that still lets the exhale be a little longer."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Look at one object. Name it."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name three things you can see."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: eyes closed, or open. No inventory required."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: noticing the dark, or the ceiling, is enough."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_2",
-        "physical_title": "Two Ways of Sitting",
-        "physical_description": "Try a taller seat and a supported seat, and notice which is kinder. That difference is the distinction.",
-        "physical_steps": [
-            "Sit in a taller, easy posture.",
-            "Then sit fully supported, even if you slump a little.",
-            "Notice which one the body prefers today.",
-            "Stay with the kinder one."
-        ],
-        "mental_steps": [
-            "Finish the sentence: “This is tiredness, not proof that…”",
-            "Or use another distinction that is true.",
-            "One distinction is enough."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Both postures can be reclined variations. There is no correct posture.",
-        "philosophical_connection": "Distinguish separates a fact from a verdict. The body supplies the comparison.",
-        "total_duration_minutes": 19,
+        "verb": "Distinguish",
+        "theme": "A rotation and a weight shift, then a three-column note",
+        "physical_title": "Two Positions",
+        "mental_title": "Separate Fact from Assumption",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Add a third comparison only if it stays kind: feet up, or feet down.",
-                    "Write the distinction so you can see it is not a verdict."
+                "warmup": [
+                    {
+                        "name": "Standing weight shifts",
+                        "instructions": [
+                            "Stand with feet hip-width apart, a chair within reach.",
+                            "Shift the weight slowly onto one foot, then the other.",
+                            "Keep both feet on the floor."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, shift the weight from one sitting bone to the other.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name what the feeling is, and what it is not."
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 7,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 3,
+                        "durationSeconds": 20
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Sit in a taller, easy posture.",
-                    "Then sit fully supported, even if you slump a little.",
-                    "Notice which one the body prefers today.",
-                    "Stay with the kinder one."
+                "warmup": [
+                    {
+                        "name": "Standing weight shifts",
+                        "instructions": [
+                            "Stand with feet hip-width apart, a chair within reach.",
+                            "Shift the weight slowly onto one foot, then the other.",
+                            "Keep both feet on the floor."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, shift the weight from one sitting bone to the other.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Finish the sentence: “This is tiredness, not proof that…”",
-                    "Or use another distinction that is true.",
-                    "One distinction is enough."
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 2,
+                        "durationSeconds": 20
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Choose the kinder seat immediately."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "One distinction, spoken once."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: do not compare. The supported seat can be the whole choice."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: you do not have to sort your history."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_3",
+        "verb": "Question",
+        "theme": "A short walk and ankle rocks, then one written priority",
         "physical_title": "Walk the Question",
-        "physical_description": "A slow walk, or ankle circles, while one question is allowed to be simple.",
-        "physical_steps": [
-            "Walk slowly indoors, or circle the ankles if you stay seated.",
-            "Keep the movement quieter than the question.",
-            "Stop walking when the question is asked, even if it is unanswered.",
-            "Sit."
-        ],
-        "mental_steps": [
-            "Ask: “Is this necessary today?”",
-            "Answer yes, no, or not yet.",
-            "Do not ask a second question."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Ankle circles or a finger tap replace the walk. One question only.",
-        "philosophical_connection": "Question is a single inquiry, not an interrogation of the whole day.",
-        "total_duration_minutes": 19,
+        "mental_title": "One Next Step",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "A slightly longer slow walk.",
-                    "If the answer is yes, name the smallest necessary form. If no, leave it."
+                "warmup": [
+                    {
+                        "name": "Ankle rocks",
+                        "instructions": [
+                            "Stand facing a wall or sit with one foot forward.",
+                            "Bend the front knee so the ankle moves forward, heel down.",
+                            "Switch sides. Stay where the heel can rest down."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, slide the foot forward and back a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the question and the answer. Close the note."
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Walk slowly indoors, or circle the ankles if you stay seated.",
-                    "Keep the movement quieter than the question.",
-                    "Stop walking when the question is asked, even if it is unanswered.",
-                    "Sit."
+                "warmup": [
+                    {
+                        "name": "Ankle rocks",
+                        "instructions": [
+                            "Stand facing a wall or sit with one foot forward.",
+                            "Bend the front knee so the ankle moves forward, heel down.",
+                            "Switch sides. Stay where the heel can rest down."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, slide the foot forward and back a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Ask: “Is this necessary today?”",
-                    "Answer yes, no, or not yet.",
-                    "Do not ask a second question."
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Ankle circles while you ask the question once."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Yes, no, or not yet."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: do not ask. Rest can be the answer already."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: “I don’t know yet” is a respectable answer."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_4",
-        "physical_title": "Fewer Inputs",
-        "physical_description": "Roll the shoulders, then reduce one source of noise or demand.",
-        "physical_steps": [
-            "Roll the shoulders slowly, or skip this if they are sore.",
-            "Set the phone out of reach if you can.",
-            "Sit with the reduced input for a minute.",
-            "Do not fill the quiet immediately."
-        ],
-        "mental_steps": [
-            "Name one thing you will not add today.",
-            "Tell yourself, and mean it.",
-            "If you add it later, you can notice that without calling yourself a failure."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "If the phone must stay near, turn the screen down and look away. Skip shoulder rolls.",
-        "philosophical_connection": "Filter chooses which verbs get trained. Removing one input is the practice.",
-        "total_duration_minutes": 19,
+        "verb": "Filter",
+        "theme": "Wrist and upper-back mobility, then a parked list",
+        "physical_title": "Reduce the Input",
+        "mental_title": "Leave the Rest on the Page",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Reduce two inputs: sound and a screen, or a tab and a notification.",
-                    "Stay with the quieter minute a little longer."
+                "warmup": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the thing you will not add, where you will see it before you pick the phone up."
+                "physical": [
+                    {
+                        "name": "Wrist mobility",
+                        "instructions": [
+                            "Extend one arm, palm up, and gently bend the wrist with the other hand.",
+                            "Turn the palm down and repeat.",
+                            "Switch arms. Stay in an easy range."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Open and close the hands without pulling on the wrist.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Roll the shoulders slowly, or skip this if they are sore.",
-                    "Set the phone out of reach if you can.",
-                    "Sit with the reduced input for a minute.",
-                    "Do not fill the quiet immediately."
+                "warmup": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name one thing you will not add today.",
-                    "Tell yourself, and mean it.",
-                    "If you add it later, you can notice that without calling yourself a failure."
+                "physical": [
+                    {
+                        "name": "Wrist mobility",
+                        "instructions": [
+                            "Extend one arm, palm up, and gently bend the wrist with the other hand.",
+                            "Turn the palm down and repeat.",
+                            "Switch arms. Stay in an easy range."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Open and close the hands without pulling on the wrist.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Put one source of noise farther away."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Wrist mobility",
+                        "instructions": [
+                            "Extend one arm, palm up, and gently bend the wrist with the other hand.",
+                            "Turn the palm down and repeat.",
+                            "Switch arms. Stay in an easy range."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Open and close the hands without pulling on the wrist.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name the thing you will not add."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: close your eyes, or dim nothing. Filtering can be doing less."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: a stricter filter on a hard day is allowed."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_5",
-        "physical_title": "Reverse the Short Loop",
-        "physical_description": "Go a few steps and come back, or reverse a reach, as a way of changing your mind in the body.",
-        "physical_steps": [
-            "Take a few steps and return, or reach forward and bring the hand back.",
-            "Do the return as carefully as the going.",
-            "Notice that reversing is a completed motion.",
-            "Sit where you began."
-        ],
-        "mental_steps": [
-            "Give one decision a new time: “I will look at this tomorrow.”",
-            "That postponement is a valid result.",
-            "Do not reopen the decision in the next breath."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "A hand reaching and returning replaces walking.",
-        "philosophical_connection": "Reconsider lets a plan change when the body or the facts disagree. Coming back is part of the motion.",
-        "total_duration_minutes": 19,
+        "verb": "Reconsider",
+        "theme": "A supported reverse step and a short balance walk",
+        "physical_title": "Step Back and Return",
+        "mental_title": "Rewrite the Next Step",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Reverse the loop twice, slowly.",
-                    "Write the new time and what you are allowed to do before then: anything except that decision."
+                "warmup": [
+                    {
+                        "name": "Standing weight shifts",
+                        "instructions": [
+                            "Stand with feet hip-width apart, a chair within reach.",
+                            "Shift the weight slowly onto one foot, then the other.",
+                            "Keep both feet on the floor."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, shift the weight from one sitting bone to the other.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Name what new fact, if any, made the old plan less honest."
+                "physical": [
+                    {
+                        "name": "Supported reverse lunges",
+                        "instructions": [
+                            "Hold a stable chair.",
+                            "Step one foot back and bend both knees a small amount.",
+                            "Return to standing. Alternate sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 7,
+                        "easierAlternative": "Step back only a few inches, or march in place instead.",
+                        "sets": 3,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Heel-to-toe walking",
+                        "instructions": [
+                            "Walk a short line, placing the heel just in front of the other toes.",
+                            "Use a wall or counter for light support.",
+                            "Turn slowly and walk back.",
+                            "Stop if balance feels uncertain."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Walk normally beside the wall with a slightly narrower stance.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Hip flexor stretch",
+                        "instructions": [
+                            "Kneel on a cushion or stand in a short stride, holding a chair.",
+                            "Gently shift the weight forward until the front of the back hip feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Stay standing in a short stride without kneeling.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Take a few steps and return, or reach forward and bring the hand back.",
-                    "Do the return as carefully as the going.",
-                    "Notice that reversing is a completed motion.",
-                    "Sit where you began."
+                "warmup": [
+                    {
+                        "name": "Standing weight shifts",
+                        "instructions": [
+                            "Stand with feet hip-width apart, a chair within reach.",
+                            "Shift the weight slowly onto one foot, then the other.",
+                            "Keep both feet on the floor."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, shift the weight from one sitting bone to the other.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Give one decision a new time: “I will look at this tomorrow.”",
-                    "That postponement is a valid result.",
-                    "Do not reopen the decision in the next breath."
+                "physical": [
+                    {
+                        "name": "Supported reverse lunges",
+                        "instructions": [
+                            "Hold a stable chair.",
+                            "Step one foot back and bend both knees a small amount.",
+                            "Return to standing. Alternate sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Step back only a few inches, or march in place instead.",
+                        "sets": 2,
+                        "reps": 6
+                    },
+                    {
+                        "name": "Heel-to-toe walking",
+                        "instructions": [
+                            "Walk a short line, placing the heel just in front of the other toes.",
+                            "Use a wall or counter for light support.",
+                            "Turn slowly and walk back.",
+                            "Stop if balance feels uncertain."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Walk normally beside the wall with a slightly narrower stance.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Hip flexor stretch",
+                        "instructions": [
+                            "Kneel on a cushion or stand in a short stride, holding a chair.",
+                            "Gently shift the weight forward until the front of the back hip feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Stay standing in a short stride without kneeling.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Reach and return the hand once."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported reverse lunges",
+                        "instructions": [
+                            "Hold a stable chair.",
+                            "Step one foot back and bend both knees a small amount.",
+                            "Return to standing. Alternate sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Step back only a few inches, or march in place instead.",
+                        "sets": 1,
+                        "reps": 4
+                    }
                 ],
-                "mental_steps": [
-                    "Say the new time for the decision."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: do not reverse anything. Staying is a reconsideration too."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported reverse lunges",
+                        "instructions": [
+                            "Hold a stable chair.",
+                            "Step one foot back and bend both knees a small amount.",
+                            "Return to standing. Alternate sides.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 3,
+                        "easierAlternative": "Step back only a few inches, or march in place instead.",
+                        "sets": 2,
+                        "reps": 6
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: the decision can remain unmade."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_6",
-        "physical_title": "Let It Settle",
-        "physical_description": "Sit and lengthen nothing on purpose. Let the breath and the feeling find their own level.",
-        "physical_steps": [
-            "Sit with support.",
-            "Breathe ordinarily.",
-            "If an urge to solve something arises, feel the feet or the chair instead.",
-            "Stay until the urge is a little quieter, or until you are simply done."
-        ],
-        "mental_steps": [
-            "Choose one feeling and do not stir it.",
-            "Do not analyze it.",
-            "If nothing clarifies, stop stirring anyway."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Recline. There is no required posture and no required breath count.",
-        "philosophical_connection": "Decant lets a mixture settle. Clarity is not always available on demand.",
-        "total_duration_minutes": 19,
+        "verb": "Decant",
+        "theme": "A rest pose and a longer exhale",
+        "physical_title": "Let the Breath Settle",
+        "mental_title": "Extended Exhale",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Stay a little longer, still without a technique to perfect.",
-                    "Afterward, write only whether the feeling moved, not what it means."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "One line: “I let it be.” Nothing explanatory."
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Extended-exhalation breathing",
+                        "instructions": [
+                            "Breathe in at a comfortable size.",
+                            "Let the exhale last slightly longer than the inhale.",
+                            "If you feel strained, return to ordinary breathing."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "breathing",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Sit with support.",
-                    "Breathe ordinarily.",
-                    "If an urge to solve something arises, feel the feet or the chair instead.",
-                    "Stay until the urge is a little quieter, or until you are simply done."
+                "warmup": [
+                    {
+                        "name": "Cat-cow",
+                        "instructions": [
+                            "On hands and knees, or seated on a chair.",
+                            "Round the back as you breathe out.",
+                            "Gently lift the chest as you breathe in.",
+                            "Move slowly for the allotted time."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Stay seated and only round and lengthen the upper back.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Choose one feeling and do not stir it.",
-                    "Do not analyze it.",
-                    "If nothing clarifies, stop stirring anyway."
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Extended-exhalation breathing",
+                        "instructions": [
+                            "Breathe in at a comfortable size.",
+                            "Let the exhale last slightly longer than the inhale.",
+                            "If you feel strained, return to ordinary breathing."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Sit for two quiet minutes."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Do not stir. That is the whole mental practice."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: lie down. Settling can be sleep, or the edge of it."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: no feeling has to clarify."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_7",
-        "physical_title": "Three Gestures, Keep One",
-        "physical_description": "Offer the body three easy options and keep the one that makes the day kinder.",
-        "physical_steps": [
-            "Make three easy, different gestures.",
-            "Keep the one that feels most useful or kind.",
-            "Let the other two go.",
-            "Do the keeper once more, then stop."
-        ],
-        "mental_steps": [
-            "Choose the single thing that, if done or rested through, would make the day kinder.",
-            "Name it.",
-            "On a recovery day, rest is allowed to be that thing."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "All three gestures can be done with one hand while seated.",
-        "philosophical_connection": "Prioritize keeps one kindness and releases the ranking of the rest.",
-        "total_duration_minutes": 19,
+        "verb": "Prioritize",
+        "theme": "A short walk and a calf stretch, then a three-step plan",
+        "physical_title": "Walk, Then Choose",
+        "mental_title": "Three-Step Plan",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "After keeping one gesture, name the kinder task and the first two minutes of it.",
-                    "Do only those two minutes if you do anything."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the priority and the items that are not moral failures for being left."
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Three-step plan",
+                        "instructions": [
+                            "Write the one thing that would make the next hour kinder or clearer.",
+                            "List up to three steps.",
+                            "Circle the first step only.",
+                            "Do not start a second plan."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Make three easy, different gestures.",
-                    "Keep the one that feels most useful or kind.",
-                    "Let the other two go.",
-                    "Do the keeper once more, then stop."
+                "warmup": [
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Choose the single thing that, if done or rested through, would make the day kinder.",
-                    "Name it.",
-                    "On a recovery day, rest is allowed to be that thing."
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Three-step plan",
+                        "instructions": [
+                            "Write the one thing that would make the next hour kinder or clearer.",
+                            "List up to three steps.",
+                            "Circle the first step only.",
+                            "Do not start a second plan."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "One gesture. Call it the keeper."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name the kinder thing. One phrase."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: the priority is rest. No gesture."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Easy walk",
+                        "instructions": [
+                            "Walk indoors or just outside at a pace you could keep while talking.",
+                            "Turn around whenever you like.",
+                            "Stop while the effort is still light."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Walk a shorter path, or march beside a chair.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: other items are not failures."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_8",
-        "physical_title": "Within Arm’s Reach",
-        "physical_description": "Move only inside a small area, so the limit is physical and obvious.",
-        "physical_steps": [
-            "Choose a small zone: the chair, or a mat under the feet.",
-            "Move only inside it: reaches, shifts, a head turn.",
-            "When you meet the edge, stop.",
-            "Let the edge be informative, not punishing."
-        ],
-        "mental_steps": [
-            "Decide one thing you will not do today.",
-            "Say it and mean it.",
-            "The smallest constraint can steady the day."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "The zone can be the lap. Do not use the limit as a reason to stretch farther.",
-        "philosophical_connection": "Constrain draws an edge so the day can be held. The edge is care.",
-        "total_duration_minutes": 19,
+        "verb": "Constrain",
+        "theme": "Movement kept close to the chair, then one parked item",
+        "physical_title": "Stay in a Small Area",
+        "mental_title": "Choose One Limit",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Keep the small zone, and name a second limit only if the first one feels kind.",
-                    "Write both, and keep the kinder one if two is too many."
+                "warmup": [
+                    {
+                        "name": "Wrist mobility",
+                        "instructions": [
+                            "Extend one arm, palm up, and gently bend the wrist with the other hand.",
+                            "Turn the palm down and repeat.",
+                            "Switch arms. Stay in an easy range."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Open and close the hands without pulling on the wrist.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the limit where you will see it before you break it by habit."
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Choose a small zone: the chair, or a mat under the feet.",
-                    "Move only inside it: reaches, shifts, a head turn.",
-                    "When you meet the edge, stop.",
-                    "Let the edge be informative, not punishing."
+                "warmup": [
+                    {
+                        "name": "Wrist mobility",
+                        "instructions": [
+                            "Extend one arm, palm up, and gently bend the wrist with the other hand.",
+                            "Turn the palm down and repeat.",
+                            "Switch arms. Stay in an easy range."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Open and close the hands without pulling on the wrist.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Decide one thing you will not do today.",
-                    "Say it and mean it.",
-                    "The smallest constraint can steady the day."
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "March in place",
+                        "instructions": [
+                            "Stand tall, or sit and march the feet.",
+                            "Lift the knees only as high as is comfortable.",
+                            "Keep the movement light. Stop at the end of the minute."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Tap the feet on the floor while seated.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Mental declutter",
+                        "instructions": [
+                            "Set the time and write unfinished tasks or concerns as they come.",
+                            "Select one item to address later or in the next small step.",
+                            "Leave the rest on the page for a later review.",
+                            "Close the note."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Stay in the chair. One reach to the edge of your arm."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "Name one thing you will not do."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: the limit is “I will not add a practice.” Honor it."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: stopping is inside the constraint, not outside it."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_9",
-        "physical_title": "Point and Name",
-        "physical_description": "Point toward something real, then give a feeling its closest ordinary word.",
-        "physical_steps": [
-            "Extend a hand toward something in the room, or point from the lap.",
-            "Name the object aloud.",
-            "Bring the hand back.",
-            "The pointing is only to make naming physical."
-        ],
-        "mental_steps": [
-            "Pick the closest ordinary word for a feeling: sad, angry, tired, hungry, lonely, unsure, or another plain word.",
-            "Do not upgrade it into a diagnosis.",
-            "One true word is complete."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "A glance can replace the point. The word can be thought rather than spoken.",
-        "philosophical_connection": "Name uses the nearest true word. It does not require a brand for the feeling.",
-        "total_duration_minutes": 19,
+        "verb": "Name",
+        "theme": "Neck and shoulder stretches, then three plain lines",
+        "physical_title": "Name the Range",
+        "mental_title": "Write It Plainly",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Point to two objects, then name the feeling with the same plainness.",
-                    "Add where the feeling sits, in ordinary body words."
+                "warmup": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the word. Do not explain it into a story unless you want one sentence of context."
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Wrist mobility",
+                        "instructions": [
+                            "Extend one arm, palm up, and gently bend the wrist with the other hand.",
+                            "Turn the palm down and repeat.",
+                            "Switch arms. Stay in an easy range."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Open and close the hands without pulling on the wrist.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Brief reflection",
+                        "instructions": [
+                            "Write one concrete event from the day.",
+                            "Write one useful observation about it.",
+                            "Write one next action or one adjustment.",
+                            "Stop after those three lines."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Extend a hand toward something in the room, or point from the lap.",
-                    "Name the object aloud.",
-                    "Bring the hand back.",
-                    "The pointing is only to make naming physical."
+                "warmup": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Pick the closest ordinary word for a feeling: sad, angry, tired, hungry, lonely, unsure, or another plain word.",
-                    "Do not upgrade it into a diagnosis.",
-                    "One true word is complete."
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Wrist mobility",
+                        "instructions": [
+                            "Extend one arm, palm up, and gently bend the wrist with the other hand.",
+                            "Turn the palm down and repeat.",
+                            "Switch arms. Stay in an easy range."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Open and close the hands without pulling on the wrist.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Brief reflection",
+                        "instructions": [
+                            "Write one concrete event from the day.",
+                            "Write one useful observation about it.",
+                            "Write one next action or one adjustment.",
+                            "Stop after those three lines."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Point to one thing and name it."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "One ordinary word for the feeling."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: no pointing. The word can be “tired,” or there can be no word."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: unnamed is allowed on a recovery day."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_10",
-        "physical_title": "Close the Shape",
-        "physical_description": "Bring the hands together or rest them, as a physical period at the end of a sentence.",
-        "physical_steps": [
-            "Bring the hands together, or rest them in the lap.",
-            "A small bow if you want one. No bow if you do not.",
-            "Hold the closed shape for a breath.",
-            "Open the hands only when you are actually done."
-        ],
-        "mental_steps": [
-            "Write or say one closing sentence for the notebook, the tab, or the conversation.",
-            "Stop after that sentence.",
-            "Do not add a postscript."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Hands resting is the full gesture. Skip the bow.",
-        "philosophical_connection": "Conclude gives the day a period. A period is not a verdict.",
-        "total_duration_minutes": 19,
+        "verb": "Conclude",
+        "theme": "A shoulder stretch and a hamstring stretch, then a closing breath",
+        "physical_title": "Close the Session",
+        "mental_title": "Closing Breath",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Close the shape, then name what is finished and what is allowed to remain unfinished.",
-                    "The closing sentence covers only the finished part."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the closing sentence and shut the note. Do not reopen it for a better ending."
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Extended-exhalation breathing",
+                        "instructions": [
+                            "Breathe in at a comfortable size.",
+                            "Let the exhale last slightly longer than the inhale.",
+                            "If you feel strained, return to ordinary breathing."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "breathing",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Bring the hands together, or rest them in the lap.",
-                    "A small bow if you want one. No bow if you do not.",
-                    "Hold the closed shape for a breath.",
-                    "Open the hands only when you are actually done."
+                "warmup": [
+                    {
+                        "name": "Shoulder rolls and arm circles",
+                        "instructions": [
+                            "Roll the shoulders backward slowly.",
+                            "Make small arm circles.",
+                            "Keep the neck relaxed.",
+                            "Continue for the time shown."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Roll the shoulders only. Skip the arm circles.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write or say one closing sentence for the notebook, the tab, or the conversation.",
-                    "Stop after that sentence.",
-                    "Do not add a postscript."
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Seated hamstring stretch",
+                        "instructions": [
+                            "Sit on a chair with one leg forward, heel on the floor.",
+                            "Hinge from the hips only as far as the back of the leg feels a mild stretch.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "A smaller hinge, or skip the stretch and rest the leg.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Extended-exhalation breathing",
+                        "instructions": [
+                            "Breathe in at a comfortable size.",
+                            "Let the exhale last slightly longer than the inhale.",
+                            "If you feel strained, return to ordinary breathing."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Supported rest pose",
+                        "instructions": [
+                            "Sit back toward the heels on a cushion, or fold forward from a chair onto your thighs.",
+                            "Rest the arms.",
+                            "Breathe ordinarily. Come up if the position is not comfortable."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Rest the forearms on a table and let the head hang slightly.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Hands in the lap. One closing word."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "One closing sentence."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: the day can close by stopping, with no ceremony."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: an unfinished day can still be closed."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_jack",
-        "physical_title": "Trace One Sensation",
-        "physical_description": "Follow a single sensation in the shoulders, feet, or breath with a little movement, then write only what you noticed.",
-        "physical_steps": [
-            "Find one sensation that is already present.",
-            "Follow it with a small movement: a roll, a press of the foot, or a breath.",
-            "Do not chase a second sensation.",
-            "Stop when you can describe the first one plainly."
-        ],
-        "mental_steps": [
-            "Write what you noticed, not what it means.",
-            "One clue is enough.",
-            "Leave the interpretation for later, or never."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "If movement increases pain, stop and describe only what you felt before the movement.",
-        "philosophical_connection": "Investigate gathers one clue. It does not owe a case.",
-        "total_duration_minutes": 19,
+        "verb": "Investigate",
+        "theme": "Ankle rocks and neck motion, then a short read",
+        "physical_title": "Check One Joint",
+        "mental_title": "Read and Recall",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Stay with the same sensation a little longer.",
-                    "Add only the conditions around it: chair, hour, noise. Still no theory."
+                "warmup": [
+                    {
+                        "name": "Ankle rocks",
+                        "instructions": [
+                            "Stand facing a wall or sit with one foot forward.",
+                            "Bend the front knee so the ankle moves forward, heel down.",
+                            "Switch sides. Stay where the heel can rest down."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, slide the foot forward and back a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the clue and the question it suggests. Do not answer the question today."
+                "physical": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Read and recall",
+                        "instructions": [
+                            "Read a short passage, a note, or a page you already meant to read.",
+                            "Close it.",
+                            "Name up to three main ideas in your own words.",
+                            "Stop after the recall. Do not start a second passage."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "attention",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Find one sensation that is already present.",
-                    "Follow it with a small movement: a roll, a press of the foot, or a breath.",
-                    "Do not chase a second sensation.",
-                    "Stop when you can describe the first one plainly."
+                "warmup": [
+                    {
+                        "name": "Ankle rocks",
+                        "instructions": [
+                            "Stand facing a wall or sit with one foot forward.",
+                            "Bend the front knee so the ankle moves forward, heel down.",
+                            "Switch sides. Stay where the heel can rest down."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, slide the foot forward and back a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write what you noticed, not what it means.",
-                    "One clue is enough.",
-                    "Leave the interpretation for later, or never."
+                "physical": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Read and recall",
+                        "instructions": [
+                            "Read a short passage, a note, or a page you already meant to read.",
+                            "Close it.",
+                            "Name up to three main ideas in your own words.",
+                            "Stop after the recall. Do not start a second passage."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "attention",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Notice one sensation. Move only if movement helps you notice."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "One sentence of what you noticed."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: do not investigate. Sensations can be left alone."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Ankle circles",
+                        "instructions": [
+                            "Sit with one foot lifted or resting on the opposite knee.",
+                            "Circle the ankle slowly one way, then the other.",
+                            "Repeat on the second foot."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the foot on the floor and draw small circles with the toes.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: no notes."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_queen",
-        "physical_title": "Clear a Small View",
-        "physical_description": "Slow looks or gentle neck turns, then one plain sentence instead of a circling one.",
-        "physical_steps": [
-            "Look slowly left and right, or turn the neck only if it feels safe.",
-            "Pause in the middle.",
-            "Blink or soften the gaze.",
-            "Come back to one point in the room."
-        ],
-        "mental_steps": [
-            "Take something you have been circling.",
-            "Write the plain version in one line.",
-            "Stop when it is clearer, even if it is not pretty."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Skip neck turns. Eye movement or none at all. The sentence can be very short.",
-        "philosophical_connection": "Clarify shortens a circling thought into a line someone, including you, can use.",
-        "total_duration_minutes": 19,
+        "verb": "Clarify",
+        "theme": "Upper-back rotation and a chest stretch, then three columns",
+        "physical_title": "Clear the Upper Back",
+        "mental_title": "Three Clear Lines",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Repeat the slow look once more.",
-                    "Write the plain line and the foggy line above it, then cross out the foggy one."
+                "warmup": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Read the plain line aloud. If it is still muddy, shorten it, do not decorate it."
+                "physical": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 420
+                    },
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 7,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 420
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 7,
+                        "category": "organization",
+                        "minutes": 7
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Look slowly left and right, or turn the neck only if it feels safe.",
-                    "Pause in the middle.",
-                    "Blink or soften the gaze.",
-                    "Come back to one point in the room."
+                "warmup": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Take something you have been circling.",
-                    "Write the plain version in one line.",
-                    "Stop when it is clearer, even if it is not pretty."
+                "physical": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 300
+                    },
+                    {
+                        "name": "Neck range of motion",
+                        "instructions": [
+                            "Sit tall.",
+                            "Look slowly left, center, and right.",
+                            "Tilt one ear toward the shoulder only a small distance, then the other.",
+                            "Do not force the range. Skip any direction that bothers you."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Turn only as far as the nose stays comfortable.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Three-column notes",
+                        "instructions": [
+                            "Make three short headings: What happened, What I am assuming, What I can reasonably do next.",
+                            "Write one or two lines under each.",
+                            "Stop at the end of the time. Do not solve the whole issue."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "organization",
+                        "minutes": 4
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Shoulder cross-body stretch",
+                        "instructions": [
+                            "Bring one arm across the chest.",
+                            "Use the other hand to hold it gently in place.",
+                            "Switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Lay the arm across the body without pulling it.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Look at one point. Soften the jaw."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Chest doorway stretch",
+                        "instructions": [
+                            "Stand in a doorway or beside a wall.",
+                            "Place one forearm on the frame and turn the body slightly away.",
+                            "Hold a mild stretch across the chest, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Clasp the hands behind the back, or simply open the arms a few inches while seated.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "mental_steps": [
-                    "One plain line."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: no clarifying. Murk can wait."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Seated spinal rotation",
+                        "instructions": [
+                            "Sit sideways on a chair or face forward with feet planted.",
+                            "Rotate the chest to one side, using the chair for light support.",
+                            "Return to center and rotate the other way.",
+                            "Keep the movement slow."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Rotate only the head and upper chest a few inches.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: you do not have to understand the day to rest in it."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     },
     {
         "card_code": "spades_king",
-        "physical_title": "Step and Stay",
-        "physical_description": "Make one small bodily choice and remain with it long enough to feel that it was a choice.",
-        "physical_steps": [
-            "Take a small step to one side, or choose to remain seated.",
-            "Stay with that choice for a few breaths.",
-            "Do not correct it immediately.",
-            "Then return, or remain, on purpose."
-        ],
-        "mental_steps": [
-            "Choose one thing.",
-            "Name the choice.",
-            "Give it a review time if it needs one. Then leave it until then."
-        ],
-        "equipment": "None. A chair is enough.",
-        "accessibility_alternative": "Remaining seated is a full choice. Do not step if balance is uncertain.",
-        "philosophical_connection": "Decide names a choice and gives it a boundary in time. The body practices staying with it briefly.",
-        "total_duration_minutes": 19,
+        "verb": "Decide",
+        "theme": "A balance hold and a hip hinge, then one chosen step",
+        "physical_title": "Choose a Side and Stay",
+        "mental_title": "Name the First Step",
         "capacity_variants": {
             "expansive": {
-                "physical_minutes": 12,
-                "mental_minutes": 10,
-                "rest_minutes": 4,
-                "physical_steps": [
-                    "Stay with the step a little longer.",
-                    "Name the choice, the reason in one line, and the review time."
+                "warmup": [
+                    {
+                        "name": "Standing weight shifts",
+                        "instructions": [
+                            "Stand with feet hip-width apart, a chair within reach.",
+                            "Shift the weight slowly onto one foot, then the other.",
+                            "Keep both feet on the floor."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 3,
+                        "easierAlternative": "Seated, shift the weight from one sitting bone to the other.",
+                        "durationSeconds": 180
+                    }
                 ],
-                "mental_steps": [
-                    "Write the decision where you will not renegotiate it every ten minutes."
+                "physical": [
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 6,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 3,
+                        "durationSeconds": 20
+                    },
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 5,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 3,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 5,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 300
+                    }
                 ],
-                "total_minutes": 26
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 5,
+                        "category": "organization",
+                        "minutes": 5
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 120
+                    }
+                ],
+                "total_minutes": 26,
+                "optional": false
             },
             "ordinary": {
-                "physical_minutes": 9,
-                "mental_minutes": 8,
-                "rest_minutes": 2,
-                "physical_steps": [
-                    "Take a small step to one side, or choose to remain seated.",
-                    "Stay with that choice for a few breaths.",
-                    "Do not correct it immediately.",
-                    "Then return, or remain, on purpose."
+                "warmup": [
+                    {
+                        "name": "Standing weight shifts",
+                        "instructions": [
+                            "Stand with feet hip-width apart, a chair within reach.",
+                            "Shift the weight slowly onto one foot, then the other.",
+                            "Keep both feet on the floor."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 2,
+                        "easierAlternative": "Seated, shift the weight from one sitting bone to the other.",
+                        "durationSeconds": 120
+                    }
                 ],
-                "mental_steps": [
-                    "Choose one thing.",
-                    "Name the choice.",
-                    "Give it a review time if it needs one. Then leave it until then."
+                "physical": [
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 2,
+                        "durationSeconds": 20
+                    },
+                    {
+                        "name": "Standing hip hinges",
+                        "instructions": [
+                            "Stand with a soft bend in the knees, hands on a chair if you like.",
+                            "Send the hips back and tip the chest forward a short distance.",
+                            "Return to standing by pressing the feet down.",
+                            "Rest before the next set."
+                        ],
+                        "restSeconds": 30,
+                        "minutes": 4,
+                        "easierAlternative": "Smaller range, hands staying on the chair the whole time.",
+                        "sets": 2,
+                        "reps": 8
+                    },
+                    {
+                        "name": "Lateral steps",
+                        "instructions": [
+                            "Step to one side, then bring the other foot to meet it.",
+                            "Continue for a few steps, then return.",
+                            "Stay light on the feet."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 4,
+                        "easierAlternative": "Seated side leans, or small steps while holding a chair.",
+                        "durationSeconds": 240
+                    }
                 ],
-                "total_minutes": 19
+                "mental": [
+                    {
+                        "name": "Attention reset",
+                        "instructions": [
+                            "Write the current priority in one line.",
+                            "List up to three immediate steps.",
+                            "Choose the first step.",
+                            "Set it aside or begin it for the remaining minute. Then stop."
+                        ],
+                        "durationMinutes": 3,
+                        "category": "organization",
+                        "minutes": 3
+                    }
+                ],
+                "cooldown": [
+                    {
+                        "name": "Calf stretch",
+                        "instructions": [
+                            "Face a wall and place one foot back.",
+                            "Keep the back heel down and bend the front knee slightly.",
+                            "Hold an easy stretch, then switch sides."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Seated, loop a towel around the foot and draw the toes toward you gently.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 18,
+                "optional": false
             },
             "constrained": {
-                "physical_minutes": 5,
-                "mental_minutes": 4,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Remain seated and call that the decision, or take one small step."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 4,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 1,
+                        "durationSeconds": 20
+                    }
                 ],
-                "mental_steps": [
-                    "Name the choice in a few words."
+                "mental": [
+                    {
+                        "name": "Paced breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Inhale gently, then exhale a little longer.",
+                            "Continue for the time shown, at a pace that stays easy."
+                        ],
+                        "durationMinutes": 4,
+                        "category": "breathing",
+                        "minutes": 4
+                    }
                 ],
-                "total_minutes": 10
+                "cooldown": [
+                    {
+                        "name": "Transition",
+                        "instructions": [
+                            "Sit down.",
+                            "Shake the hands lightly or let them rest.",
+                            "Take one ordinary breath before the next part."
+                        ],
+                        "restSeconds": 0,
+                        "minutes": 1,
+                        "easierAlternative": "Remain seated.",
+                        "durationSeconds": 60
+                    }
+                ],
+                "total_minutes": 9,
+                "optional": false
             },
             "recovery": {
-                "physical_minutes": 2,
-                "mental_minutes": 2,
-                "rest_minutes": 1,
-                "physical_steps": [
-                    "Optional: the decision is to stop deciding."
+                "warmup": [],
+                "physical": [
+                    {
+                        "name": "Supported single-leg balance",
+                        "instructions": [
+                            "Stand beside a chair and rest a hand on it.",
+                            "Lift one foot a few inches and hold.",
+                            "Switch sides.",
+                            "Look at a still point in front of you."
+                        ],
+                        "restSeconds": 20,
+                        "minutes": 3,
+                        "easierAlternative": "Keep the toes of the lifted foot touching the floor.",
+                        "sets": 2,
+                        "durationSeconds": 20
+                    }
                 ],
-                "mental_steps": [
-                    "Optional: no review time. Rest is the resolution."
+                "mental": [
+                    {
+                        "name": "Slow breathing",
+                        "instructions": [
+                            "Sit or lie down.",
+                            "Breathe at a quiet, unforced pace.",
+                            "There is no count you must hit.",
+                            "Stop whenever you want."
+                        ],
+                        "durationMinutes": 2,
+                        "category": "breathing",
+                        "minutes": 2
+                    }
                 ],
-                "total_minutes": 5
+                "cooldown": [],
+                "total_minutes": 5,
+                "optional": true
             }
         }
     }
